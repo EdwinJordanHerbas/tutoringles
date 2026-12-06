@@ -80,6 +80,13 @@ migraciones: `vocabulario/<idioma>.tsv` (una entrada por línea, con figurada, n
 - **AnkiWeb no importa ficheros**: el .apkg se abre con Anki de escritorio (o AnkiMobile) y se
   sincroniza.
 - **El repo es público**: en `contenido/` no entran datos personales.
+- **A la app llega con `tools/contenido/migracion.js`**, que GENERA una migración (la 39 es la
+  fase 1: 621 entradas en `words`, frases como `chunk`, la figurada alemana en `audio_hint`, y en
+  la cola del SRS con fecha 2025-12-01, por delante de todo lo anterior). Una migración ya aplicada
+  no se reaplica: para más contenido, generar otra con el número siguiente. Probada contra un
+  Postgres 16 local con las 39 migraciones y dos veces seguidas (idempotente).
+- **CONVERSAR tiene el grupo `tirol`** en inglés y alemán (cocina, mostrador, pausa / jefe,
+  esquiador, turnos), añadido al FINAL de cada array para no mover los índices de las demás.
 
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
@@ -684,7 +691,8 @@ Tetris → `_25` vocabulario de francés (217, **el orden de las filas es el ord
 `_29` idioma y nivel en escribir, el oral y las notas → `_30` tareas de escribir y del oral en francés →
 `_31` comprensión por idioma y Cambridge sin fecha → `_32` comprensión oral y escrita en francés → `_33` francés de restauración y estación →
 `_34` IA → `_35` el crédito de la IA es mensual (tope a 90 $) → `_36` atención al público y venta en
-francés (6 situaciones y 54 fórmulas, las primeras de la cola). **Si se reaplica la 26, reaplicar
+francés (6 situaciones y 54 fórmulas, las primeras de la cola) → `_37` alemán e inglés para trabajar →
+`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`). **Si se reaplica la 26, reaplicar
 después la 36**: la 26 regenera las líneas de todo el sector.
 
 **Una migración nueva se llama `migration_NN_algo.sql`** (NN = siguiente número) y trae su

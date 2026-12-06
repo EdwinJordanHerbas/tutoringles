@@ -150,6 +150,25 @@ const CHARLA_ESCENARIOS = {
       escenario: 'En la sala de personal del hotel. Un compañero te explica el cuadrante, los días libres y la comida del personal.',
       papel: 'Compañero de cocina, joven y amable. Tutea al alumno. Frases muy cortas sobre turnos, días libres y comida; pregunta de dónde viene.',
     },
+    // El Tirol (dic-2026): cocina y mostrador de un restaurante de montaña con autoservicio.
+    {
+      grupo: 'tirol',
+      titulo: 'El turno en la cocina', lugar: 'KÜCHE · BERGRESTAURANT', quien: 'Der Koch',
+      escenario: "Cocina de un restaurante de montaña con autoservicio en una estación de esquí del Tirol, a media mañana. El alumno es ayudante de cocina: recibe órdenes cortas, pregunta dónde va cada cosa y confirma.",
+      papel: "Cocinero austriaco con prisa pero majo. Tutea. Órdenes muy cortas: pelar Erdäpfel, cortar Zwiebeln, fregar Töpfe, rellenar el mostrador. Dice «Passt!» cuando está bien.",
+    },
+    {
+      grupo: 'tirol',
+      titulo: 'En el mostrador del autoservicio', lugar: 'SELBSTBEDIENUNG · THEKE', quien: 'Der Skifahrer',
+      escenario: "Mostrador del autoservicio de un restaurante de montaña en el Tirol, a la hora de comer. El alumno sirve: saluda, pregunta qué quiere, responde si lleva alérgenos y dice dónde se paga.",
+      papel: "Esquiador austriaco con hambre y prisa. Habla de usted, frases cortas: pide Kaiserschmarrn o Gröstl, pregunta si lleva leche o frutos secos y dónde está la caja.",
+    },
+    {
+      grupo: 'tirol',
+      titulo: 'La pausa con una compañera', lugar: 'PERSONALRAUM · PAUSE', quien: 'Eine Kollegin',
+      escenario: "Pausa del personal en el restaurante de montaña. Una compañera tirolesa saluda con «Mahlzeit!» y charla: de dónde eres, cuánto llevas, si esquías, el día libre.",
+      papel: "Compañera tirolesa joven y simpática. Tutea. Frases muy cortas en alemán estándar con algún «Servus» o «Griaß di»; si el alumno no entiende, lo repite más fácil.",
+    },
   ],
   en: [
     {
@@ -207,6 +226,25 @@ const CHARLA_ESCENARIOS = {
       titulo: 'Un cliente se queja', lugar: 'COMPLAINT', quien: 'Customer',
       escenario: 'Un cliente enfadado en la tienda de deportes: la suela de sus zapatillas se ha despegado al mes de comprarlas. El alumno es el dependiente: tiene que calmarle y ofrecer una solución.',
       papel: 'Cliente molesto pero razonable: se queja de la calidad y exige una solución; se calma si le escuchan, se disculpan y le ofrecen cambio, reparación o reembolso.',
+    },
+    // El Tirol (dic-2026): el jefe habla en inglés. Al final del array: los índices de las demás no cambian.
+    {
+      grupo: 'tirol',
+      titulo: 'Órdenes del jefe en la cocina', lugar: 'MOUNTAIN RESTAURANT · KITCHEN', quien: 'The head chef',
+      escenario: "Kitchen of a self-service mountain restaurant in a Tyrolean ski resort. The student is a kitchen assistant: the boss gives short orders in English and the student asks and confirms.",
+      papel: "Austrian head chef who speaks simple, clear English with a slight accent. Busy but kind. Short orders: prep vegetables, refill the counter, wash pots, check dates, clean as you go.",
+    },
+    {
+      grupo: 'tirol',
+      titulo: 'Un esquiador pregunta por alérgenos', lugar: 'SELF-SERVICE COUNTER', quien: 'The skier',
+      escenario: "Self-service counter of a mountain restaurant in Tyrol at lunchtime. The student serves an English-speaking skier who asks what is in the dishes and about allergens.",
+      papel: "British skier, friendly and hungry. Asks what Kaiserschmarrn is, if the Gröstl has gluten, if anything is vegetarian, and where to pay. Speaks normally; slower if asked.",
+    },
+    {
+      grupo: 'tirol',
+      titulo: 'Hablar con el jefe: turnos y días libres', lugar: 'STAFF ROOM · ROTA', quien: 'The boss',
+      escenario: "End of a shift in a mountain restaurant in Tyrol. The student asks the boss about next week’s rota, his day off, start time and the staff gondola.",
+      papel: "Austrian restaurant manager, friendly and direct, simple English. Answers about shifts, day off, start time and the last staff gondola; checks the student understood.",
     },
   ],
 };
@@ -338,14 +376,16 @@ const charlaPlural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 function charlaGrupos(lang) {
   if (lang === 'de') {
     return [
-      { id: 'entrevista', tit: 'Tu entrevista', sub: 'Claude es el jefe del hotel. Los datos del puesto son de práctica.' },
+      { id: 'tirol', tit: 'Tu trabajo en el Tirol', sub: 'Cocina, mostrador y pausa en un restaurante de montaña. Frases cortas.' },
       { id: 'trabajo', tit: 'En la cocina del hotel', sub: 'Lo que vas a oír la primera semana.' },
+      { id: 'entrevista', tit: 'Entrevistas', sub: 'Claude es el jefe del hotel. Los datos del puesto son de práctica.' },
     ];
   }
   if (lang === 'en') {
     return [
-      { id: 'entrevista', tit: 'Entrevistas', sub: 'Llamadas de agencias y hoteles. Los datos del puesto son de práctica.' },
+      { id: 'tirol', tit: 'Tu trabajo en el Tirol', sub: 'El jefe y algunos clientes te hablan en inglés.' },
       { id: 'trabajo', tit: 'En el trabajo', sub: 'Hotel, cocina y fábrica: lo que te dirán el primer día.' },
+      { id: 'entrevista', tit: 'Entrevistas', sub: 'Llamadas de agencias y hoteles. Los datos del puesto son de práctica.' },
       { id: 'llegar', tit: 'En la tienda', sub: 'Tú eres el dependiente; Claude, el cliente.' },
     ];
   }
