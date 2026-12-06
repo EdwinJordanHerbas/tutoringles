@@ -154,19 +154,19 @@ en-seguridad-higiene-038	en	seguridad-higiene	1	A2	frase	¿Dónde está el botiq
 en-seguridad-higiene-039	en	seguridad-higiene	1	A2	frase	Ten cuidado: el suelo está mojado.	Be careful, the floor is wet.	bi KEə-fəl, də FLOO is UET.						motor
 en-seguridad-higiene-040	en	seguridad-higiene	1	B1	palabra	la salida de emergencia	emergency exit	i-MËË-djən-si EG-sit						motor
 en-alergenos-001	en	alergenos	1	A2	frase	A · cereales con gluten	cereals containing gluten	SI-ə-riəls kən-TEI-ning GLUU-tən					Letra A en la carta austriaca.	motor
-en-alergenos-002	en	alergenos	1	A2	palabra	B · crustáceos	crustaceans	kra-STEI-shəns					Letra B en la carta austriaca. Gambas, cangrejo, langosta.	motor
-en-alergenos-003	en	alergenos	1	A2	palabra	C · huevo	egg	EG					Letra C en la carta austriaca.	motor
-en-alergenos-004	en	alergenos	1	A2	palabra	D · pescado	fish	FISH					Letra D en la carta austriaca.	motor
-en-alergenos-005	en	alergenos	1	A2	palabra	E · cacahuete	peanuts	PII-nats					Letra E en la carta austriaca.	motor
-en-alergenos-006	en	alergenos	1	A2	palabra	F · soja	soya	SOI-ə					Letra F en la carta austriaca. En inglés americano, «soy».	motor
+en-alergenos-002	en	alergenos	1	A2	palabra	B · crustáceos	crustaceans	kra-STEI-shəns	/kɹʌstˈeɪʃənz/				Letra B en la carta austriaca. Gambas, cangrejo, langosta.	motor
+en-alergenos-003	en	alergenos	1	A2	palabra	C · huevo	egg	EG	/ˈɛɡ/				Letra C en la carta austriaca.	motor
+en-alergenos-004	en	alergenos	1	A2	palabra	D · pescado	fish	FISH	/fˈɪʃ/				Letra D en la carta austriaca.	motor
+en-alergenos-005	en	alergenos	1	A2	palabra	E · cacahuete	peanuts	PII-nats	/pˈiːnʌts/				Letra E en la carta austriaca.	motor
+en-alergenos-006	en	alergenos	1	A2	palabra	F · soja	soya	SOI-ə	/sˈɔɪɐ/				Letra F en la carta austriaca. En inglés americano, «soy».	motor
 en-alergenos-007	en	alergenos	1	A2	frase	G · leche o lactosa	milk or lactose	MILK ə LÆK-tous					Letra G en la carta austriaca.	motor
 en-alergenos-008	en	alergenos	1	A2	frase	H · frutos de cáscara	tree nuts	TRII NATS					Letra H en la carta austriaca. Nueces, almendras, avellanas…	motor
-en-alergenos-009	en	alergenos	1	A2	palabra	L · apio	celery	SE-lə-ri					Letra L en la carta austriaca.	motor
-en-alergenos-010	en	alergenos	1	A2	palabra	M · mostaza	mustard	MA-stəd					Letra M en la carta austriaca.	motor
-en-alergenos-011	en	alergenos	1	A2	palabra	N · sésamo	sesame	SE-sə-mi					Letra N en la carta austriaca.	motor
+en-alergenos-009	en	alergenos	1	A2	palabra	L · apio	celery	SE-lə-ri	/sˈɛləɹi/				Letra L en la carta austriaca.	motor
+en-alergenos-010	en	alergenos	1	A2	palabra	M · mostaza	mustard	MA-stəd	/mˈʌstəd/				Letra M en la carta austriaca.	motor
+en-alergenos-011	en	alergenos	1	A2	palabra	N · sésamo	sesame	SE-sə-mi	/sˈɛsɐmˌi/				Letra N en la carta austriaca.	motor
 en-alergenos-012	en	alergenos	1	A2	palabra	O · sulfitos	sulphites	SAL-faits					Letra O en la carta austriaca. Van en el vino, el vinagre y la fruta seca.	motor
-en-alergenos-013	en	alergenos	1	A2	palabra	P · altramuces	lupin	LUU-pin					Letra P en la carta austriaca. Harina de altramuz: sale en algún pan.	motor
-en-alergenos-014	en	alergenos	1	A2	palabra	R · moluscos	molluscs	MO-lasks					Letra R en la carta austriaca. Mejillones, calamar, caracoles.	motor
+en-alergenos-013	en	alergenos	1	A2	palabra	P · altramuces	lupin	LUU-pin	/lˈuːpɪn/				Letra P en la carta austriaca. Harina de altramuz: sale en algún pan.	motor
+en-alergenos-014	en	alergenos	1	A2	palabra	R · moluscos	molluscs	MO-lasks	/mˈɒlʌsks/				Letra R en la carta austriaca. Mejillones, calamar, caracoles.	motor
 en-alergenos-015	en	alergenos	1	A2	frase	¿Lleva frutos secos?	Does it contain nuts?	dəs it kən-TEIN NATS?						motor
 en-alergenos-016	en	alergenos	1	A2	frase	Lleva leche.	It contains milk.	it kən-TEINS MILK.						motor
 en-alergenos-017	en	alergenos	1	A2	frase	No lo sé. Voy a preguntar al cocinero.	I don't know. I'll ask the chef.	ai DOUN NOU. AIL AASK də SHEF.					Si no estás seguro, nunca adivines: pregunta.	motor
@@ -425,3 +425,26 @@ en-salud-007	en	salud	2	A2	palabra	dolor de garganta	sore throat	SOO ZROUT						
 en-salud-008	en	salud	2	A2	palabra	fiebre	fever	FII-və	/fˈiːvɐ/					motor
 en-salud-009	en	salud	2	A2	palabra	analgésicos	painkillers	PEING-ki-ləs	/pˈeɪŋkɪləz/					motor
 en-salud-010	en	salud	2	A2	frase	Necesito ir al médico.	I need to see a doctor.	ai NIID tə SII ə DOK-tə.						motor
+en-salud-011	en	salud	2	A2	frase	Hoy estoy de baja.	I'm off sick today.	AIM OF SIK tə-DEI.						motor
+en-salud-012	en	salud	2	A2	palabra	el justificante médico	sick note	SIK NOUT					Muchas empresas lo piden desde el primer día de baja.	motor
+en-salud-013	en	salud	2	A2	frase	Tengo que avisar de que estoy enfermo.	I have to call in sick.	ai HÆF tə KOOL in SIK.					Avisa al jefe antes del turno, no después.	motor
+en-salud-014	en	salud	2	A2	palabra	la ambulancia	ambulance	ÆM-byu-ləns	/ˈæmbjʊləns/				Austria: 144. Emergencias en toda Europa: 112.	motor
+en-contrato-papeles-021	en	contrato-papeles	2	A2	frase	Tengo que empadronarme en el ayuntamiento.	I have to register at the town hall.	ai HÆF tə RE-dji-stə ət də TAUN HOOL.					En Austria, en los 3 días siguientes a llegar. Es gratis.	motor
+en-contrato-papeles-022	en	contrato-papeles	2	A2	palabra	el ayuntamiento	town hall	TAUN HOOL						motor
+en-banco-dinero-001	en	banco-dinero	2	A2	frase	sacar dinero	to withdraw money	tə uid-DROO MA-ni						motor
+en-banco-dinero-002	en	banco-dinero	2	A1	palabra	la tarjeta del banco	bank card	BÆNGK KAAD						motor
+en-banco-dinero-003	en	banco-dinero	2	A2	palabra	la transferencia	bank transfer	BÆNGK TRÆNS-fëë						motor
+en-banco-dinero-004	en	banco-dinero	2	A2	frase	Quiero abrir una cuenta.	I'd like to open an account.	AID LAIK tu OU-pən ən ə-KAUNT.						motor
+en-banco-dinero-005	en	banco-dinero	2	A2	frase	Mi tarjeta no funciona.	My card doesn't work.	mai KAAD DA-sən UËËK.						motor
+en-banco-dinero-006	en	banco-dinero	2	A1	palabra	el cambio (dinero que te devuelven)	change	CHEINDJ	/tʃˈeɪndʒ/					motor
+en-banco-dinero-007	en	banco-dinero	2	A1	palabra	las monedas	coins	KOINS	/kˈɔɪnz/					motor
+en-banco-dinero-008	en	banco-dinero	2	A1	palabra	los billetes (de dinero)	notes	NOUTS	/nˈəʊts/				En inglés americano, «bills».	motor
+en-ocio-001	en	ocio	2	A1	palabra	la biblioteca	library	LAI-brə-ri	/lˈaɪbɹəɹi/					motor
+en-ocio-002	en	ocio	2	A1	frase	¿Está libre este sitio?	Is this seat free?	is DIS SIIT FRII?						motor
+en-ocio-003	en	ocio	2	A1	frase	¿Puedo estudiar aquí?	Can I study here?	kən ai STA-di HI-ə?						motor
+en-ocio-004	en	ocio	2	A1	frase	¿A qué hora cierran?	What time do you close?	UOT TAIM də yu KLOUS?						motor
+en-ocio-005	en	ocio	2	A1	frase	Otra, por favor.	Another one, please.	ə-NA-də UON, PLIIS.						motor
+en-ocio-006	en	ocio	2	A1	frase	¡Salud!	Cheers!	CHI-əs!						motor
+en-ocio-007	en	ocio	2	A2	frase	¿Practicamos inglés juntos?	Shall we practise English together?	shəl uii PRÆK-tis ING-glish tə-GUE-də?						motor
+en-ocio-008	en	ocio	2	A1	frase	¿Qué haces el fin de semana?	What are you doing at the weekend?	UOT ə yu DUU-ing ət də uii-KEND?						motor
+en-ocio-009	en	ocio	2	A2	palabra	bajar en trineo	to go sledging	tə GOU SLE-djing						motor

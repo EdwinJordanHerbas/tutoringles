@@ -4,7 +4,7 @@
 Genera desde la base única el libro en PDF (A4 y A5) y la chuleta de bolsillo (A6).
 
     pip install reportlab pypdf
-    python3 tools/contenido/libro.py capitulo 1 [salida]   → cap1-A4.pdf, cap1-A5.pdf, cap1-cuadernillo-A4.pdf
+    python3 tools/contenido/libro.py capitulo N [salida]   → capN-A4.pdf, capN-A5.pdf, capN-cuadernillo-A4.pdf (N = 1 o 2)
     python3 tools/contenido/libro.py chuleta [salida]      → chuleta-cocina-A6.pdf (+ 4 por hoja A4)
 
 Todo en blanco y negro. La figurada va en letra de máquina para distinguirla de un
@@ -235,6 +235,7 @@ def dialogos(cap, E, ancho):
 CAPITULOS = {
     1: ('La cocina', ['cocina-sitios', 'cocina-utensilios', 'cocina-acciones', 'ordenes-turno', 'preguntas-turno',
                       'seguridad-higiene', 'alergenos', 'alimentos', 'platos']),
+    2: ('Vida diaria en Austria', ['contrato-papeles', 'banco-dinero', 'compras', 'transporte', 'salud', 'ocio']),
 }
 
 def capitulo(cap, fichero, size, t, margen):

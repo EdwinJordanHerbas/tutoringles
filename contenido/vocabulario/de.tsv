@@ -247,3 +247,78 @@ de-alojamiento-007	de	alojamiento	1	A1	frase	La calefacción no funciona.	Die He
 de-alojamiento-008	de	alojamiento	1	A1	frase	¿Cuál es la contraseña del wifi?	Wie ist das WLAN-Passwort?	vi ist das VE-lan-pas-vort					«WLAN» se dice ve-lan.	no
 de-alojamiento-009	de	alojamiento	1	A1	palabra	el cargador	das Ladekabel	das LA-de-ka-bel						no
 de-alojamiento-010	de	alojamiento	1	A1	frase	He perdido la llave.	Ich habe meinen Schlüssel verloren.	ij HA-be MAI-nen SHLÜ-sel fer-LO-ren						no
+de-contrato-papeles-001	de	contrato-papeles	2	A1	palabra	el contrato	der Vertrag	der fer-TRAK						no
+de-contrato-papeles-002	de	contrato-papeles	2	A1	palabra	firmar	unterschreiben	un-ta-SHRAI-ben						no
+de-contrato-papeles-003	de	contrato-papeles	2	A2	palabra	el empadronamiento (hoja de registro)	der Meldezettel	der MEL-de-tse-tel					Hay que empadronarse en el ayuntamiento en los 3 días siguientes a llegar. Es gratis.	no
+de-contrato-papeles-004	de	contrato-papeles	2	A2	palabra	el ayuntamiento (del pueblo)	das Gemeindeamt	das gue-MAIN-de-amt						no
+de-contrato-papeles-005	de	contrato-papeles	2	A1	palabra	el pasaporte	der Reisepass	der RAI-se-pas						no
+de-contrato-papeles-006	de	contrato-papeles	2	A2	palabra	el DNI	der Personalausweis	der per-so-NAL-aus-vais						no
+de-contrato-papeles-007	de	contrato-papeles	2	A2	palabra	el número de la seguridad social	die Sozialversicherungsnummer	di so-TSIAL-fer-si-je-rungs-nu-ma						no
+de-contrato-papeles-008	de	contrato-papeles	2	A2	palabra	la tarjeta sanitaria austriaca	die e-card	di I-kard					Se enseña siempre en el médico y en la farmacia.	no
+de-contrato-papeles-009	de	contrato-papeles	2	A2	palabra	la nómina	der Lohnzettel	der LON-tse-tel						no
+de-contrato-papeles-010	de	contrato-papeles	2	A2	palabra	bruto / neto	brutto / netto	BRU-to / NE-to						no
+de-contrato-papeles-011	de	contrato-papeles	2	A2	palabra	las horas extra	die Überstunden	di Ü-ba-shtun-den						no
+de-contrato-papeles-012	de	contrato-papeles	2	A2	frase	Tengo que empadronarme.	Ich muss mich anmelden.	ij mus mij AN-mel-den						no
+de-contrato-papeles-013	de	contrato-papeles	2	A1	frase	¿Dónde está el ayuntamiento?	Wo ist das Gemeindeamt?	vo ist das gue-MAIN-de-amt						no
+de-contrato-papeles-014	de	contrato-papeles	2	A2	frase	¿Necesita mi pasaporte?	Brauchen Sie meinen Pass?	BRAU-jen si MAI-nen pas						no
+de-compras-001	de	compras	2	A1	palabra	el supermercado	der Supermarkt	der SU-pa-markt						no
+de-compras-002	de	compras	2	A1	frase	¿Cuánto cuesta?	Was kostet das?	vas KOS-tet das						no
+de-compras-003	de	compras	2	A1	frase	¿Puedo pagar con tarjeta?	Kann ich mit Karte zahlen?	kan ij mit KAR-te TSA-len						no
+de-compras-004	de	compras	2	A1	palabra	en efectivo	bar	bar						no
+de-compras-005	de	compras	2	A2	palabra	el tique de compra	der Kassenbon	der KA-sen-bon						no
+de-compras-006	de	compras	2	A1	palabra	la bolsa	das Sackerl	das SA-kal					Austriaco. En Alemania, «die Tüte».	no
+de-compras-007	de	compras	2	A1	frase	¿Quiere bolsa?	Brauchen Sie ein Sackerl?	BRAU-jen si ain SA-kal						no
+de-compras-008	de	compras	2	A2	palabra	en oferta	im Angebot	im AN-gue-bot						no
+de-compras-009	de	compras	2	A2	palabra	el horario de apertura	die Öffnungszeiten	di Ö-fnungs-tsai-ten						no
+de-compras-010	de	compras	2	A1	frase	Cerrado el domingo.	Sonntag geschlossen.	SON-tak gue-SHLO-sen					En Austria casi todas las tiendas cierran el domingo: compra el sábado.	no
+de-compras-011	de	compras	2	A2	palabra	el estanco	die Trafik	di tra-FIK					Austriaco. Billetes de bus, sellos y recargas del móvil.	no
+de-compras-012	de	compras	2	A1	frase	Querría…, por favor.	Ich hätte gern …	ij HE-te guern					La forma educada de pedir en una tienda o en un bar.	no
+de-compras-013	de	compras	2	A1	frase	Eso es todo.	Das ist alles.	das ist A-les						no
+de-transporte-001	de	transporte	2	A1	palabra	la parada de autobús	die Bushaltestelle	di BUS-hal-te-shte-le						no
+de-transporte-002	de	transporte	2	A1	palabra	el horario (de trenes y buses)	der Fahrplan	der FAR-plan						no
+de-transporte-003	de	transporte	2	A1	palabra	el billete	die Fahrkarte	di FAR-kar-te						no
+de-transporte-004	de	transporte	2	A1	palabra	de ida	einfach	AIN-faj						no
+de-transporte-005	de	transporte	2	A1	palabra	de ida y vuelta	hin und zurück	hin unt tsu-RÜK						no
+de-transporte-006	de	transporte	2	A1	palabra	la estación de tren	der Bahnhof	der BAN-hof						no
+de-transporte-007	de	transporte	2	A2	palabra	el andén	der Bahnsteig	der BAN-shtaik						no
+de-transporte-008	de	transporte	2	A2	palabra	el retraso	die Verspätung	di fer-SHPE-tung						no
+de-transporte-009	de	transporte	2	A1	frase	¿Cuándo pasa el próximo bus?	Wann kommt der nächste Bus?	van komt der NEJS-te bus						no
+de-transporte-010	de	transporte	2	A1	frase	¿Este bus va a Scheffau?	Fährt dieser Bus nach Scheffau?	fert DI-sa bus naj SHE-fau						no
+de-transporte-011	de	transporte	2	A1	frase	Un billete a Kufstein, por favor.	Eine Fahrkarte nach Kufstein, bitte.	AI-ne FAR-kar-te naj KUF-shtain, BI-te						no
+de-transporte-012	de	transporte	2	A2	frase	¿Dónde tengo que hacer transbordo?	Wo muss ich umsteigen?	vo mus ij UM-shtai-guen						no
+de-transporte-013	de	transporte	2	A1	palabra	el telecabina	die Gondel	di GON-del						no
+de-salud-001	de	salud	2	A1	palabra	la farmacia	die Apotheke	di a-po-TE-ke						no
+de-salud-002	de	salud	2	A1	palabra	el médico / la médica	der Arzt / die Ärztin	der artst / di ERTS-tin						no
+de-salud-003	de	salud	2	A1	palabra	la cita	der Termin	der ter-MIN						no
+de-salud-004	de	salud	2	A2	palabra	la receta	das Rezept	das re-TSEPT						no
+de-salud-005	de	salud	2	A1	frase	Me encuentro mal.	Mir ist schlecht.	mir ist shlejt					También «tengo náuseas».	no
+de-salud-006	de	salud	2	A1	frase	Estoy enfermo.	Ich bin krank.	ij bin krank						no
+de-salud-007	de	salud	2	A1	palabra	el dolor de cabeza	das Kopfweh	das KOPF-ve						no
+de-salud-008	de	salud	2	A1	palabra	el dolor de garganta	das Halsweh	das HALS-ve						no
+de-salud-009	de	salud	2	A1	palabra	la fiebre	das Fieber	das FI-ba						no
+de-salud-010	de	salud	2	A2	palabra	el analgésico	die Schmerztablette	di SHMERTS-ta-ble-te						no
+de-salud-011	de	salud	2	A2	palabra	la baja médica	der Krankenstand	der KRAN-ken-shtant					Avisa al jefe enseguida, antes del turno. Muchas empresas piden el papel del médico desde el primer día.	no
+de-salud-012	de	salud	2	A1	frase	Necesito un médico.	Ich brauche einen Arzt.	ij BRAU-je AI-nen artst						no
+de-salud-013	de	salud	2	A1	palabra	la ambulancia	die Rettung	di RE-tung					Austria: 144. Emergencias en toda Europa: 112.	no
+de-banco-dinero-001	de	banco-dinero	2	A1	palabra	el banco	die Bank	di bank						no
+de-banco-dinero-002	de	banco-dinero	2	A1	palabra	el cajero automático	der Bankomat	der ban-ko-MAT					Austriaco. En Alemania, «der Geldautomat».	no
+de-banco-dinero-003	de	banco-dinero	2	A2	frase	sacar dinero	Geld abheben	guelt AP-he-ben						no
+de-banco-dinero-004	de	banco-dinero	2	A2	palabra	la tarjeta del banco	die Bankomatkarte	di ban-ko-MAT-kar-te						no
+de-banco-dinero-005	de	banco-dinero	2	A2	palabra	la transferencia	die Überweisung	di ü-ba-VAI-sung						no
+de-banco-dinero-006	de	banco-dinero	2	A2	frase	Quiero abrir una cuenta.	Ich möchte ein Konto eröffnen.	ij MÖJ-te ain KON-to er-Ö-fnen						no
+de-banco-dinero-007	de	banco-dinero	2	A2	frase	Mi tarjeta no funciona.	Meine Karte funktioniert nicht.	MAI-ne KAR-te funk-tsio-NIRT nijt						no
+de-banco-dinero-008	de	banco-dinero	2	A2	palabra	el cambio (dinero que te devuelven)	das Wechselgeld	das VEK-sel-guelt						no
+de-banco-dinero-009	de	banco-dinero	2	A1	palabra	las monedas	die Münzen	di MÜN-tsen						no
+de-banco-dinero-010	de	banco-dinero	2	A1	palabra	el billete (de dinero)	der Schein	der shain						no
+de-ocio-001	de	ocio	2	A1	palabra	la biblioteca (municipal)	die Bücherei	di bü-je-RAI					En los pueblos se dice así; la de la universidad es «die Bibliothek».	no
+de-ocio-002	de	ocio	2	A1	frase	¿Está libre este sitio?	Ist hier frei?	ist hir frai						no
+de-ocio-003	de	ocio	2	A1	frase	¿Puedo estudiar aquí?	Darf ich hier lernen?	darf ij hir LER-nen						no
+de-ocio-004	de	ocio	2	A1	frase	¿A qué hora cierran?	Wann machen Sie zu?	van MA-jen si tsu						no
+de-ocio-005	de	ocio	2	A1	frase	Una cerveza, por favor.	Ein Bier, bitte.	ain bir, BI-te						no
+de-ocio-006	de	ocio	2	A2	palabra	una caña grande (medio litro)	ein Krügerl	ain KRÜ-gal					Austriaco. La pequeña (0,3 l) es «ein Seidl».	no
+de-ocio-007	de	ocio	2	A1	frase	Otra, por favor.	Noch eins, bitte.	noj ains, BI-te						no
+de-ocio-008	de	ocio	2	A1	frase	¡La cuenta, por favor!	Zahlen, bitte!	TSA-len, BI-te						no
+de-ocio-009	de	ocio	2	A2	frase	Quédese el cambio.	Passt so.	past so					Al pagar se suele redondear un poco como propina.	no
+de-ocio-010	de	ocio	2	A1	frase	¿Hablamos en alemán?	Sprechen wir Deutsch?	SHPRE-jen vir doitsh						no
+de-ocio-011	de	ocio	2	A1	frase	¿Qué haces el fin de semana?	Was machst du am Wochenende?	vas majst du am VO-jen-en-de						no
+de-ocio-012	de	ocio	2	A2	palabra	bajar en trineo	rodeln	RO-deln					Muy tirolés: hay pistas de trineo iluminadas por la noche.	no
