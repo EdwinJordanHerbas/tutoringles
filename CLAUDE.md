@@ -120,6 +120,10 @@ Edwin estudia con el método de los lugares y lo va incorporando poco a poco.
 - **HOY** en inglés y alemán enseña la tarjeta del Tirol (`pintarTirolHoy` en plan.js): cuenta atrás
   hasta el 10-dic, luego semana y día, y tres pasos a un toque (palabras, palacio, diario). Accesos
   rápidos con Palacio y Progreso. El Diario antes de llegar dice cuántos días faltan.
+- **TRABAJO empieza por la cocina** (migración 42, por sector y título): la sesión de 5 minutos coge
+  la primera situación sin terminar, así que el orden decide qué se practica.
+- **En papel**: `tools/contenido/palacio.py` (guía + planos en blanco, lee `lib/palacio.js` con node)
+  y la agenda con el recorrido del palacio en el día y en la revisión semanal.
 
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
@@ -725,7 +729,7 @@ Tetris → `_25` vocabulario de francés (217, **el orden de las filas es el ord
 `_31` comprensión por idioma y Cambridge sin fecha → `_32` comprensión oral y escrita en francés → `_33` francés de restauración y estación →
 `_34` IA → `_35` el crédito de la IA es mensual (tope a 90 $) → `_36` atención al público y venta en
 francés (6 situaciones y 54 fórmulas, las primeras de la cola) → `_37` alemán e inglés para trabajar →
-`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio → `_41` palacio de la memoria. **Si se reaplica la 26, reaplicar
+`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio → `_41` palacio de la memoria → `_42` en TRABAJO, primero la cocina (la entrevista ya pasó). **Si se reaplica la 26, reaplicar
 después la 36**: la 26 regenera las líneas de todo el sector.
 
 **Una migración nueva se llama `migration_NN_algo.sql`** (NN = siguiente número) y trae su
