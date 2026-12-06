@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="src/css/ia.css">
 <link rel="stylesheet" href="src/css/charla.css">
 <link rel="stylesheet" href="src/css/diario.css">
+<link rel="stylesheet" href="src/css/palacio.css">
 <link rel="stylesheet" href="src/css/animations.css">
 </head>
 <body>
@@ -211,6 +212,16 @@
           <span class="quick-icon"><img src="src/img/icons/exam.png" alt="" class="ico"></span>
           <span>Examen</span>
         </button>
+        <!-- El palacio de la memoria (cuelga de PALABRAS) y el progreso, que
+             antes sólo estaba en un icono sin etiqueta de la cabecera. -->
+        <button class="quick-btn" onclick="goTo('palacio')">
+          <span class="quick-icon"><img src="src/img/icons/idea.png" alt="" class="ico"></span>
+          <span>Palacio</span>
+        </button>
+        <button class="quick-btn" onclick="goTo('progreso')">
+          <span class="quick-icon"><img src="src/img/icons/prog.png" alt="" class="ico"></span>
+          <span>Progreso</span>
+        </button>
       </div>
 
       <!-- Racha semanal -->
@@ -314,6 +325,12 @@
     <!-- ── DIARIO ───────────────────────────────────────── -->
     <!-- La agenda impresa en el móvil (6-dic-2026): día, semana y mes. Cuelga
          de HOY, como Reglas o Escribir: no tiene pestaña propia. -->
+    <!-- ── PALACIO DE LA MEMORIA (cuelga de PALABRAS) ─────── -->
+    <div class="sec" id="sec-palacio">
+      <div class="sec-title">PALACIO DE LA MEMORIA</div>
+      <div id="palacio-content"><div class="empty-state">Cargando...</div></div>
+    </div>
+
     <div class="sec" id="sec-diario">
       <div class="sec-title">DIARIO</div>
       <div id="diario-content">
@@ -377,5 +394,6 @@
 <script src="src/js/ia.js"></script>
 <script src="src/js/charla.js"></script>
 <script src="src/js/diario.js"></script>
+<script src="src/js/palacio.js"></script>
 </body>
 </html>

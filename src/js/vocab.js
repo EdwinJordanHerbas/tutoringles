@@ -25,6 +25,8 @@ async function initVocab() {
       <button class="filter-chip"        data-filter="new"      onclick="setVocabFilter('new')">Nuevas</button>
       <button class="filter-chip"        data-filter="mastered" onclick="setVocabFilter('mastered')">Dominadas</button>
       <button class="filter-chip"        data-filter="add"      onclick="setVocabFilter('add')">+ Añadir</button>
+      <!-- El palacio de la memoria vive en su propia sección, pero se llega desde aquí -->
+      <button class="filter-chip"        data-filter="palacio"  onclick="goTo('palacio')">Palacio</button>
     </div>
     <div id="vocab-main"></div>
   `;
@@ -95,6 +97,7 @@ function renderFlashCard() {
 
   _currentCard   = _reviewQueue[0];
   _cardRevealed  = false;
+  _cardInversa   = cartaInversa(_currentCard);
   const total    = _sessionCorrect + _sessionWrong + _reviewQueue.length;
   const done     = _sessionCorrect + _sessionWrong;
   const pct      = total > 0 ? Math.round((done / total) * 100) : 0;
@@ -104,23 +107,38 @@ function renderFlashCard() {
       <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
       <div class="progress-label">${done} / ${total} · ${_reviewQueue.length} restantes</div>
     </div>
-    <div class="flash-card anim-slide-up" id="flash-card" onclick="revealCard()">
+    <div class="flash-card anim-slide-up ${_cardInversa ? 'flash-inversa' : ''}" id="flash-card" onclick="revealCard()">
       <div style="position:relative;width:100%">
-        <span class="badge badge-${(_currentCard.level||'b1').toLowerCase()}" style="position:absolute;top:0;right:0">${_currentCard.level || ''}</span>
-        <span class="badge" style="position:absolute;top:0;left:0;font-size:0.5rem">${_currentCard.category || ''}</span>
+        <span class="badge badge-${escaparAttr((_currentCard.level||'b1').toLowerCase())}" style="position:absolute;top:0;right:0">${escaparHtml(_currentCard.level || '')}</span>
+        <span class="badge" style="position:absolute;top:0;left:0;font-size:0.5rem">${_cardInversa ? 'ES → ' + escaparHtml((_currentCard.lang || 'en').toUpperCase()) : escaparHtml(_currentCard.category || '')}</span>
       </div>
-      <div class="flash-word">${_currentCard.word}</div>
+      ${_cardInversa ? `
+      <!-- Al revés (repaso doble): del español al idioma, que es lo difícil —
+           producir la palabra— y lo que pide el turno. -->
+      <div class="flash-word">${escaparHtml(_currentCard.translation)}</div>
+      <div id="card-hint" style="font-size:0.78rem;color:var(--text-3);margin-top:8px">
+        ¿Cómo se dice en ${nombreIdiomaCarta(_currentCard)}? <b>Dilo en voz alta</b> y toca para ver.
+      </div>
+      <div id="card-back" style="display:none">
+        <div class="flash-word" style="margin-top:6px">${escaparHtml(_currentCard.word)}</div>
+        ${pronDeCarta(_currentCard)}
+        ${_currentCard.audio_hint ? `<div style="font-size:0.75rem;color:var(--text-3)">${escaparHtml(_currentCard.audio_hint)}</div>` : ''}
+        <div id="carta-palacio"></div>
+      </div>
+    </div>` : `
+      <div class="flash-word">${escaparHtml(_currentCard.word)}</div>
       <!-- La figurada va en la CARA DE DELANTE a propósito: hay que verla
            antes de decir la palabra, no después de haberla dicho mal. -->
       ${pronDeCarta(_currentCard)}
       <div id="card-hint" style="font-size:0.7rem;color:var(--text-3);margin-top:4px">
-        ${_currentCard.audio_hint ? _currentCard.audio_hint : 'Toca para revelar'}
+        ${_currentCard.audio_hint ? escaparHtml(_currentCard.audio_hint) : 'Toca para revelar'}
       </div>
       <div id="card-back" style="display:none">
-        <div class="flash-translation">${_currentCard.translation}</div>
-        ${_currentCard.example_sentence ? `<div class="flash-example">"${_currentCard.example_sentence}"</div>` : ''}
+        <div class="flash-translation">${escaparHtml(_currentCard.translation)}</div>
+        ${_currentCard.example_sentence ? `<div class="flash-example">"${escaparHtml(_currentCard.example_sentence)}"</div>` : ''}
+        <div id="carta-palacio"></div>
       </div>
-    </div>
+    </div>`}
     <div id="review-actions" style="display:none">
       <!-- FSRS necesita cuatro grados, no dos: la diferencia entre "me ha
            costado" y "me ha salido solo" es la que ajusta la dificultad. -->
@@ -140,7 +158,7 @@ function renderFlashCard() {
       </div>
     </div>
     <div id="reveal-hint" style="text-align:center;font-size:0.7rem;color:var(--text-4);margin-top:8px">
-      Toca la tarjeta para ver la traducción
+      Toca la tarjeta para ver ${_cardInversa ? 'la respuesta' : 'la traducción'}
     </div>
   `;
 }
@@ -177,9 +195,40 @@ function pronDeCarta(carta) {
     </div>`;
 }
 
+// ── REPASO DOBLE ────────────────────────────────────────
+// Cada palabra se repasa en los dos sentidos, como en Anki: la primera vez,
+// del idioma al español (reconocer); después, un día sí y otro no, del español
+// al idioma (producir), que es lo que hace falta en el turno.
+let _cardInversa = false;
+function cartaInversa(c) {
+  if (!c || !c.reps) return false;
+  const dia = Math.floor(Date.parse(hoyLocal()) / 86400000);
+  return (Number(c.word_id || c.id) + dia) % 2 === 1;
+}
+const nombreIdiomaCarta = (c) => ({ de: 'alemán', fr: 'francés' }[c?.lang] || 'inglés');
+
+// Dónde está guardada la palabra en el palacio de la memoria, o el botón para
+// guardarla. Se pide al darle la vuelta: no hace falta antes.
+async function palCartaRefrescar() {
+  const caja = document.getElementById('carta-palacio');
+  const c = _currentCard;
+  if (!caja || !c || typeof palDesdeCarta !== 'function') return;
+  try {
+    const sitios = await apiGet(`/palacio/palabra/${c.word_id || c.id}`);
+    if (c !== _currentCard) return;
+    caja.innerHTML = sitios.length ? sitios.map((s) => `
+      <div class="pal-en-carta" onclick="event.stopPropagation()">En tu palacio: <b>${escaparHtml(s.palacio)}</b>, sitio ${s.orden} · ${escaparHtml(s.lugar)}
+        ${s.clave || s.imagen ? `<div style="font-style:italic;margin-top:2px">${s.clave ? `«${escaparHtml(s.clave)}» ` : ''}${escaparHtml(s.imagen)}</div>` : ''}</div>`).join('')
+      : `<button class="btn btn-ghost btn-sm pal-carta-btn" onclick="event.stopPropagation(); palDesdeCarta(_currentCard)">GUARDAR EN EL PALACIO</button>`;
+  } catch { /* sin palacio, la tarjeta sigue igual */ }
+}
+
 function revealCard() {
   if (_cardRevealed) return;
   _cardRevealed = true;
+  palCartaRefrescar();
+  // Al revés, al darle la vuelta suena: así compruebas lo que acabas de decir.
+  if (_cardInversa && typeof pronDecir === 'function') pronDecir(_currentCard.word, 1);
   document.getElementById('card-back').style.display    = 'block';
   document.getElementById('card-hint').style.display    = 'none';
   document.getElementById('review-actions').style.display = 'block';

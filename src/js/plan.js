@@ -32,32 +32,56 @@ function abrirEntrevista() {
   charlaAbrir(ENTREVISTA_ESCENA);
 }
 
+// Fechas del Tirol: las mismas que la agenda impresa (contenido/agenda).
+const TIROL_LLEGADA = '2026-12-10';
+const TIROL_FIN = '2027-03-14';
+
+function pintarTirolHoy(card) {
+  const hoy = hoyLocal();
+  const dias = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+  const aleman = _idioma === 'de';
+  let cab, sub;
+  if (hoy < TIROL_LLEGADA) {
+    const n = dias(hoy, TIROL_LLEGADA);
+    cab = n === 1 ? 'Mañana llegas al Tirol' : `Faltan ${n} días para el Tirol`;
+    sub = 'Lo que más rinde ahora: las palabras de la cocina en los dos sentidos y la chuleta impresa en el bolsillo.';
+  } else if (hoy <= TIROL_FIN) {
+    const d = dias(TIROL_LLEGADA, hoy) + 1;
+    // Semanas de lunes a domingo, como la agenda: la 1 es la de la llegada.
+    const desdeLunes = (new Date(TIROL_LLEGADA + 'T00:00:00Z').getUTCDay() + 6) % 7;
+    cab = `Semana ${Math.floor((d - 1 + desdeLunes) / 7) + 1} en el Tirol · día ${d}`;
+    sub = aleman ? 'Alemán para los compañeros y los clientes: lo que oyes en el turno, esta noche al diario y al palacio.'
+                 : 'Inglés con el jefe y para el B2 de HOK: lo que oyes en el turno, esta noche al diario y al palacio.';
+  } else {
+    cab = 'Temporada terminada';
+    sub = 'Ahora, el B2 y la solicitud a HOK. Sigue con las palabras y el palacio.';
+  }
+  card.innerHTML = `
+    <div class="card-title">${aleman ? 'ALEMÁN' : 'INGLÉS'} PARA EL TIROL</div>
+    <div class="tirol-cab">${escaparHtml(cab)}</div>
+    <p style="font-size:0.8rem;color:var(--text-2);line-height:1.55;margin:4px 0 10px">${escaparHtml(sub)}</p>
+    <div class="tirol-pasos">
+      <button class="tirol-paso" onclick="goTo('vocab')"><span class="tirol-paso-n">1</span><span><b>Repasar palabras</b><small id="tirol-due">las que tocan hoy</small></span><span class="tirol-paso-f">›</span></button>
+      <button class="tirol-paso" onclick="goTo('palacio')"><span class="tirol-paso-n">2</span><span><b>Recorrer tu palacio</b><small>de cabeza, en voz alta</small></span><span class="tirol-paso-f">›</span></button>
+      <button class="tirol-paso" onclick="goTo('diario')"><span class="tirol-paso-n">3</span><span><b>Diario de hoy</b><small>palabras del turno y cómo te ha ido</small></span><span class="tirol-paso-f">›</span></button>
+    </div>`;
+  // El número de pendientes ya lo pide HOY para su tarjeta: se copia de ahí.
+  setTimeout(() => {
+    const due = document.getElementById('due-count')?.textContent;
+    const el = document.getElementById('tirol-due');
+    if (el && due && !/^0 /.test(due)) el.textContent = due;
+  }, 1500);
+}
+
 async function loadPlanToday() {
   const card = document.getElementById('plan-card');
   if (!card) return;
   // El plan de 30 días es del inglés (examen con fecha). El francés va por
   // fases sin calendario: ver lib/fases.js.
   if (typeof _idioma !== 'undefined' && _idioma === 'fr') return pintarFasesFrances(card);
-  // El alemán no tiene plan por días: va de la entrevista y del trabajo en el
-  // hotel, y lo que toca cada día lo dice la sesión.
-  if (typeof _idioma !== 'undefined' && _idioma === 'de') {
-    card.innerHTML = `
-      <div class="card-title">ALEMÁN PARA EL HOTEL</div>
-      <p style="font-size:0.8rem;color:var(--text-2);line-height:1.6">
-        Empiezas desde cero: TRABAJO tiene la entrevista y las primeras semanas en la cocina, y PALABRAS, lo que vas a oír.
-      </p>`;
-    return;
-  }
-  // El inglés ya no va al examen con fecha: va de conseguir trabajo fuera.
-  // El Cambridge sigue en Examen, sin plan por días.
-  if (typeof _idioma === 'undefined' || _idioma === 'en') {
-    card.innerHTML = `
-      <div class="card-title">INGLÉS PARA TRABAJAR</div>
-      <p style="font-size:0.8rem;color:var(--text-2);line-height:1.6">
-        De A2 a B1 con lo que vas a usar: entrevistas, cocina, hotel y fábrica. Empieza por EMPEZAR y sigue en TRABAJO.
-      </p>`;
-    return;
-  }
+  // Inglés y alemán van del Tirol (6-dic-2026): cuenta atrás hasta llegar,
+  // y después la semana en la que estás y lo que toca hoy, a un toque.
+  if (typeof _idioma === 'undefined' || _idioma === 'en' || _idioma === 'de') return pintarTirolHoy(card);
   try {
     const p = await apiGet('/curriculum/today');
     if (!p) return;
