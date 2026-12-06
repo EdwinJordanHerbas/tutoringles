@@ -25,6 +25,13 @@ function diarioSumar(f, n) {
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
 }
+// Antes de llegar decía «semana 0» (o negativa): ahora, cuántos días faltan.
+function diarioSubDia(fecha, semana) {
+  if (semana >= 1) return `semana ${semana} en el Tirol`;
+  const n = Math.round((Date.parse('2026-12-10') - Date.parse(fecha)) / 86400000);
+  return n > 0 ? `faltan ${n} día${n === 1 ? '' : 's'} para el Tirol` : '';
+}
+
 function diarioNombreDia(f) {
   const d = new Date(f + 'T00:00:00Z');
   const dia = DIARIO_DIAS[(d.getUTCDay() + 6) % 7];
@@ -120,7 +127,7 @@ async function diarioPintarDia(caja) {
       <textarea class="field-input diario-txt" rows="${filas}" data-campo="${campo}" placeholder="${ph}" oninput="diarioCambio(this)">${v(campo)}</textarea></div>`;
 
   caja.innerHTML = `
-    ${diarioCabecera(diarioNombreDia(r.fecha), `semana ${plan.semana ?? ''}`)}
+    ${diarioCabecera(diarioNombreDia(r.fecha), diarioSubDia(r.fecha, plan.semana))}
     ${hitos}
     <div class="glass-card">
       <div class="diario-fila">

@@ -251,13 +251,13 @@ const NAV_COUNT    = NAV_SECTIONS.length;
 // Todas las secciones a las que se puede ir. Estas no tienen pestaña propia:
 // 'gram' y 'exam' se entran desde HOY, y 'progreso' y 'ajustes' desde la
 // cabecera.
-const SECTIONS = [...NAV_SECTIONS, 'gram', 'exam', 'escribir', 'progreso', 'ajustes', 'charla', 'diario'];
+const SECTIONS = [...NAV_SECTIONS, 'gram', 'exam', 'escribir', 'progreso', 'ajustes', 'charla', 'diario', 'palacio'];
 
 // Secciones que son "hijas" de una pestaña: mientras estás dentro, la pestaña
 // madre se queda marcada para no perder de vista dónde estás. Gramática y
 // Examen ya no cuelgan de ninguna: son destinos sueltos y la barra se apaga.
 // CONVERSAR (la conversación con IA) cuelga de HABLAR.
-const PESTANA_MADRE = { charla: 'speak', diario: 'hoy' };
+const PESTANA_MADRE = { charla: 'speak', diario: 'hoy', palacio: 'vocab' };
 
 /**
  * `render: false` entra en la sección pero NO dispara su carga automática. Lo
@@ -305,7 +305,7 @@ function goTo(sec, opts = {}) {
 
   // Disparar render de sección si existe
   if (opts.render === false) return;
-  const renders = { work: renderWork, vocab: renderVocab, speak: renderSpeak, pron: renderPron, gram: renderGrammar, exam: renderExam, escribir: renderEscribir, progreso: renderProgress, ajustes: renderSettings, charla: renderCharla, diario: renderDiario };
+  const renders = { work: renderWork, vocab: renderVocab, speak: renderSpeak, pron: renderPron, gram: renderGrammar, exam: renderExam, escribir: renderEscribir, progreso: renderProgress, ajustes: renderSettings, charla: renderCharla, diario: renderDiario, palacio: renderPalacio };
   if (renders[sec]) renders[sec]();
 }
 

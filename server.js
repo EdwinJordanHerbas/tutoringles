@@ -3331,6 +3331,11 @@ app.put('/diario/mes/:fecha', async (req, res) => {
   } catch (e) { fallo(res, e); }
 });
 
+// ════════════════════════════════════════════════════════
+// PALACIO DE LA MEMORIA y frases de HABLAR (6-dic-2026). Ver lib/rutas-palacio.js.
+// ════════════════════════════════════════════════════════
+require('./lib/rutas-palacio')(app, { db, pool, PROFILE_ID, todayStr, fallo, figurarSi, idiomaDe });
+
 // ── Arranque ─────────────────────────────────────────────
 app.listen(PORT, () => {
   console.log(`TutorIngles Backend v1.0 · :${PORT}`);

@@ -90,19 +90,46 @@ const iaSpeakLang = () => {
 // ── INIT ─────────────────────────────────────────────────
 // `forzar` lo usa el botón de VOLVER de una tarea del oral: esa tarea ha pintado
 // encima de esta sección, así que hay que repintarla aunque ya estuviera hecha.
-function initSpeak(forzar = false) {
+async function initSpeak(forzar = false) {
   const container = document.getElementById('speak-content');
   if (!container || (_speakInited && !forzar)) return;
   _speakInited = true;
-  renderSpeakSection();
+  await speakCargarFrases();
+  renderSpeakSection(true);
 }
 
-function renderSpeakSection() {
+// ── FRASES A TU NIVEL (6-dic-2026) ───────────────────────
+// En inglés y alemán la frase sale de las que ya estudias en PALABRAS (la
+// cocina del Tirol, hasta B1), con su traducción y su figurada. Antes salía de
+// una lista fija para el C1 («In my opinion, this raises a number of
+// concerns») con un nivel real A2-B1. La lista local queda de reserva.
+let _speakFrasesSrv = { lang: null, lista: [] };
+async function speakCargarFrases() {
+  const lang = typeof _idioma !== 'undefined' ? _idioma : 'en';
+  if (lang === 'fr' || _speakFrasesSrv.lang === lang) return;
+  try {
+    const filas = await apiGet(`/hablar/frases?lang=${lang}`);
+    _speakFrasesSrv = { lang, lista: (filas || []).map((f) => ({
+      phrase: f.word, level: f.level || 'A2', topic: 'Tu trabajo', es: f.translation, fig: f.audio_hint || '', pron: f.pron || null })) };
+  } catch { _speakFrasesSrv = { lang, lista: [] }; }
+}
+function speakBanco() {
+  const lang = typeof _idioma !== 'undefined' ? _idioma : 'en';
+  if (_speakFrasesSrv.lang === lang && _speakFrasesSrv.lista.length) return _speakFrasesSrv.lista;
+  // Reserva: la lista local, sin pasarse de nivel en inglés.
+  const b = frasesDelIdioma();
+  return b === SPEAKING_PHRASES ? b.filter((f) => ['A1', 'A2', 'B1'].includes(f.level)) : b;
+}
+
+function renderSpeakSection(delDia = false) {
   const container = document.getElementById('speak-content');
-  const banco     = frasesDelIdioma();
-  const frances   = banco === SPEAKING_PHRASES_FR;
-  const aleman    = banco === SPEAKING_PHRASES_DE;
-  _currentPhrase  = banco[Math.floor(Math.random() * banco.length)];
+  const idioma    = frasesDelIdioma();
+  const frances   = idioma === SPEAKING_PHRASES_FR;
+  const aleman    = idioma === SPEAKING_PHRASES_DE;
+  const banco     = speakBanco();
+  // La primera de cada día es fija (es «la frase del día»); SIGUIENTE da otra al azar.
+  const dia = Math.floor(Date.parse(hoyLocal()) / 86400000);
+  _currentPhrase  = banco[delDia ? dia % banco.length : Math.floor(Math.random() * banco.length)];
   // Frase nueva, intento nuevo: lo de la anterior no puede acabar guardado (o
   // marcando HABLAR) con ésta.
   _lastTranscript = '';
@@ -117,9 +144,11 @@ function renderSpeakSection() {
         <span class="badge badge-${_currentPhrase.level.toLowerCase()}">${_currentPhrase.level}</span>
       </div>
       <div class="speak-phrase" id="speak-phrase">"${escaparHtml(_currentPhrase.phrase)}"</div>
-      <div id="speak-pron"></div>
-      <div style="font-size:0.65rem;color:var(--text-3);margin-bottom:16px;font-family:var(--font-mono)">
-        TOPIC: ${escaparHtml(_currentPhrase.topic.toUpperCase())}
+      <div id="speak-pron">${_currentPhrase.fig ? `<div class="pal-fig-texto" style="text-align:center;margin:4px 0">${escaparHtml(_currentPhrase.fig)}</div>` : ''}</div>
+      ${_currentPhrase.es ? `<div style="text-align:center;font-size:0.85rem;color:var(--text-2);margin:4px 0 8px">= ${escaparHtml(_currentPhrase.es)}</div>` : ''}
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.65rem;color:var(--text-3);margin-bottom:16px;font-family:var(--font-mono)">
+        <span>${escaparHtml(_currentPhrase.topic.toUpperCase())}</span>
+        <button class="btn btn-ghost btn-sm" onclick="nextPhrase()" style="width:auto;padding:4px 10px">OTRA FRASE ↻</button>
       </div>
       <div style="display:flex;justify-content:center;gap:20px;align-items:center;margin-bottom:14px">
         <button class="btn btn-subtle" onclick="speakPhrase()" title="Escuchar" style="min-width:auto;padding:12px 16px"><img src="src/img/icons/listen.png" alt="" class="ico"> ESCUCHAR</button>
@@ -170,6 +199,7 @@ function renderSpeakSection() {
          filas desde julio. Su sitio es éste, que es la pestaña de hablar.
          El servidor da las del idioma activo: en francés, las de hablar de
          ti (B1) y el exposé y el debate del DALF. -->
+    ${!frances && !aleman ? `<details class="ia-plegable glass-card" style="margin-top:8px"><summary>Más adelante: el oral del examen (B2-C1)</summary>` : ''}
     <div class="glass-card-accent" style="margin-top:8px;${aleman ? 'display:none' : ''}">
       <div class="card-title">${frances ? 'EL ORAL EN FRANCÉS' : 'LAS 4 PARTES DEL ORAL · C1'}</div>
       <p style="font-size:0.72rem;color:var(--text-3);margin-bottom:10px">
@@ -189,6 +219,7 @@ function renderSpeakSection() {
         • Habla de forma <strong>natural y fluida</strong>, no perfecta
       </div>
     </div>
+    ${!frances && !aleman ? '</details>' : ''}
 
     <div class="glass-card">
       <div class="card-title">HISTORIAL DE HOY</div>
@@ -201,7 +232,11 @@ function renderSpeakSection() {
   // Vive en writing.js (comparte pantalla con las tareas escritas del C1).
   if (typeof loadSpeakingTasks === 'function') loadSpeakingTasks();
   // La figurada es del inglés.
-  if (!frances && !aleman) cargarPronFrase();
+  if (!frances && !aleman) {
+    if (_currentPhrase.pron && typeof pronFrase === 'function') {
+      document.getElementById('speak-pron').innerHTML = pronFrase(_currentPhrase.pron);
+    } else cargarPronFrase();
+  }
 }
 
 /**

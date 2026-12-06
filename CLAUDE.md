@@ -28,7 +28,7 @@ gratis** (ver "Despliegue").
 |---|---|
 | `npm start` | `node server.js` |
 | `npm run migrate` | `tools/migrar.js`: aplica las migraciones que falten y carga el diccionario |
-| `npm test` | `node --test` — tests nativos de Node (180, de los que 16 se saltan sin servidor) |
+| `npm test` | `node --test` — tests nativos de Node (187, de los que 13 se saltan sin servidor) |
 | `npm run test:fsrs` | tests del algoritmo de repetición espaciada |
 | `node tools/generar-lexico.js` | regenera el diccionario de pronunciación |
 
@@ -99,6 +99,31 @@ migraciones: `vocabulario/<idioma>.tsv` (una entrada por línea, con figurada, n
   idioma se reutiliza, y quitarla del diario no borra la tarjeta. El plan (metas del mes y fechas)
   sale de los mismos TSV que la agenda impresa. «COPIAR LA SEMANA PARA CLAUDE» deja en el
   portapapeles los números y la revisión para pedir ajustes del plan.
+
+## Palacio de la memoria y repaso a fondo (6-dic-2026)
+
+Edwin estudia con el método de los lugares y lo va incorporando poco a poco.
+
+- **PALACIO** (`src/js/palacio.js`, sección `palacio`, cuelga de PALABRAS; migración 41; rutas en
+  `lib/rutas-palacio.js`, montadas al final de server.js; lógica en `lib/palacio.js`). Un palacio
+  tiene sitios en orden y en cada sitio palabras de `words` con su gancho (algo en español que suena
+  parecido) y su imagen. Cinco plantillas (casa, oficina, bloque de pisos, cocina del restaurante, camino al trabajo) y la guía
+  de cuatro pasos con dos ejemplos (con figurada; el alemán con *). **RECORRER**: sitio por sitio,
+  primero se dice de cabeza y luego se mira; **lo olvidado vuelve HOY a la cola del SRS**
+  (`next_review_date = LEAST(…, hoy)`). Colocar una palabra que no estaba en el SRS la mete.
+- **PALABRAS repasa en los dos sentidos** (`cartaInversa` en vocab.js): la primera vez del idioma al
+  español; después, un día sí y otro no, del español al idioma, y al darle la vuelta suena. Al darle
+  la vuelta enseña dónde está en el palacio o el botón GUARDAR EN EL PALACIO.
+- **HABLAR ya no se pasa de nivel**: la frase sale de `/hablar/frases` (las frases enteras que ya
+  estudias, hasta B1, con traducción y figurada); la del día es fija y OTRA FRASE da otra. Lo del
+  oral del C1 en inglés va plegado («Más adelante»).
+- **HOY** en inglés y alemán enseña la tarjeta del Tirol (`pintarTirolHoy` en plan.js): cuenta atrás
+  hasta el 10-dic, luego semana y día, y tres pasos a un toque (palabras, palacio, diario). Accesos
+  rápidos con Palacio y Progreso. El Diario antes de llegar dice cuántos días faltan.
+- **TRABAJO empieza por la cocina** (migración 42, por sector y título): la sesión de 5 minutos coge
+  la primera situación sin terminar, así que el orden decide qué se practica.
+- **En papel**: `tools/contenido/palacio.py` (guía + planos en blanco, lee `lib/palacio.js` con node)
+  y la agenda con el recorrido del palacio en el día y en la revisión semanal.
 
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
@@ -704,7 +729,7 @@ Tetris → `_25` vocabulario de francés (217, **el orden de las filas es el ord
 `_31` comprensión por idioma y Cambridge sin fecha → `_32` comprensión oral y escrita en francés → `_33` francés de restauración y estación →
 `_34` IA → `_35` el crédito de la IA es mensual (tope a 90 $) → `_36` atención al público y venta en
 francés (6 situaciones y 54 fórmulas, las primeras de la cola) → `_37` alemán e inglés para trabajar →
-`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio. **Si se reaplica la 26, reaplicar
+`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio → `_41` palacio de la memoria → `_42` en TRABAJO, primero la cocina (la entrevista ya pasó). **Si se reaplica la 26, reaplicar
 después la 36**: la 26 regenera las líneas de todo el sector.
 
 **Una migración nueva se llama `migration_NN_algo.sql`** (NN = siguiente número) y trae su

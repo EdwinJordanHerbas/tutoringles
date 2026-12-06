@@ -3,7 +3,7 @@
 //  · Estáticos (css/js/fuentes):     cache-first con actualización en segundo plano
 //  · Navegación (index.html):        network-first con fallback a caché (offline)
 //  · API (/words, /stats, etc.):     siempre red — nunca cachear datos dinámicos
-const VERSION     = 'tutoringles-v41';
+const VERSION     = 'tutoringles-v42';
 const STATIC_CACHE = `${VERSION}-static`;
 
 const PRECACHE = [
@@ -19,6 +19,7 @@ const PRECACHE = [
   '/src/css/ia.css',
   '/src/css/charla.css',
   '/src/css/diario.css',
+  '/src/css/palacio.css',
   '/src/css/animations.css',
   '/src/js/app.js',
   '/src/js/voz.js',
@@ -41,7 +42,8 @@ const PRECACHE = [
   '/src/js/tetris.js',
   '/src/js/ia.js',
   '/src/js/charla.js',
-  '/src/js/diario.js'
+  '/src/js/diario.js',
+  '/src/js/palacio.js'
 ];
 
 // Rutas de API — nunca pasan por caché
@@ -51,7 +53,7 @@ const API_PREFIXES = [
   '/exam-attempts', '/exam-questions', '/exam-quiz', '/curriculum', '/diagnostico',
   '/plan', '/stats', '/config', '/auth', '/health', '/pronunciation',
   '/sesion-diaria', '/push', '/situations', '/tracks', '/profile', '/reading', '/listening', '/writing', '/speaking',
-  '/idioma', '/tetris', '/ia'
+  '/idioma', '/tetris', '/ia', '/palacio', '/hablar'
 ];
 
 self.addEventListener('install', (event) => {
