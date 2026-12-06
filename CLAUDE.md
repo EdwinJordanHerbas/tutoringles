@@ -28,7 +28,7 @@ gratis** (ver "Despliegue").
 |---|---|
 | `npm start` | `node server.js` |
 | `npm run migrate` | `tools/migrar.js`: aplica las migraciones que falten y carga el diccionario |
-| `npm test` | `node --test` — tests nativos de Node (160, de los que 16 se saltan sin servidor) |
+| `npm test` | `node --test` — tests nativos de Node (180, de los que 16 se saltan sin servidor) |
 | `npm run test:fsrs` | tests del algoritmo de repetición espaciada |
 | `node tools/generar-lexico.js` | regenera el diccionario de pronunciación |
 
@@ -87,6 +87,18 @@ migraciones: `vocabulario/<idioma>.tsv` (una entrada por línea, con figurada, n
   Postgres 16 local con las 39 migraciones y dos veces seguidas (idempotente).
 - **CONVERSAR tiene el grupo `tirol`** en inglés y alemán (cocina, mostrador, pausa / jefe,
   esquiador, turnos), añadido al FINAL de cada array para no mover los índices de las demás.
+
+## Agenda y diario de estudio (6-dic-2026)
+
+- **Agenda imprimible**: `tools/contenido/agenda.py` hace un PDF por mes (A5 y cuadernillo) con una
+  página por día, una revisión por semana y metas y cierre de mes. Lee `contenido/agenda/hitos.tsv`
+  y `meses.tsv`; lo personal (contrato, nombres) va con `--hitos` desde un fichero fuera del repo.
+- **DIARIO en la app** (`src/js/diario.js`, sección `diario`, cuelga de HOY; migración 40,
+  rutas `/diario/*`, `lib/diario.js`): lo mismo que la agenda. Se guarda solo (sin botón). **Apuntar
+  una palabra la mete en el SRS** con fecha 2025-11-30, por delante de la cocina; si ya existe en ese
+  idioma se reutiliza, y quitarla del diario no borra la tarjeta. El plan (metas del mes y fechas)
+  sale de los mismos TSV que la agenda impresa. «COPIAR LA SEMANA PARA CLAUDE» deja en el
+  portapapeles los números y la revisión para pedir ajustes del plan.
 
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
@@ -692,7 +704,7 @@ Tetris → `_25` vocabulario de francés (217, **el orden de las filas es el ord
 `_31` comprensión por idioma y Cambridge sin fecha → `_32` comprensión oral y escrita en francés → `_33` francés de restauración y estación →
 `_34` IA → `_35` el crédito de la IA es mensual (tope a 90 $) → `_36` atención al público y venta en
 francés (6 situaciones y 54 fórmulas, las primeras de la cola) → `_37` alemán e inglés para trabajar →
-`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`). **Si se reaplica la 26, reaplicar
+`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio. **Si se reaplica la 26, reaplicar
 después la 36**: la 26 regenera las líneas de todo el sector.
 
 **Una migración nueva se llama `migration_NN_algo.sql`** (NN = siguiente número) y trae su
