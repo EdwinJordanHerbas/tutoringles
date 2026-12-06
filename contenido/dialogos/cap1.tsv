@@ -1,0 +1,25 @@
+dialogo	titulo	idioma	orden	quien	texto	figurada	es	revisado_nativo
+en-primer-turno	Primer turno: preparar verdura	en	1	Chef	Morning! Can you peel the potatoes, please?	MOO-ning! kən yu PIIL də pə-TEI-tous, PLIIS?	¡Buenos días! ¿Puedes pelar las patatas, por favor?	motor
+en-primer-turno	Primer turno: preparar verdura	en	2	Tú	Sure. How many do you need?	SHOO. HAU ME-ni də yu NIID?	Claro. ¿Cuántas necesitas?	motor
+en-primer-turno	Primer turno: preparar verdura	en	3	Chef	Two boxes. Then cut the onions into small pieces.	TUU BOK-sis. DEN KAT di A-ni-əns in-tu SMOOL PII-sis.	Dos cajas. Luego corta las cebollas en trozos pequeños.	motor
+en-primer-turno	Primer turno: preparar verdura	en	4	Tú	Sorry, could you repeat that, please?	SO-ri, kəd yu ri-PIIT dæt, PLIIS?	Perdona, ¿puedes repetirlo, por favor?	motor
+en-primer-turno	Primer turno: preparar verdura	en	5	Chef	Cut the onions. Small pieces, like this.	KAT di A-ni-əns. SMOOL PII-sis, LAIK DIS.	Corta las cebollas. Trozos pequeños, así.	motor
+en-primer-turno	Primer turno: preparar verdura	en	6	Tú	OK, I understand. Where does this go?	OU-KEI, ai an-də-STÆND. UEə dəs DIS GOU?	Vale, entendido. ¿Dónde va esto?	motor
+en-primer-turno	Primer turno: preparar verdura	en	7	Chef	In the cold store. And check the date first.	in də KOULD STOO. ənd CHEK də DEIT FËËST.	En la cámara. Y mira primero la fecha.	motor
+en-alergenos	En el mostrador: alérgenos	en	1	Cliente	Hi! Does the Kaiserschmarrn contain nuts?	HAI! dəs də KAI-sa-shmarn kən-TEIN NATS?	¡Hola! ¿El Kaiserschmarrn lleva frutos secos?	motor
+en-alergenos	En el mostrador: alérgenos	en	2	Tú	I don't know. I'll ask the chef.	ai DOUN NOU. AIL AASK də SHEF.	No lo sé. Voy a preguntar al cocinero.	motor
+en-alergenos	En el mostrador: alérgenos	en	3	Tú	No nuts, but it contains milk and egg.	NOU NATS, bət it kən-TEINS MILK ənd EG.	Sin frutos secos, pero lleva leche y huevo.	motor
+en-alergenos	En el mostrador: alérgenos	en	4	Cliente	That's fine. One portion, please.	DÆTS FAIN. UON POO-shən, PLIIS.	Perfecto. Una ración, por favor.	motor
+en-alergenos	En el mostrador: alérgenos	en	5	Tú	Here you are. You pay at the till, over there.	HI-ə yu AA. yu PEI ət də TIL, OU-və deə.	Aquí tienes. Se paga en caja, allí.	motor
+de-erster-tag	Primer día en la cocina	de	1	Koch	Servus! Bist du der Neue?	SER-vus! bist du der NOI-e?	¡Hola! ¿Eres el nuevo?	no
+de-erster-tag	Primer día en la cocina	de	2	Tú	Ja, ich heiße Edwin. Ich lerne Deutsch.	ya, ij HAI-se Edwin. ij LER-ne doitsh.	Sí, me llamo Edwin. Estoy aprendiendo alemán.	no
+de-erster-tag	Primer día en la cocina	de	3	Koch	Passt! Kannst du die Erdäpfel schälen?	past! kanst du di ERT-ep-fel SHE-len?	¡Vale! ¿Puedes pelar las patatas?	no
+de-erster-tag	Primer día en la cocina	de	4	Tú	Langsam, bitte. Die Erdäpfel?	LANG-sam, BI-te. di ERT-ep-fel?	Despacio, por favor. ¿Las patatas?	no
+de-erster-tag	Primer día en la cocina	de	5	Koch	Ja, die Kartoffeln. Und dann den Boden wischen.	ya, di kar-TO-feln. unt dan den BO-den VI-shen.	Sí, las patatas. Y luego fregar el suelo.	no
+de-erster-tag	Primer día en la cocina	de	6	Tú	Okay, verstanden. Wo sind die Handschuhe?	o-KEI, fer-SHTAN-den. vo sint di HANT-shu-e?	Vale, entendido. ¿Dónde están los guantes?	no
+de-erster-tag	Primer día en la cocina	de	7	Koch	Dort, im Regal. Achtung, heiß!	dort, im re-GAL. AJ-tung, hais!	Allí, en el estante. ¡Ojo, quema!	no
+de-pause	La pausa	de	1	Kollegin	Mahlzeit! Machst du Pause?	MAL-tsait! majst du PAU-se?	¡Que aproveche! ¿Haces la pausa?	no
+de-pause	La pausa	de	2	Tú	Ja. Kann ich jetzt Pause machen?	ya. kan ij yetst PAU-se MA-jen?	Sí. ¿Puedo hacer la pausa ahora?	no
+de-pause	La pausa	de	3	Kollegin	Passt. Woher kommst du?	past. vo-HER komst du?	Vale. ¿De dónde eres?	no
+de-pause	La pausa	de	4	Tú	Ich komme aus Spanien. Und du?	ij KO-me aus SHPA-ni-en. unt du?	Soy de España. ¿Y tú?	no
+de-pause	La pausa	de	5	Kollegin	Aus Kufstein. Bis später!	aus KUF-shtain. bis SHPE-ta!	De Kufstein. ¡Hasta luego!	no

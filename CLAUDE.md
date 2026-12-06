@@ -63,6 +63,24 @@ o los usuarios se quedan con la versión cacheada.
   día (`lib/despierto.js`, usa `RENDER_EXTERNAL_URL`) y la ejecución de medianoche de GitHub espera
   hasta las 05:00 UTC para despertarla. Ver "Despliegue".
 
+## Base única de vocabulario: Anki, libro y chuleta (6-dic-2026)
+
+Desde el 11-dic Edwin trabaja en la cocina de un restaurante de montaña en el Tirol (jefe en
+inglés, compañeros en alemán tirolés). El material de estudio sale de **`contenido/`**, no de las
+migraciones: `vocabulario/<idioma>.tsv` (una entrada por línea, con figurada, nivel, tema, fase y
+`revisado_nativo`), `temas.tsv`, `fases.tsv` y `dialogos/`. Ver `contenido/README.md`.
+
+- **Generadores en `tools/contenido/`**: `completar.js` (figurada inglesa con el motor, sin pisar
+  la escrita), `validar.js` (va en `npm test`), `anki.py` (un .apkg por idioma; cada nota da dos
+  tarjetas, ES→idioma e idioma→ES; el GUID sale del `id`, así que reimportar actualiza y no
+  duplica) y `libro.py` (capítulo A4/A5/cuadernillo y chuleta A6). Python: genanki, reportlab, pypdf.
+- **La figurada de la base manda sobre el motor.** El validador avisa de las diferencias: el
+  motor pone `that` siempre débil (`dət`) aunque sea demostrativo, `what's` sale `HUATS` y
+  `gondola` con el golpe americano. Son fallos del motor, no de la base.
+- **AnkiWeb no importa ficheros**: el .apkg se abre con Anki de escritorio (o AnkiMobile) y se
+  sincroniza.
+- **El repo es público**: en `contenido/` no entran datos personales.
+
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
 ### El francés no es otra app

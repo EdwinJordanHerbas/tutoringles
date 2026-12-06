@@ -1,0 +1,249 @@
+id	idioma	tema	fase	nivel	tipo	es	texto	figurada	ipa	ejemplo	ejemplo_figurada	ejemplo_es	notas	revisado_nativo
+de-no-entiendo-001	de	no-entiendo	1	A1	frase	No entiendo.	Ich verstehe nicht.	ij fer-SHTE-e nijt						no
+de-no-entiendo-002	de	no-entiendo	1	A1	frase	Despacio, por favor.	Langsam, bitte.	LANG-sam, BI-te						no
+de-no-entiendo-003	de	no-entiendo	1	A1	frase	Otra vez, por favor.	Noch einmal, bitte.	noj AIN-mal, BI-te						no
+de-no-entiendo-004	de	no-entiendo	1	A1	frase	¿Qué significa?	Was heißt das?	vas haist das						no
+de-no-entiendo-005	de	no-entiendo	1	A1	frase	¿Cómo se dice en alemán?	Wie sagt man das auf Deutsch?	vi sakt man das auf doitsh						no
+de-no-entiendo-006	de	no-entiendo	1	A1	frase	Estoy aprendiendo alemán.	Ich lerne Deutsch.	ij LER-ne doitsh						no
+de-no-entiendo-007	de	no-entiendo	1	A1	frase	Hablo un poco de alemán.	Ich spreche ein bisschen Deutsch.	ij SHPRE-je ain BIS-jen doitsh						no
+de-no-entiendo-008	de	no-entiendo	1	A1	frase	No lo sé.	Ich weiß nicht.	ij vais nijt						no
+de-no-entiendo-009	de	no-entiendo	1	A1	frase	¿Hablas inglés?	Sprichst du Englisch?	shprijst du ENG-lish						no
+de-no-entiendo-010	de	no-entiendo	1	A1	frase	¿Me lo enseñas?	Kannst du es mir zeigen?	kanst du es mir TSAI-guen					Para cuando no entiendes una orden: que te lo enseñen.	no
+de-no-entiendo-011	de	no-entiendo	1	A1	frase	¿Así?	So?	so					Mientras lo haces, para comprobar.	no
+de-no-entiendo-012	de	no-entiendo	1	A1	frase	Vale, entendido.	Okay, verstanden.	o-KEI, fer-SHTAN-den						no
+de-saludos-001	de	saludos	1	A1	frase	Buenos días (saludo austriaco, a cualquier hora)	Grüß Gott!	grüs got					Austriaco. Con clientes y gente mayor.	no
+de-saludos-002	de	saludos	1	A1	frase	Hola (tirolés, informal)	Griaß di!	griás di					Tirolés: «Grüß dich». A una persona; a varias, «Griaß enk».	no
+de-saludos-003	de	saludos	1	A1	frase	Hola y adiós (informal)	Servus!	SER-vus					Austriaco. Entre compañeros.	no
+de-saludos-004	de	saludos	1	A1	frase	Adiós (tirolés)	Pfiat di!	pfiat di					Tirolés: «Behüte dich». Sólo para entenderlo al principio.	no
+de-saludos-005	de	saludos	1	A1	frase	Buenos días (por la mañana)	Guten Morgen!	GU-ten MOR-guen						no
+de-saludos-006	de	saludos	1	A1	frase	Buenas tardes	Guten Abend!	GU-ten A-bent						no
+de-saludos-007	de	saludos	1	A1	frase	Adiós (formal)	Auf Wiedersehen!	auf VI-da-se-en						no
+de-saludos-008	de	saludos	1	A1	frase	Adiós, hasta luego (Austria)	Baba!	BA-ba					Austriaco muy informal. Sólo entre amigos.	no
+de-saludos-009	de	saludos	1	A1	frase	¡Que aproveche! (saludo de mediodía en el trabajo)	Mahlzeit!	MAL-tsait					Se dice al cruzarse con compañeros a la hora de comer.	no
+de-saludos-010	de	saludos	1	A1	palabra	gracias	danke	DAN-ke						no
+de-saludos-011	de	saludos	1	A1	frase	muchas gracias	Vielen Dank!	FI-len dank						no
+de-saludos-012	de	saludos	1	A1	palabra	por favor; de nada	bitte	BI-te						no
+de-saludos-013	de	saludos	1	A1	frase	perdón	Entschuldigung!	ent-SHUL-di-gung						no
+de-saludos-014	de	saludos	1	A1	frase	sin problema	Kein Problem!	kain pro-BLEM						no
+de-saludos-015	de	saludos	1	A1	frase	sí / no	ja / nein	ya / nain						no
+de-saludos-016	de	saludos	1	A1	frase	Me llamo Edwin.	Ich heiße Edwin.	ij HAI-se Edwin						no
+de-saludos-017	de	saludos	1	A1	frase	Soy de España.	Ich komme aus Spanien.	ij KO-me aus SHPA-ni-en						no
+de-saludos-018	de	saludos	1	A1	frase	Soy nuevo aquí.	Ich bin neu hier.	ij bin noi hir						no
+de-saludos-019	de	saludos	1	A1	frase	¿Qué tal? (informal)	Wie geht's?	vi guets						no
+de-saludos-020	de	saludos	1	A1	frase	Bien, gracias.	Gut, danke.	gut, DAN-ke						no
+de-saludos-021	de	saludos	1	A1	frase	¡Salud! (al brindar)	Prost!	prost						no
+de-cocina-sitios-001	de	cocina-sitios	1	A1	palabra	la cocina	die Küche	di KÜ-je						no
+de-cocina-sitios-002	de	cocina-sitios	1	A1	palabra	la nevera	der Kühlschrank	der KÜL-shrank						no
+de-cocina-sitios-003	de	cocina-sitios	1	A1	palabra	el congelador	der Tiefkühler	der TIF-kü-la						no
+de-cocina-sitios-004	de	cocina-sitios	1	A2	palabra	la cámara frigorífica	das Kühlhaus	das KÜL-haus						no
+de-cocina-sitios-005	de	cocina-sitios	1	A1	palabra	el almacén	das Lager	das LA-ga						no
+de-cocina-sitios-006	de	cocina-sitios	1	A1	palabra	el horno	der Ofen	der O-fen						no
+de-cocina-sitios-007	de	cocina-sitios	1	A1	palabra	la freidora	die Fritteuse	di fri-TÖ-se					Palabra francesa: «eu» suena ö, no oi.	no
+de-cocina-sitios-008	de	cocina-sitios	1	A1	palabra	el lavavajillas (máquina)	die Spülmaschine	di SHPÜL-ma-shi-ne						no
+de-cocina-sitios-009	de	cocina-sitios	1	A1	palabra	el fregadero	die Spüle	di SHPÜ-le						no
+de-cocina-sitios-010	de	cocina-sitios	1	A1	palabra	el cubo de basura	der Mistkübel	der MIST-kü-bel					Austriaco. En Alemania, «der Mülleimer».	no
+de-cocina-sitios-011	de	cocina-sitios	1	A1	palabra	el estante	das Regal	das re-GAL						no
+de-cocina-sitios-012	de	cocina-sitios	1	A1	palabra	el mostrador	die Theke	di TE-ke						no
+de-cocina-sitios-013	de	cocina-sitios	1	A1	palabra	el microondas	die Mikrowelle	di MI-kro-ve-le						no
+de-cocina-sitios-014	de	cocina-sitios	1	A1	palabra	los fuegos, la placa	der Herd	der hert						no
+de-cocina-utensilios-001	de	cocina-utensilios	1	A1	palabra	el plato	der Teller	der TE-la						no
+de-cocina-utensilios-002	de	cocina-utensilios	1	A1	palabra	la olla	der Topf	der topf						no
+de-cocina-utensilios-003	de	cocina-utensilios	1	A1	palabra	la sartén	die Pfanne	di PFA-ne						no
+de-cocina-utensilios-004	de	cocina-utensilios	1	A1	palabra	el cuchillo	das Messer	das ME-sa						no
+de-cocina-utensilios-005	de	cocina-utensilios	1	A1	palabra	la cuchara	der Löffel	der LÖ-fel						no
+de-cocina-utensilios-006	de	cocina-utensilios	1	A1	palabra	el tenedor	die Gabel	di GA-bel						no
+de-cocina-utensilios-007	de	cocina-utensilios	1	A1	palabra	los cubiertos	das Besteck	das be-SHTEK						no
+de-cocina-utensilios-008	de	cocina-utensilios	1	A1	palabra	la bandeja	das Tablett	das ta-BLET						no
+de-cocina-utensilios-009	de	cocina-utensilios	1	A1	palabra	la bandeja de horno	das Backblech	das BAK-blej						no
+de-cocina-utensilios-010	de	cocina-utensilios	1	A1	palabra	la tabla de cortar	das Schneidbrett	das SHNAIT-bret						no
+de-cocina-utensilios-011	de	cocina-utensilios	1	A1	palabra	el bol	die Schüssel	di SHÜ-sel						no
+de-cocina-utensilios-012	de	cocina-utensilios	1	A1	palabra	el vaso	das Glas	das glas						no
+de-cocina-utensilios-013	de	cocina-utensilios	1	A1	palabra	la taza	die Tasse	di TA-se						no
+de-cocina-utensilios-014	de	cocina-utensilios	1	A1	palabra	el cucharón	der Schöpfer	der SHÖP-fa					Austriaco. En Alemania, «die Kelle».	no
+de-cocina-utensilios-015	de	cocina-utensilios	1	A1	palabra	las pinzas	die Zange	di TSAN-gue						no
+de-cocina-utensilios-016	de	cocina-utensilios	1	A1	palabra	el pelador	der Schäler	der SHE-la						no
+de-cocina-utensilios-017	de	cocina-utensilios	1	A1	palabra	el recipiente	der Behälter	der be-HEL-ta						no
+de-cocina-utensilios-018	de	cocina-utensilios	1	A1	palabra	la tapa	der Deckel	der DE-kel						no
+de-cocina-utensilios-019	de	cocina-utensilios	1	A1	palabra	el film transparente	die Frischhaltefolie	di FRISH-hal-te-fo-li-e						no
+de-cocina-utensilios-020	de	cocina-utensilios	1	A1	palabra	la bayeta, el trapo	das Tuch	das tuj						no
+de-cocina-utensilios-021	de	cocina-utensilios	1	A1	palabra	el cubo	der Kübel	der KÜ-bel					Austriaco. En Alemania, «der Eimer».	no
+de-cocina-utensilios-022	de	cocina-utensilios	1	A1	palabra	la escoba	der Besen	der BE-sen						no
+de-cocina-utensilios-023	de	cocina-utensilios	1	A1	palabra	el delantal	die Schürze	di SHÜR-tse						no
+de-cocina-utensilios-024	de	cocina-utensilios	1	A1	palabra	los guantes	die Handschuhe	di HANT-shu-e						no
+de-cocina-acciones-001	de	cocina-acciones	1	A1	palabra	cortar	schneiden	SHNAI-den						no
+de-cocina-acciones-002	de	cocina-acciones	1	A1	palabra	pelar	schälen	SHE-len						no
+de-cocina-acciones-003	de	cocina-acciones	1	A1	palabra	fregar	spülen	SHPÜ-len						no
+de-cocina-acciones-004	de	cocina-acciones	1	A1	palabra	limpiar	putzen	PU-tsen						no
+de-cocina-acciones-005	de	cocina-acciones	1	A1	palabra	lavar	waschen	VA-shen						no
+de-cocina-acciones-006	de	cocina-acciones	1	A1	palabra	freír	frittieren	fri-TI-ren						no
+de-cocina-acciones-007	de	cocina-acciones	1	A1	palabra	cocer, hervir	kochen	KO-jen					También es «cocinar».	no
+de-cocina-acciones-008	de	cocina-acciones	1	A1	palabra	calentar	aufwärmen	AUF-ver-men						no
+de-cocina-acciones-009	de	cocina-acciones	1	A1	palabra	rellenar, reponer	auffüllen	AUF-fü-len						no
+de-cocina-acciones-010	de	cocina-acciones	1	A1	palabra	barrer	kehren	KE-ren						no
+de-cocina-acciones-011	de	cocina-acciones	1	A1	frase	fregar el suelo	den Boden wischen	den BO-den VI-shen						no
+de-cocina-acciones-012	de	cocina-acciones	1	A1	frase	sacar la basura	den Müll rausbringen	den mül RAUS-brin-guen						no
+de-cocina-acciones-013	de	cocina-acciones	1	A1	palabra	guardar en su sitio	wegräumen	VEK-roi-men						no
+de-cocina-acciones-014	de	cocina-acciones	1	A1	palabra	tirar	wegwerfen	VEK-ver-fen						no
+de-cocina-acciones-015	de	cocina-acciones	1	A1	palabra	secar	abtrocknen	AP-trok-nen						no
+de-cocina-acciones-016	de	cocina-acciones	1	A1	palabra	mezclar	mischen	MI-shen						no
+de-cocina-acciones-017	de	cocina-acciones	1	A1	palabra	remover	umrühren	UM-rü-ren						no
+de-cocina-acciones-018	de	cocina-acciones	1	A1	palabra	descongelar	auftauen	AUF-tau-en						no
+de-cocina-acciones-019	de	cocina-acciones	1	A1	palabra	servir	servieren	ser-VI-ren					Palabra francesa: aquí la v suena v.	no
+de-cocina-acciones-020	de	cocina-acciones	1	A1	frase	Yo friego los platos.	Ich spüle das Geschirr.	ij SHPÜ-le das gue-SHIR						no
+de-cocina-acciones-021	de	cocina-acciones	1	A1	frase	Yo pelo las patatas.	Ich schäle die Erdäpfel.	ij SHE-le di ERT-ep-fel					«Erdäpfel» es austriaco.	no
+de-ordenes-turno-001	de	ordenes-turno	1	A1	frase	¡Cuidado!	Vorsicht!	FOR-sijt						no
+de-ordenes-turno-002	de	ordenes-turno	1	A1	frase	¡Ojo, quema!	Achtung, heiß!	AJ-tung, hais						no
+de-ordenes-turno-003	de	ordenes-turno	1	A1	frase	¡Detrás de ti!	Hinter dir!	HIN-ta dir						no
+de-ordenes-turno-004	de	ordenes-turno	1	A1	frase	¡Rápido!	Schnell!	shnel						no
+de-ordenes-turno-005	de	ordenes-turno	1	A1	frase	¡Listo!	Fertig!	FER-tij					En Austria suena más bien FER-tik.	no
+de-ordenes-turno-006	de	ordenes-turno	1	A1	frase	¡Se acabó la jornada!	Feierabend!	FAI-a-a-bent						no
+de-ordenes-turno-007	de	ordenes-turno	1	A1	frase	Espera un momento.	Warte kurz.	VAR-te kurts						no
+de-ordenes-turno-008	de	ordenes-turno	1	A1	frase	¡Ven aquí!	Komm her!	kom her						no
+de-ordenes-turno-009	de	ordenes-turno	1	A1	frase	¿Puedes pelar las patatas?	Kannst du die Erdäpfel schälen?	kanst du di ERT-ep-fel SHE-len						no
+de-ordenes-turno-010	de	ordenes-turno	1	A1	frase	Corta las cebollas.	Schneid die Zwiebeln.	shnait di TSVI-beln						no
+de-ordenes-turno-011	de	ordenes-turno	1	A1	frase	Friega las ollas.	Spül die Töpfe.	shpül di TÖP-fe						no
+de-ordenes-turno-012	de	ordenes-turno	1	A1	frase	Rellena la nevera.	Füll den Kühlschrank auf.	fül den KÜL-shrank auf						no
+de-ordenes-turno-013	de	ordenes-turno	1	A1	frase	Necesitamos más patatas fritas.	Wir brauchen mehr Pommes.	vir BRAU-jen mer poms						no
+de-ordenes-turno-014	de	ordenes-turno	1	A1	frase	Guárdalo en la cámara.	Stell es ins Kühlhaus.	shtel es ins KÜL-haus						no
+de-ordenes-turno-015	de	ordenes-turno	1	A1	frase	Saca la basura.	Bring den Müll raus.	bring den mül raus						no
+de-ordenes-turno-016	de	ordenes-turno	1	A1	frase	Ahora haces la pausa.	Jetzt machst du Pause.	yetst majst du PAU-se						no
+de-ordenes-turno-017	de	ordenes-turno	1	A1	frase	¡Bien hecho!	Gut gemacht!	gut gue-MAJT						no
+de-ordenes-turno-018	de	ordenes-turno	1	A1	frase	Otra vez, más despacio.	Nochmal, langsamer.	NOJ-mal, LANG-sa-ma						no
+de-ordenes-turno-019	de	ordenes-turno	1	A1	palabra	el cuadrante de turnos	der Dienstplan	der DINST-plan						no
+de-ordenes-turno-020	de	ordenes-turno	1	A1	palabra	la pausa	die Pause	di PAU-se						no
+de-preguntas-turno-001	de	preguntas-turno	1	A1	frase	¿Qué hago ahora?	Was soll ich jetzt machen?	vas sol ij yetst MA-jen						no
+de-preguntas-turno-002	de	preguntas-turno	1	A1	frase	¿Dónde va esto?	Wo kommt das hin?	vo komt das hin						no
+de-preguntas-turno-003	de	preguntas-turno	1	A1	frase	¿Así está bien?	Passt das so?	past das so					«Passt!» (vale, está bien) se oye todo el rato en Austria.	no
+de-preguntas-turno-004	de	preguntas-turno	1	A1	frase	Vale, está bien.	Passt!	past					Muy austriaco.	no
+de-preguntas-turno-005	de	preguntas-turno	1	A1	frase	¿Cuántos?	Wie viele?	vi FI-le						no
+de-preguntas-turno-006	de	preguntas-turno	1	A1	frase	He terminado.	Ich bin fertig.	ij bin FER-tij						no
+de-preguntas-turno-007	de	preguntas-turno	1	A1	frase	¿Dónde están los guantes?	Wo sind die Handschuhe?	vo sint di HANT-shu-e						no
+de-preguntas-turno-008	de	preguntas-turno	1	A1	frase	Perdón, me he equivocado.	Entschuldigung, mein Fehler.	ent-SHUL-di-gung, main FE-la						no
+de-preguntas-turno-009	de	preguntas-turno	1	A1	frase	¿Puedo hacer la pausa ahora?	Kann ich jetzt Pause machen?	kan ij yetst PAU-se MA-jen						no
+de-preguntas-turno-010	de	preguntas-turno	1	A1	frase	¿Me ayudas, por favor?	Kannst du mir bitte helfen?	kanst du mir BI-te HEL-fen						no
+de-seguridad-higiene-001	de	seguridad-higiene	1	A1	frase	Lávate las manos.	Wasch dir die Hände.	vash dir di HEN-de						no
+de-seguridad-higiene-002	de	seguridad-higiene	1	A1	palabra	caliente	heiß	hais						no
+de-seguridad-higiene-003	de	seguridad-higiene	1	A1	palabra	frío	kalt	kalt						no
+de-seguridad-higiene-004	de	seguridad-higiene	1	A1	palabra	afilado	scharf	sharf					También «picante».	no
+de-seguridad-higiene-005	de	seguridad-higiene	1	A1	palabra	mojado	nass	nas						no
+de-seguridad-higiene-006	de	seguridad-higiene	1	A1	palabra	resbaladizo	rutschig	RU-chij						no
+de-seguridad-higiene-007	de	seguridad-higiene	1	A1	palabra	limpio	sauber	SAU-ba						no
+de-seguridad-higiene-008	de	seguridad-higiene	1	A1	palabra	sucio	schmutzig	SHMU-tsij						no
+de-seguridad-higiene-009	de	seguridad-higiene	1	A1	palabra	crudo	roh	ro						no
+de-seguridad-higiene-010	de	seguridad-higiene	1	A1	palabra	congelado	tiefgekühlt	TIF-gue-kült						no
+de-seguridad-higiene-011	de	seguridad-higiene	1	A1	palabra	fresco	frisch	frish						no
+de-seguridad-higiene-012	de	seguridad-higiene	1	A1	palabra	caducado	abgelaufen	AP-gue-lau-fen						no
+de-seguridad-higiene-013	de	seguridad-higiene	1	A2	palabra	la fecha de caducidad	das Ablaufdatum	das AP-lauf-da-tum						no
+de-seguridad-higiene-014	de	seguridad-higiene	1	A1	palabra	la temperatura	die Temperatur	di tem-pe-ra-TUR						no
+de-seguridad-higiene-015	de	seguridad-higiene	1	A1	palabra	el desinfectante	das Desinfektionsmittel	das des-in-fek-TSIONS-mi-tel						no
+de-seguridad-higiene-016	de	seguridad-higiene	1	A1	palabra	el botiquín	der Erste-Hilfe-Kasten	der ERS-te-hil-fe-kas-ten						no
+de-seguridad-higiene-017	de	seguridad-higiene	1	A1	palabra	la tirita	das Pflaster	das PFLAS-ta						no
+de-seguridad-higiene-018	de	seguridad-higiene	1	A1	frase	¡Me he cortado!	Ich habe mich geschnitten!	ij HA-be mij gue-SHNI-ten						no
+de-seguridad-higiene-019	de	seguridad-higiene	1	A1	frase	¡Me he quemado!	Ich habe mich verbrannt!	ij HA-be mij fer-BRANT						no
+de-seguridad-higiene-020	de	seguridad-higiene	1	A1	palabra	el extintor	der Feuerlöscher	der FOI-a-lö-sha						no
+de-seguridad-higiene-021	de	seguridad-higiene	1	A1	palabra	la redecilla	das Haarnetz	das HAR-nets						no
+de-alergenos-001	de	alergenos	1	A1	palabra	los alérgenos	die Allergene	di a-ler-GUE-ne						no
+de-alergenos-002	de	alergenos	1	A1	frase	A: cereales con gluten	A: glutenhaltiges Getreide	a: glu-TEN-hal-ti-gues gue-TRAI-de					En Austria se dice glu-TEN, con golpe al final.	no
+de-alergenos-003	de	alergenos	1	A1	palabra	B: crustáceos	B: Krebstiere	be: KREPS-ti-re						no
+de-alergenos-004	de	alergenos	1	A1	palabra	C: huevo	C: Ei	tse: ai						no
+de-alergenos-005	de	alergenos	1	A1	palabra	D: pescado	D: Fisch	de: fish						no
+de-alergenos-006	de	alergenos	1	A1	palabra	E: cacahuete	E: Erdnuss	e: ERT-nus						no
+de-alergenos-007	de	alergenos	1	A1	palabra	F: soja	F: Soja	ef: SO-ya						no
+de-alergenos-008	de	alergenos	1	A1	frase	G: leche o lactosa	G: Milch oder Laktose	gue: milj O-da lak-TO-se						no
+de-alergenos-009	de	alergenos	1	A1	palabra	H: frutos de cáscara	H: Schalenfrüchte	ha: SHA-len-früj-te					Nueces, almendras, avellanas…	no
+de-alergenos-010	de	alergenos	1	A1	palabra	L: apio	L: Sellerie	el: SE-le-ri						no
+de-alergenos-011	de	alergenos	1	A1	palabra	M: mostaza	M: Senf	em: senf						no
+de-alergenos-012	de	alergenos	1	A1	palabra	N: sésamo	N: Sesam	en: SE-sam						no
+de-alergenos-013	de	alergenos	1	A1	palabra	O: sulfitos	O: Sulfite	o: sul-FI-te						no
+de-alergenos-014	de	alergenos	1	A1	palabra	P: altramuces	P: Lupinen	pe: lu-PI-nen						no
+de-alergenos-015	de	alergenos	1	A1	palabra	R: moluscos	R: Weichtiere	er: VAIJ-ti-re						no
+de-alergenos-016	de	alergenos	1	A1	frase	¿Lleva frutos secos?	Sind da Nüsse drin?	sint da NÜ-se drin						no
+de-alergenos-017	de	alergenos	1	A1	frase	Lleva leche.	Da ist Milch drin.	da ist milj drin						no
+de-alergenos-018	de	alergenos	1	A1	frase	Soy alérgico a…	Ich bin allergisch gegen…	ij bin a-LER-guish GUE-guen						no
+de-alergenos-019	de	alergenos	1	A1	frase	Lo pregunto en la cocina.	Ich frage in der Küche.	ij FRA-gue in der KÜ-je						no
+de-alergenos-020	de	alergenos	1	A1	palabra	sin gluten	glutenfrei	glu-TEN-frai						no
+de-alergenos-021	de	alergenos	1	A1	palabra	vegetariano	vegetarisch	ve-gue-TA-rish					Aquí la v suena v.	no
+de-alimentos-001	de	alimentos	1	A1	palabra	las patatas	die Erdäpfel	di ERT-ep-fel					Austriaco. En Alemania, «die Kartoffeln» (kar-TO-feln).	no
+de-alimentos-002	de	alimentos	1	A1	palabra	las cebollas	die Zwiebeln	di TSVI-beln						no
+de-alimentos-003	de	alimentos	1	A1	palabra	el ajo	der Knoblauch	der KNOP-lauj						no
+de-alimentos-004	de	alimentos	1	A1	palabra	las zanahorias	die Karotten	di ka-RO-ten						no
+de-alimentos-005	de	alimentos	1	A1	palabra	los tomates	die Paradeiser	di pa-ra-DAI-sa					Austriaco. En Alemania, «die Tomaten».	no
+de-alimentos-006	de	alimentos	1	A1	palabra	la lechuga	der Salat	der sa-LAT					También «la ensalada».	no
+de-alimentos-007	de	alimentos	1	A1	palabra	el pepino	die Gurke	di GUR-ke						no
+de-alimentos-008	de	alimentos	1	A1	palabra	los champiñones	die Champignons	di SHAM-pin-yons						no
+de-alimentos-009	de	alimentos	1	A1	palabra	la coliflor	der Karfiol	der kar-FIOL					Austriaco. En Alemania, «der Blumenkohl».	no
+de-alimentos-010	de	alimentos	1	A1	palabra	las judías verdes	die Fisolen	di fi-SO-len					Austriaco. En Alemania, «die grünen Bohnen».	no
+de-alimentos-011	de	alimentos	1	A1	palabra	el albaricoque	die Marille	di ma-RI-le					Austriaco. En Alemania, «die Aprikose».	no
+de-alimentos-012	de	alimentos	1	A1	palabra	la manzana	der Apfel	der AP-fel						no
+de-alimentos-013	de	alimentos	1	A1	palabra	la harina	das Mehl	das mel						no
+de-alimentos-014	de	alimentos	1	A1	palabra	el azúcar	der Zucker	der TSU-ka						no
+de-alimentos-015	de	alimentos	1	A1	palabra	la sal	das Salz	das salts						no
+de-alimentos-016	de	alimentos	1	A1	palabra	el aceite	das Öl	das öl						no
+de-alimentos-017	de	alimentos	1	A1	palabra	la mantequilla	die Butter	di BU-ta						no
+de-alimentos-018	de	alimentos	1	A1	palabra	los huevos	die Eier	di AI-a						no
+de-alimentos-019	de	alimentos	1	A1	palabra	la leche	die Milch	di milj						no
+de-alimentos-020	de	alimentos	1	A1	palabra	la nata	das Obers	das O-bers					Austriaco. La nata montada es «das Schlagobers». En Alemania, «die Sahne».	no
+de-alimentos-021	de	alimentos	1	A1	palabra	el requesón (queso fresco)	der Topfen	der TOP-fen					Austriaco. En Alemania, «der Quark».	no
+de-alimentos-022	de	alimentos	1	A1	palabra	el queso	der Käse	der KE-se						no
+de-alimentos-023	de	alimentos	1	A1	palabra	el panecillo	die Semmel	di SE-mel					Austriaco. En Alemania, «das Brötchen».	no
+de-alimentos-024	de	alimentos	1	A1	palabra	el pan	das Brot	das brot						no
+de-alimentos-025	de	alimentos	1	A1	palabra	la carne	das Fleisch	das flaish						no
+de-alimentos-026	de	alimentos	1	A1	palabra	el pollo	das Hendl	das HEN-dl					Austriaco. En Alemania, «das Hähnchen».	no
+de-alimentos-027	de	alimentos	1	A1	palabra	el cerdo (carne)	das Schweinefleisch	das SHVAI-ne-flaish						no
+de-alimentos-028	de	alimentos	1	A1	palabra	la ternera (carne)	das Rindfleisch	das RINT-flaish						no
+de-alimentos-029	de	alimentos	1	A1	palabra	el jamón ahumado (speck)	der Speck	der shpek						no
+de-alimentos-030	de	alimentos	1	A1	palabra	las salchichas	die Würstel	di VÜRS-tel					Austriaco. En Alemania, «die Würstchen».	no
+de-alimentos-031	de	alimentos	1	A1	palabra	el pescado	der Fisch	der fish						no
+de-alimentos-032	de	alimentos	1	A1	palabra	las patatas fritas	die Pommes	di poms					En Austria, «die Pommes» (pom-s), no «Pom-mes».	no
+de-alimentos-033	de	alimentos	1	A1	palabra	el rábano picante	der Kren	der kren					Austriaco. En Alemania, «der Meerrettich».	no
+de-platos-001	de	platos	1	A1	palabra	tortita troceada con azúcar glas y compota	der Kaiserschmarrn	der KAI-sa-shmarn						no
+de-platos-002	de	platos	1	A1	palabra	bollo dulce relleno de mermelada de ciruela	der Germknödel	der GUERM-knö-del					«Germ» es levadura en Austria.	no
+de-platos-003	de	platos	1	A1	frase	patatas salteadas con carne y huevo frito	das Tiroler Gröstl	das ti-RO-la GRÖS-tl						no
+de-platos-004	de	platos	1	A1	frase	filete empanado	das Wiener Schnitzel	das VI-na SHNI-tsel						no
+de-platos-005	de	platos	1	A1	palabra	sopa de gulash	die Gulaschsuppe	di GU-lash-su-pe						no
+de-platos-006	de	platos	1	A1	palabra	pasta casera con queso fundido y cebolla	die Kasspatzln	di KAS-shpats-ln					Así lo llaman en el Tirol; en la carta, «Käsespätzle» (KE-se-shpets-le).	no
+de-platos-007	de	platos	1	A1	palabra	bolas de pan con speck	die Speckknödel	di SHPEK-knö-del						no
+de-platos-008	de	platos	1	A1	palabra	sopa con bola de pan	die Knödelsuppe	di KNÖ-del-su-pe						no
+de-platos-009	de	platos	1	A1	palabra	strudel de manzana	der Apfelstrudel	der AP-fel-shtru-del						no
+de-platos-010	de	platos	1	A1	palabra	vino caliente con especias	der Glühwein	der GLÜ-vain						no
+de-platos-011	de	platos	1	A1	palabra	merienda fría (embutido, queso, pan)	die Jause	di YAU-se					Austriaco. También «la merienda» en general.	no
+de-platos-012	de	platos	1	A1	palabra	salchicha de Frankfurt	das Frankfurter	das FRANK-fur-ta					En Austria las «Frankfurter» son las «Wiener» de Alemania.	no
+de-platos-013	de	platos	1	A1	palabra	la comida del personal	das Personalessen	das per-so-NAL-e-sen						no
+de-autoservicio-clientes-001	de	autoservicio-clientes	1	A1	frase	¿Qué le pongo?	Was darf's sein?	vas darfs sain					La pregunta típica del mostrador.	no
+de-autoservicio-clientes-002	de	autoservicio-clientes	1	A1	frase	¿Algo más?	Sonst noch etwas?	sonst noj ET-vas						no
+de-autoservicio-clientes-003	de	autoservicio-clientes	1	A1	frase	Aquí tiene.	Bitte schön.	BI-te shön						no
+de-autoservicio-clientes-004	de	autoservicio-clientes	1	A1	frase	¡Que aproveche!	Guten Appetit!	GU-ten a-pe-TIT						no
+de-autoservicio-clientes-005	de	autoservicio-clientes	1	A1	frase	¿Grande o pequeño?	Groß oder klein?	gros O-da klain						no
+de-autoservicio-clientes-006	de	autoservicio-clientes	1	A1	frase	¿Con o sin nata?	Mit oder ohne Schlagobers?	mit O-da O-ne SHLAK-o-bers					«Schlagobers» es austriaco.	no
+de-autoservicio-clientes-007	de	autoservicio-clientes	1	A1	frase	Lo siento, ya no queda.	Tut mir leid, das ist aus.	tut mir lait, das ist aus						no
+de-autoservicio-clientes-008	de	autoservicio-clientes	1	A1	frase	Un momento, por favor.	Einen Moment, bitte.	AI-nen mo-MENT, BI-te						no
+de-autoservicio-clientes-009	de	autoservicio-clientes	1	A1	frase	La caja está allí.	Die Kassa ist dort.	di KA-sa ist dort					Austriaco «die Kassa». En Alemania, «die Kasse».	no
+de-autoservicio-clientes-010	de	autoservicio-clientes	1	A1	frase	Las bandejas están allí.	Die Tabletts sind dort.	di ta-BLETS sint dort						no
+de-autoservicio-clientes-011	de	autoservicio-clientes	1	A1	frase	Deje la bandeja aquí, por favor.	Das Tablett bitte hier abstellen.	das ta-BLET BI-te hir AP-shte-len						no
+de-autoservicio-clientes-012	de	autoservicio-clientes	1	A1	frase	Los aseos están abajo.	Die Toiletten sind unten.	di toa-LE-ten sint UN-ten						no
+de-autoservicio-clientes-013	de	autoservicio-clientes	1	A1	frase	el esquiador / la esquiadora	der Skifahrer / die Skifahrerin	der SHI-fa-ra / di SHI-fa-re-rin					«Ski» se pronuncia shi.	no
+de-autoservicio-clientes-014	de	autoservicio-clientes	1	A1	palabra	la cola	die Schlange	di SHLAN-gue						no
+de-autoservicio-clientes-015	de	autoservicio-clientes	1	A1	palabra	la ración	die Portion	di por-TSION						no
+de-companeros-001	de	companeros	1	A1	frase	¿Cómo te llamas?	Wie heißt du?	vi haist du						no
+de-companeros-002	de	companeros	1	A1	frase	¿De dónde eres?	Woher kommst du?	vo-HER komst du						no
+de-companeros-003	de	companeros	1	A1	frase	Hoy es mi primer día.	Heute ist mein erster Tag.	HOI-te ist main ERS-ta tak						no
+de-companeros-004	de	companeros	1	A1	frase	¿A qué hora acabas?	Wann bist du fertig?	van bist du FER-tij						no
+de-companeros-005	de	companeros	1	A1	frase	¿Cuándo tienes libre?	Wann hast du frei?	van hast du frai						no
+de-companeros-006	de	companeros	1	A1	frase	Estoy cansado.	Ich bin müde.	ij bin MÜ-de						no
+de-companeros-007	de	companeros	1	A1	frase	¡Hasta mañana!	Bis morgen!	bis MOR-guen						no
+de-companeros-008	de	companeros	1	A1	frase	¿Esquías?	Fährst du Ski?	ferst du shi						no
+de-companeros-009	de	companeros	1	A1	frase	¿Vamos a tomar algo?	Gehen wir was trinken?	GUE-en vir vas TRIN-ken						no
+de-companeros-010	de	companeros	1	A1	frase	¿Me ayudas con el alemán?	Hilfst du mir mit Deutsch?	hilfst du mir mit doitsh						no
+de-companeros-011	de	companeros	1	A1	frase	el compañero / la compañera	der Kollege / die Kollegin	der ko-LE-gue / di ko-LE-guin						no
+de-companeros-012	de	companeros	1	A1	frase	el jefe / la jefa	der Chef / die Chefin	der shef / di SHE-fin						no
+de-companeros-013	de	companeros	1	A1	palabra	el cocinero	der Koch	der koj						no
+de-alojamiento-001	de	alojamiento	1	A1	palabra	la habitación	das Zimmer	das TSI-ma						no
+de-alojamiento-002	de	alojamiento	1	A1	palabra	el alojamiento del personal	das Personalhaus	das per-so-NAL-haus						no
+de-alojamiento-003	de	alojamiento	1	A1	palabra	la llave	der Schlüssel	der SHLÜ-sel						no
+de-alojamiento-004	de	alojamiento	1	A1	palabra	la ducha	die Dusche	di DU-she						no
+de-alojamiento-005	de	alojamiento	1	A1	palabra	la lavadora	die Waschmaschine	di VASH-ma-shi-ne						no
+de-alojamiento-006	de	alojamiento	1	A1	palabra	la calefacción	die Heizung	di HAI-tsung						no
+de-alojamiento-007	de	alojamiento	1	A1	frase	La calefacción no funciona.	Die Heizung geht nicht.	di HAI-tsung guet nijt						no
+de-alojamiento-008	de	alojamiento	1	A1	frase	¿Cuál es la contraseña del wifi?	Wie ist das WLAN-Passwort?	vi ist das VE-lan-pas-vort					«WLAN» se dice ve-lan.	no
+de-alojamiento-009	de	alojamiento	1	A1	palabra	el cargador	das Ladekabel	das LA-de-ka-bel						no
+de-alojamiento-010	de	alojamiento	1	A1	frase	He perdido la llave.	Ich habe meinen Schlüssel verloren.	ij HA-be MAI-nen SHLÜ-sel fer-LO-ren						no

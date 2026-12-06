@@ -9,3 +9,7 @@ data/
 
 # Claves VAPID de las notificaciones: la privada firma los envíos.
 vapid.json
+
+# Salidas generadas desde contenido/ (Anki, PDF)
+salidas/
+__pycache__/

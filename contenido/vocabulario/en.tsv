@@ -1,0 +1,427 @@
+id	idioma	tema	fase	nivel	tipo	es	texto	figurada	ipa	ejemplo	ejemplo_figurada	ejemplo_es	notas	revisado_nativo
+en-no-entiendo-001	en	no-entiendo	1	A2	frase	Perdona, ¿puedes repetirlo, por favor?	Sorry, could you repeat that, please?	SO-ri, kəd yu ri-PIIT dæt, PLIIS?						motor
+en-no-entiendo-002	en	no-entiendo	1	A2	frase	¿Puedes hablar más despacio, por favor?	Can you speak more slowly, please?	kən yu SPIIK MOO SLOU-li, PLIIS?						motor
+en-no-entiendo-003	en	no-entiendo	1	A2	frase	Perdona, no lo he pillado.	Sorry, I didn't catch that.	SO-ri, ai DI-dən KÆCH dæt.						motor
+en-no-entiendo-004	en	no-entiendo	1	A2	frase	¿Qué significa esa palabra?	What does that word mean?	UOT dəs dæt UËËD MIIN?						motor
+en-no-entiendo-005	en	no-entiendo	1	A2	frase	Para confirmar: ¿empiezo el lunes?	Just to check: I start on Monday?	DJAST tə CHEK: ai STAAT on MAN-dei?					Vale para repetir cualquier dato: «Just to check: …?»	motor
+en-no-entiendo-006	en	no-entiendo	1	A2	frase	¿Me lo mandas por WhatsApp, por favor?	Could you send it to me on WhatsApp, please?	kəd yu SEND it tə mii on UOT-sæp, PLIIS?					Para fechas, horas y direcciones.	motor
+en-no-entiendo-007	en	no-entiendo	1	A2	frase	Un momento, por favor. Lo estoy apuntando.	One moment, please. I'm writing it down.	UON MOU-mənt, PLIIS. AIM RAI-ting it DAUN.						motor
+en-no-entiendo-008	en	no-entiendo	1	A2	frase	¿Cómo se escribe?	How do you spell that?	HAU də yu SPEL dæt?					Para nombres de sitios y de personas.	motor
+en-no-entiendo-009	en	no-entiendo	1	A2	frase	Perdona, se oye mal. ¿Me oyes?	Sorry, the line is bad. Can you hear me?	SO-ri, də LAIN is BÆD. kən yu HI-ə mii?						motor
+en-no-entiendo-010	en	no-entiendo	1	A2	frase	Vale, entendido. Perfecto.	OK, I understand. Perfect.	OU-KEI, ai an-də-STÆND. PËË-fikt.						motor
+en-no-entiendo-011	en	no-entiendo	1	A2	frase	Déjame pensar…	Let me think…	LET mii ZINGK…					Para ganar unos segundos sin quedarte callado.	motor
+en-no-entiendo-012	en	no-entiendo	1	A2	frase	Mi inglés no es perfecto, pero aprendo rápido.	My English isn't perfect, but I learn fast.	mai ING-glish I-sən PËË-fikt, bət ai LËËN FAAST.						motor
+en-cocina-sitios-001	en	cocina-sitios	1	A2	palabra	lavavajillas; friegaplatos (la persona)	dishwasher	DISH-uo-shə	/dˈɪʃwɒʃɐ/					motor
+en-cocina-sitios-002	en	cocina-sitios	1	A2	palabra	fregadero	sink	SINGK	/sˈɪŋk/					motor
+en-cocina-sitios-003	en	cocina-sitios	1	A2	palabra	horno	oven	A-vən	/ˈʌvən/					motor
+en-cocina-sitios-004	en	cocina-sitios	1	A2	palabra	freidora	fryer	FRAI-ə	/fɹˈaɪɐ/					motor
+en-cocina-sitios-005	en	cocina-sitios	1	A2	palabra	nevera	fridge	FRIDJ	/fɹˈɪdʒ/					motor
+en-cocina-sitios-006	en	cocina-sitios	1	A2	palabra	congelador	freezer	FRII-sə	/fɹˈiːzɐ/					motor
+en-cocina-sitios-007	en	cocina-sitios	1	A2	palabra	cámara frigorífica	cold store	KOULD STOO						motor
+en-cocina-sitios-008	en	cocina-sitios	1	A2	palabra	almacén	storeroom	STOO-ruum	/stˈɔːɹuːm/					motor
+en-cocina-sitios-009	en	cocina-sitios	1	A2	palabra	estante	shelf	SHELF	/ʃˈɛlf/					motor
+en-cocina-sitios-010	en	cocina-sitios	1	A2	palabra	cubo de basura	rubbish bin	RA-bish BIN						motor
+en-cocina-sitios-011	en	cocina-sitios	1	A2	palabra	fuegos, placa	hob	HOB	/hˈɒb/					motor
+en-cocina-sitios-012	en	cocina-sitios	1	A2	palabra	plancha, parrilla	grill	GRIL	/ɡɹˈɪl/					motor
+en-cocina-sitios-013	en	cocina-sitios	1	A2	palabra	microondas	microwave	MAI-krou-ueiv	/mˈaɪkɹəʊwˌeɪv/					motor
+en-cocina-sitios-014	en	cocina-sitios	1	A2	palabra	mostrador	counter	KAUN-tə	/kˈaʊntɐ/					motor
+en-cocina-utensilios-001	en	cocina-utensilios	1	A2	palabra	olla	pot	POT	/pˈɒt/					motor
+en-cocina-utensilios-002	en	cocina-utensilios	1	A2	palabra	sartén o cazo	pan	PÆN	/ˈpæn/					motor
+en-cocina-utensilios-003	en	cocina-utensilios	1	A2	palabra	bandeja	tray	TREI	/tɹˈeɪ/					motor
+en-cocina-utensilios-004	en	cocina-utensilios	1	A2	palabra	cubiertos	cutlery	KAT-lə-ri	/kˈʌtləɹi/					motor
+en-cocina-utensilios-005	en	cocina-utensilios	1	A2	palabra	tabla de cortar	chopping board	CHO-ping BOOD						motor
+en-cocina-utensilios-006	en	cocina-utensilios	1	A2	palabra	cuchillo	knife	NAIF	/nˈaɪf/					motor
+en-cocina-utensilios-007	en	cocina-utensilios	1	A2	palabra	sartén	frying pan	FRAI-ing PÆN						motor
+en-cocina-utensilios-008	en	cocina-utensilios	1	A2	palabra	cazo	saucepan	SOO-spən	/sˈɔːspən/					motor
+en-cocina-utensilios-009	en	cocina-utensilios	1	A2	palabra	tapa	lid	LID	/lˈɪd/					motor
+en-cocina-utensilios-010	en	cocina-utensilios	1	A2	palabra	bandeja de horno	baking tray	BEI-king TREI						motor
+en-cocina-utensilios-011	en	cocina-utensilios	1	A2	palabra	bol, cuenco	bowl	BOUL	/bˈəʊl/					motor
+en-cocina-utensilios-012	en	cocina-utensilios	1	A2	palabra	plato	plate	PLEIT	/plˈeɪt/					motor
+en-cocina-utensilios-013	en	cocina-utensilios	1	A2	palabra	taza	cup	KAP	/kˈʌp/					motor
+en-cocina-utensilios-014	en	cocina-utensilios	1	A2	palabra	vaso	glass	GLAAS	/ɡlˈɑːs/					motor
+en-cocina-utensilios-015	en	cocina-utensilios	1	A2	palabra	jarra	jug	DJAG	/dʒˈʌɡ/					motor
+en-cocina-utensilios-016	en	cocina-utensilios	1	A2	palabra	cuchara	spoon	SPUUN	/spˈuːn/					motor
+en-cocina-utensilios-017	en	cocina-utensilios	1	A2	palabra	tenedor	fork	FOOK	/fˈɔːk/					motor
+en-cocina-utensilios-018	en	cocina-utensilios	1	A2	palabra	pelador	peeler	PII-lə	/pˈiːlɐ/					motor
+en-cocina-utensilios-019	en	cocina-utensilios	1	A2	palabra	rallador	grater	GREI-tə	/ɡɹˈeɪtɐ/					motor
+en-cocina-utensilios-020	en	cocina-utensilios	1	A2	palabra	varillas	whisk	UISK	/wˈɪsk/					motor
+en-cocina-utensilios-021	en	cocina-utensilios	1	A2	palabra	colador	sieve	SIV	/sˈɪv/					motor
+en-cocina-utensilios-022	en	cocina-utensilios	1	A2	palabra	escurridor	colander	KO-lən-də	/kˈɒləndɐ/					motor
+en-cocina-utensilios-023	en	cocina-utensilios	1	A2	palabra	báscula	scales	SKEILS	/skˈeɪlz/					motor
+en-cocina-utensilios-024	en	cocina-utensilios	1	A2	palabra	recipiente, táper	container	kən-TEI-nə	/kəntˈeɪnɐ/					motor
+en-cocina-utensilios-025	en	cocina-utensilios	1	A2	palabra	film transparente	cling film	KLING FILM						motor
+en-cocina-utensilios-026	en	cocina-utensilios	1	A2	palabra	papel de aluminio	tin foil	TIN FOIL						motor
+en-cocina-utensilios-027	en	cocina-utensilios	1	A2	palabra	manoplas de horno	oven gloves	A-vən GLAVS						motor
+en-cocina-utensilios-028	en	cocina-utensilios	1	A2	palabra	paño de cocina	tea towel	TII TAU-əl						motor
+en-cocina-acciones-001	en	cocina-acciones	1	A2	palabra	pelar	to peel	tə PIIL						motor
+en-cocina-acciones-002	en	cocina-acciones	1	A2	palabra	picar, trocear	to chop	tə CHOP						motor
+en-cocina-acciones-003	en	cocina-acciones	1	A2	palabra	cortar en rodajas	to slice	tə SLAIS						motor
+en-cocina-acciones-004	en	cocina-acciones	1	A2	palabra	freír	to fry	tə FRAI						motor
+en-cocina-acciones-005	en	cocina-acciones	1	A2	frase	calentar	to heat up	tə HIIT AP						motor
+en-cocina-acciones-006	en	cocina-acciones	1	A2	palabra	reponer, rellenar	to refill	tə RII-fil						motor
+en-cocina-acciones-007	en	cocina-acciones	1	A2	palabra	pasar la bayeta	to wipe	tə UAIP						motor
+en-cocina-acciones-008	en	cocina-acciones	1	A2	palabra	barrer	to sweep	tə SUIIP						motor
+en-cocina-acciones-009	en	cocina-acciones	1	A2	palabra	fregar el suelo	to mop	tə MOP						motor
+en-cocina-acciones-010	en	cocina-acciones	1	A2	frase	vaciar el lavavajillas	to empty the dishwasher	tu EMP-ti də DISH-uo-shə						motor
+en-cocina-acciones-011	en	cocina-acciones	1	A2	frase	sacar la basura	to take out the rubbish	tə TEIK AUT də RA-bish						motor
+en-cocina-acciones-012	en	cocina-acciones	1	A2	palabra	apilar	to stack	tə STÆK						motor
+en-cocina-acciones-013	en	cocina-acciones	1	A2	palabra	cortar	to cut	tə KAT						motor
+en-cocina-acciones-014	en	cocina-acciones	1	A2	palabra	cortar en dados	to dice	tə DAIS						motor
+en-cocina-acciones-015	en	cocina-acciones	1	A2	palabra	rallar	to grate	tə GREIT						motor
+en-cocina-acciones-016	en	cocina-acciones	1	A2	palabra	mezclar	to mix	tə MIKS						motor
+en-cocina-acciones-017	en	cocina-acciones	1	A2	palabra	remover	to stir	tə STËË						motor
+en-cocina-acciones-018	en	cocina-acciones	1	A2	palabra	hervir	to boil	tə BOIL						motor
+en-cocina-acciones-019	en	cocina-acciones	1	A2	palabra	hornear	to bake	tə BEIK						motor
+en-cocina-acciones-020	en	cocina-acciones	1	A2	palabra	asar al horno	to roast	tə ROUST						motor
+en-cocina-acciones-021	en	cocina-acciones	1	A2	palabra	descongelar	to defrost	tə di-FROST						motor
+en-cocina-acciones-022	en	cocina-acciones	1	A2	palabra	escurrir	to drain	tə DREIN						motor
+en-cocina-acciones-023	en	cocina-acciones	1	A2	palabra	sazonar	to season	tə SII-sən						motor
+en-cocina-acciones-024	en	cocina-acciones	1	A2	palabra	probar (de sabor)	to taste	tə TEIST						motor
+en-cocina-acciones-025	en	cocina-acciones	1	A2	palabra	pesar	to weigh	tə UEI						motor
+en-cocina-acciones-026	en	cocina-acciones	1	A2	palabra	envolver	to wrap	tə RÆP						motor
+en-cocina-acciones-027	en	cocina-acciones	1	A2	palabra	etiquetar	to label	tə LEI-bəl						motor
+en-cocina-acciones-028	en	cocina-acciones	1	A2	palabra	aclarar, enjuagar	to rinse	tə RINS						motor
+en-cocina-acciones-029	en	cocina-acciones	1	A2	palabra	poner en remojo	to soak	tə SOUK						motor
+en-cocina-acciones-030	en	cocina-acciones	1	A2	palabra	secar	to dry	tə DRAI						motor
+en-cocina-acciones-031	en	cocina-acciones	1	A2	frase	guardar en su sitio	to put away	tə PUT ə-UEI						motor
+en-cocina-acciones-032	en	cocina-acciones	1	A2	frase	tirar a la basura	to throw away	tə ZROU ə-UEI						motor
+en-cocina-acciones-033	en	cocina-acciones	1	A2	frase	fregar los platos	to wash up	tə UOSH AP						motor
+en-cocina-acciones-034	en	cocina-acciones	1	A2	frase	llenar, rellenar	to fill up	tə FIL AP						motor
+en-ordenes-turno-001	en	ordenes-turno	1	A2	frase	¿Puedes pelar las patatas, por favor?	Can you peel the potatoes, please?	kən yu PIIL də pə-TEI-tous, PLIIS?						motor
+en-ordenes-turno-002	en	ordenes-turno	1	A2	frase	Corta las cebollas en trozos pequeños.	Cut the onions into small pieces.	KAT di A-ni-əns in-tu SMOOL PII-sis.						motor
+en-ordenes-turno-003	en	ordenes-turno	1	A2	frase	Friega estas ollas, por favor.	Wash these pots, please.	UOSH DIIS POTS, PLIIS.						motor
+en-ordenes-turno-004	en	ordenes-turno	1	A2	frase	Hacen falta más patatas fritas en el mostrador.	We need more chips at the counter.	uii NIID MOO CHIPS ət də KAUN-tə.						motor
+en-ordenes-turno-005	en	ordenes-turno	1	A2	frase	Rellena la nevera, por favor.	Fill up the fridge, please.	FIL AP də FRIDJ, PLIIS.						motor
+en-ordenes-turno-006	en	ordenes-turno	1	A2	frase	Guárdalo en la cámara.	Put it in the cold store.	PUT it in də KOULD STOO.						motor
+en-ordenes-turno-007	en	ordenes-turno	1	A2	frase	Mira primero la fecha.	Check the date first.	CHEK də DEIT FËËST.						motor
+en-ordenes-turno-008	en	ordenes-turno	1	A2	frase	Lo primero que entra es lo primero que sale.	First in, first out.	FËËST IN, FËËST AUT.					Se usa antes lo más antiguo.	motor
+en-ordenes-turno-009	en	ordenes-turno	1	A2	frase	Limpia sobre la marcha.	Clean as you go.	KLIIN əs yu GOU.						motor
+en-ordenes-turno-010	en	ordenes-turno	1	A2	frase	¡Detrás de ti!	Behind you!	bi-HAIND yu!					Lo dicen al pasar por tu espalda con algo caliente o pesado.	motor
+en-ordenes-turno-011	en	ordenes-turno	1	A2	frase	¡Caliente! ¡Cuidado!	Hot! Careful!	HOT! KEə-fəl!						motor
+en-ordenes-turno-012	en	ordenes-turno	1	A2	frase	¡Dos minutos!	Two minutes!	TUU MI-nits!						motor
+en-ordenes-turno-013	en	ordenes-turno	1	A2	frase	¡Date prisa, por favor!	Hurry up, please!	HA-ri AP, PLIIS!						motor
+en-ordenes-turno-014	en	ordenes-turno	1	A2	frase	Espera un momento.	Wait a moment.	UEIT ə MOU-mənt.						motor
+en-ordenes-turno-015	en	ordenes-turno	1	A2	frase	Coge ahora tu descanso.	Take your break now.	TEIK yə BREIK NAU.						motor
+en-ordenes-turno-016	en	ordenes-turno	1	A2	frase	¡Bien hecho!	Well done!	UEL DAN!						motor
+en-preguntas-turno-001	en	preguntas-turno	1	A2	frase	¿Qué hago ahora?	What should I do next?	UOT shəd ai DUU NEKST?						motor
+en-preguntas-turno-002	en	preguntas-turno	1	A2	frase	¿Dónde va esto?	Where does this go?	UEə dəs DIS GOU?						motor
+en-preguntas-turno-003	en	preguntas-turno	1	A2	frase	¿Me enseñas cómo, por favor?	Can you show me how, please?	kən yu SHOU mii HAU, PLIIS?						motor
+en-preguntas-turno-004	en	preguntas-turno	1	A2	frase	¿Así está bien?	Is this OK?	is DIS OU-KEI?						motor
+en-preguntas-turno-005	en	preguntas-turno	1	A2	frase	¿Cuántos necesitas?	How many do you need?	HAU ME-ni də yu NIID?						motor
+en-preguntas-turno-006	en	preguntas-turno	1	A2	frase	¿Es suficiente?	Is this enough?	is DIS i-NAF?						motor
+en-preguntas-turno-007	en	preguntas-turno	1	A2	frase	¿Dónde encuentro los guantes?	Where can I find the gloves?	UEə kən ai FAIND də GLAVS?						motor
+en-preguntas-turno-008	en	preguntas-turno	1	A2	frase	He terminado. ¿Qué sigue?	I've finished. What's next?	AIV FI-nisht. UOTS NEKST?						motor
+en-preguntas-turno-009	en	preguntas-turno	1	A2	frase	Perdona, me he equivocado.	Sorry, I made a mistake.	SO-ri, ai MEID ə mi-STEIK.						motor
+en-preguntas-turno-010	en	preguntas-turno	1	A2	frase	¿Puedo coger mi descanso ahora?	Can I take my break now?	kən ai TEIK mai BREIK NAU?						motor
+en-seguridad-higiene-001	en	seguridad-higiene	1	A2	palabra	afilado	sharp	SHAAP	/ʃˈɑːp/					motor
+en-seguridad-higiene-002	en	seguridad-higiene	1	A2	palabra	resbaladizo	slippery	SLI-pə-ri	/slˈɪpəɹi/					motor
+en-seguridad-higiene-003	en	seguridad-higiene	1	A2	palabra	una quemadura	a burn	ə BËËN						motor
+en-seguridad-higiene-004	en	seguridad-higiene	1	A2	palabra	un corte	a cut	ə KAT						motor
+en-seguridad-higiene-005	en	seguridad-higiene	1	A2	frase	botiquín	first aid kit	FËËST EID KIT						motor
+en-seguridad-higiene-006	en	seguridad-higiene	1	A2	palabra	tirita	plaster	PLAA-stə	/plˈɑːstɐ/					motor
+en-seguridad-higiene-007	en	seguridad-higiene	1	A2	palabra	extintor	fire extinguisher	FAI-ə ek-STING-güi-shə						motor
+en-seguridad-higiene-008	en	seguridad-higiene	1	A2	frase	Lávate las manos.	Wash your hands.	UOSH yə HÆNDS.						motor
+en-seguridad-higiene-009	en	seguridad-higiene	1	A2	palabra	fecha de caducidad	use-by date	YUUS-BAI DEIT						motor
+en-seguridad-higiene-010	en	seguridad-higiene	1	A2	palabra	crudo	raw	ROO	/ɹˈɔː/					motor
+en-seguridad-higiene-011	en	seguridad-higiene	1	A2	palabra	cocinado	cooked	KUKT	/kˈʊkt/					motor
+en-seguridad-higiene-012	en	seguridad-higiene	1	A2	palabra	congelado	frozen	FROU-sən	/fɹˈəʊzən/					motor
+en-seguridad-higiene-013	en	seguridad-higiene	1	A2	palabra	fresco	fresh	FRESH	/fɹˈɛʃ/					motor
+en-seguridad-higiene-014	en	seguridad-higiene	1	A2	palabra	limpio	clean	KLIIN	/klˈiːn/					motor
+en-seguridad-higiene-015	en	seguridad-higiene	1	A2	palabra	sucio	dirty	DËË-ti	/dˈɜːti/					motor
+en-seguridad-higiene-016	en	seguridad-higiene	1	A2	palabra	alergia	allergy	Æ-lə-dji	/ˈælədʒi/					motor
+en-seguridad-higiene-017	en	seguridad-higiene	1	A2	palabra	delantal	apron	EI-prən	/ˈeɪpɹən/					motor
+en-seguridad-higiene-018	en	seguridad-higiene	1	A2	palabra	guantes	gloves	GLAVS	/ɡlˈʌvz/					motor
+en-seguridad-higiene-019	en	seguridad-higiene	1	A2	palabra	redecilla para el pelo	hairnet	HEə-net	/hˈeənɛt/					motor
+en-seguridad-higiene-020	en	seguridad-higiene	1	A2	palabra	zapatos antideslizantes	non-slip shoes	NON-SLIP SHUUS						motor
+en-seguridad-higiene-021	en	seguridad-higiene	1	A2	palabra	bayeta, trapo	cloth	KLOZ	/klˈɒθ/					motor
+en-seguridad-higiene-022	en	seguridad-higiene	1	A2	palabra	cubo	bucket	BA-kit	/bˈʌkɪt/					motor
+en-seguridad-higiene-023	en	seguridad-higiene	1	A2	palabra	líquido de fregar	washing-up liquid	UO-shing-AP LI-kuid						motor
+en-seguridad-higiene-024	en	seguridad-higiene	1	A2	palabra	suelo mojado	wet floor	UET FLOO						motor
+en-seguridad-higiene-025	en	seguridad-higiene	1	B1	palabra	la contaminación cruzada	cross-contamination	KROS-kən-tæ-mi-NEI-shən	/kɹˈɒs kəntˌæmɪnˈeɪʃən/				Pasar bacterias o alérgenos de un alimento a otro.	motor
+en-seguridad-higiene-026	en	seguridad-higiene	1	A2	palabra	el desinfectante	sanitiser	SÆ-ni-tai-sə	/sˈænɪtˌaɪzɐ/					motor
+en-seguridad-higiene-027	en	seguridad-higiene	1	A2	palabra	la temperatura	temperature	TEM-pri-chə	/tˈɛmpɹɪtʃɐ/					motor
+en-seguridad-higiene-028	en	seguridad-higiene	1	B1	palabra	el registro de temperaturas	temperature log	TEM-pri-chə LOG					La hoja donde apuntas la temperatura de neveras y cámaras.	motor
+en-seguridad-higiene-029	en	seguridad-higiene	1	A2	palabra	el termómetro	thermometer	zëë-MO-mi-tə	/θɜːmˈɒmɪtɐ/					motor
+en-seguridad-higiene-030	en	seguridad-higiene	1	A2	palabra	la etiqueta	label	LEI-bəl	/lˈeɪbəl/					motor
+en-seguridad-higiene-031	en	seguridad-higiene	1	A2	frase	Pon la fecha en la etiqueta.	Write the date on the label.	RAIT də DEIT on də LEI-bəl.						motor
+en-seguridad-higiene-032	en	seguridad-higiene	1	A2	frase	Mantenlo en frío.	Keep it cold.	KIIP it KOULD.						motor
+en-seguridad-higiene-033	en	seguridad-higiene	1	A2	frase	Las neveras tienen que estar por debajo de 5 grados.	The fridges must be below five degrees.	də FRI-djis məst bi bi-LOU FAIV di-GRIIS.						motor
+en-seguridad-higiene-034	en	seguridad-higiene	1	A2	frase	La carne cruda va abajo en la nevera.	Raw meat goes at the bottom of the fridge.	ROO MIIT GOUS ət də BO-təm əv də FRIDJ.						motor
+en-seguridad-higiene-035	en	seguridad-higiene	1	A2	frase	Lávate las manos después de tocar carne cruda.	Wash your hands after touching raw meat.	UOSH yə HÆNDS AAF-tə TA-ching ROO MIIT.						motor
+en-seguridad-higiene-036	en	seguridad-higiene	1	A2	frase	Tíralo, está caducado.	Throw it away, it's out of date.	ZROU it ə-UEI, ITS AUT əv DEIT.						motor
+en-seguridad-higiene-037	en	seguridad-higiene	1	A2	frase	¡Me he cortado!	I've cut myself!	AIV KAT mai-SELF!						motor
+en-seguridad-higiene-038	en	seguridad-higiene	1	A2	frase	¿Dónde está el botiquín?	Where is the first aid kit?	UEə is də FËËST EID KIT?						motor
+en-seguridad-higiene-039	en	seguridad-higiene	1	A2	frase	Ten cuidado: el suelo está mojado.	Be careful, the floor is wet.	bi KEə-fəl, də FLOO is UET.						motor
+en-seguridad-higiene-040	en	seguridad-higiene	1	B1	palabra	la salida de emergencia	emergency exit	i-MËË-djən-si EG-sit						motor
+en-alergenos-001	en	alergenos	1	A2	frase	A · cereales con gluten	cereals containing gluten	SI-ə-riəls kən-TEI-ning GLUU-tən					Letra A en la carta austriaca.	motor
+en-alergenos-002	en	alergenos	1	A2	palabra	B · crustáceos	crustaceans	kra-STEI-shəns					Letra B en la carta austriaca. Gambas, cangrejo, langosta.	motor
+en-alergenos-003	en	alergenos	1	A2	palabra	C · huevo	egg	EG					Letra C en la carta austriaca.	motor
+en-alergenos-004	en	alergenos	1	A2	palabra	D · pescado	fish	FISH					Letra D en la carta austriaca.	motor
+en-alergenos-005	en	alergenos	1	A2	palabra	E · cacahuete	peanuts	PII-nats					Letra E en la carta austriaca.	motor
+en-alergenos-006	en	alergenos	1	A2	palabra	F · soja	soya	SOI-ə					Letra F en la carta austriaca. En inglés americano, «soy».	motor
+en-alergenos-007	en	alergenos	1	A2	frase	G · leche o lactosa	milk or lactose	MILK ə LÆK-tous					Letra G en la carta austriaca.	motor
+en-alergenos-008	en	alergenos	1	A2	frase	H · frutos de cáscara	tree nuts	TRII NATS					Letra H en la carta austriaca. Nueces, almendras, avellanas…	motor
+en-alergenos-009	en	alergenos	1	A2	palabra	L · apio	celery	SE-lə-ri					Letra L en la carta austriaca.	motor
+en-alergenos-010	en	alergenos	1	A2	palabra	M · mostaza	mustard	MA-stəd					Letra M en la carta austriaca.	motor
+en-alergenos-011	en	alergenos	1	A2	palabra	N · sésamo	sesame	SE-sə-mi					Letra N en la carta austriaca.	motor
+en-alergenos-012	en	alergenos	1	A2	palabra	O · sulfitos	sulphites	SAL-faits					Letra O en la carta austriaca. Van en el vino, el vinagre y la fruta seca.	motor
+en-alergenos-013	en	alergenos	1	A2	palabra	P · altramuces	lupin	LUU-pin					Letra P en la carta austriaca. Harina de altramuz: sale en algún pan.	motor
+en-alergenos-014	en	alergenos	1	A2	palabra	R · moluscos	molluscs	MO-lasks					Letra R en la carta austriaca. Mejillones, calamar, caracoles.	motor
+en-alergenos-015	en	alergenos	1	A2	frase	¿Lleva frutos secos?	Does it contain nuts?	dəs it kən-TEIN NATS?						motor
+en-alergenos-016	en	alergenos	1	A2	frase	Lleva leche.	It contains milk.	it kən-TEINS MILK.						motor
+en-alergenos-017	en	alergenos	1	A2	frase	No lo sé. Voy a preguntar al cocinero.	I don't know. I'll ask the chef.	ai DOUN NOU. AIL AASK də SHEF.					Si no estás seguro, nunca adivines: pregunta.	motor
+en-alergenos-018	en	alergenos	1	A2	frase	Soy alérgico a…	I'm allergic to…	AIM ə-LËË-djik tə…						motor
+en-alergenos-019	en	alergenos	1	A2	frase	Los alérgenos están en la carta, con letras.	The allergens are on the menu, with letters.	di Æ-lə-djəns ə on də ME-nyuu, uid LE-təs.						motor
+en-alergenos-020	en	alergenos	1	B1	frase	Usa otra tabla y otro cuchillo.	Use a different board and knife.	YUUS ə DI-frənt BOOD ənd NAIF.					Para no contaminar un plato sin alérgenos.	motor
+en-alergenos-021	en	alergenos	1	A2	palabra	vegetariano	vegetarian	ve-dji-TEə-ri-ən	/vˌɛdʒɪtˈeəɹiən/					motor
+en-alergenos-022	en	alergenos	1	A2	palabra	vegano	vegan	VII-gən	/vˈiːɡən/					motor
+en-alergenos-023	en	alergenos	1	A2	palabra	sin lactosa	lactose-free	LÆK-tous-FRII	/lˈæktəʊz fɹˈiː/					motor
+en-alimentos-001	en	alimentos	1	A2	palabra	patatas	potatoes	pə-TEI-tous	/pətˈeɪtəʊz/					motor
+en-alimentos-002	en	alimentos	1	A2	palabra	cebollas	onions	A-ni-əns	/ˈʌniənz/					motor
+en-alimentos-003	en	alimentos	1	A2	palabra	ajo	garlic	GAA-lik	/ɡˈɑːlɪk/					motor
+en-alimentos-004	en	alimentos	1	A2	palabra	zanahorias	carrots	KÆ-rəts	/kˈæɹəts/					motor
+en-alimentos-005	en	alimentos	1	A2	palabra	tomates	tomatoes	tə-MAA-tous	/təmˈɑːtəʊz/					motor
+en-alimentos-006	en	alimentos	1	A2	palabra	lechuga	lettuce	LE-tis	/lˈɛtɪs/					motor
+en-alimentos-007	en	alimentos	1	A2	palabra	pepino	cucumber	KYUU-kam-bə	/kjˈuːkʌmbɐ/					motor
+en-alimentos-008	en	alimentos	1	A2	palabra	pimientos	peppers	PE-pəs	/pˈɛpəz/					motor
+en-alimentos-009	en	alimentos	1	A2	palabra	champiñones	mushrooms	MA-shruums	/mˈʌʃɹuːmz/					motor
+en-alimentos-010	en	alimentos	1	A2	palabra	col, repollo	cabbage	KÆ-bidj	/kˈæbɪdʒ/					motor
+en-alimentos-011	en	alimentos	1	A2	palabra	manzanas	apples	Æ-pəls	/ˈæpəlz/					motor
+en-alimentos-012	en	alimentos	1	A2	palabra	limones	lemons	LE-məns	/lˈɛmənz/					motor
+en-alimentos-013	en	alimentos	1	A2	palabra	harina	flour	FLAU-ə	/flˈaʊə/					motor
+en-alimentos-014	en	alimentos	1	A2	palabra	azúcar	sugar	SHU-gə	/ʃˈʊɡɐ/					motor
+en-alimentos-015	en	alimentos	1	A2	palabra	sal	salt	SOLT	/sˈɒlt/					motor
+en-alimentos-016	en	alimentos	1	A2	palabra	pimienta	pepper	PE-pə	/pˈɛpɐ/					motor
+en-alimentos-017	en	alimentos	1	A2	palabra	aceite	oil	OIL	/ˈɔɪl/					motor
+en-alimentos-018	en	alimentos	1	A2	palabra	vinagre	vinegar	VI-ni-gə	/vˈɪnɪɡɐ/					motor
+en-alimentos-019	en	alimentos	1	A2	palabra	mantequilla	butter	BA-tə	/bˈʌtɐ/					motor
+en-alimentos-020	en	alimentos	1	A2	palabra	huevos	eggs	EGS	/ˈɛɡz/					motor
+en-alimentos-021	en	alimentos	1	A2	palabra	leche	milk	MILK	/mˈɪlk/					motor
+en-alimentos-022	en	alimentos	1	A2	palabra	nata	cream	KRIIM	/kɹˈiːm/					motor
+en-alimentos-023	en	alimentos	1	A2	palabra	queso	cheese	CHIIS	/tʃˈiːz/					motor
+en-alimentos-024	en	alimentos	1	A2	palabra	pan	bread	BRED	/bɹˈɛd/					motor
+en-alimentos-025	en	alimentos	1	A2	palabra	arroz	rice	RAIS	/ɹˈaɪs/					motor
+en-alimentos-026	en	alimentos	1	A2	palabra	pasta	pasta	PAA-stə	/pˈɑːstɐ/					motor
+en-alimentos-027	en	alimentos	1	A2	palabra	bolas de masa (los Knödel)	dumplings	DAM-plings	/dˈʌmplɪŋz/					motor
+en-alimentos-028	en	alimentos	1	A2	palabra	salsa	sauce	SOOS	/sˈɔːs/					motor
+en-alimentos-029	en	alimentos	1	A2	palabra	sopa	soup	SUUP	/sˈuːp/					motor
+en-alimentos-030	en	alimentos	1	A2	palabra	mermelada	jam	DJÆM	/dʒˈæm/					motor
+en-alimentos-031	en	alimentos	1	A2	palabra	helado	ice cream	AIS KRIIM						motor
+en-alimentos-032	en	alimentos	1	A2	palabra	ternera	beef	BIIF	/bˈiːf/					motor
+en-alimentos-033	en	alimentos	1	A2	palabra	cerdo	pork	POOK	/pˈɔːk/					motor
+en-alimentos-034	en	alimentos	1	A2	palabra	pollo	chicken	CHI-kin	/tʃˈɪkɪn/					motor
+en-alimentos-035	en	alimentos	1	A2	palabra	carne picada	minced meat	MINST MIIT						motor
+en-alimentos-036	en	alimentos	1	A2	palabra	salchichas	sausages	SO-si-djis	/sˈɒsɪdʒɪz/					motor
+en-alimentos-037	en	alimentos	1	A2	palabra	beicon	bacon	BEI-kən	/bˈeɪkən/					motor
+en-alimentos-038	en	alimentos	1	A2	palabra	jamón	ham	HÆM	/hˈæm/					motor
+en-alimentos-039	en	alimentos	1	A2	palabra	pescado	fish	FISH	/fˈɪʃ/					motor
+en-autoservicio-clientes-001	en	autoservicio-clientes	1	A2	palabra	autoservicio	self-service	SELF-SËË-vis	/sˈɛlf sˈɜːvɪs/					motor
+en-autoservicio-clientes-002	en	autoservicio-clientes	1	A2	palabra	cola	queue	KYUU	/kjuː/					motor
+en-autoservicio-clientes-003	en	autoservicio-clientes	1	A2	palabra	ración	portion	POO-shən	/pˈɔːʃən/					motor
+en-autoservicio-clientes-004	en	autoservicio-clientes	1	A2	palabra	cucharón	ladle	LEI-dəl	/lˈeɪdəl/					motor
+en-autoservicio-clientes-005	en	autoservicio-clientes	1	A2	palabra	pinzas	tongs	TONGS	/tˈɒŋz/					motor
+en-autoservicio-clientes-006	en	autoservicio-clientes	1	A2	palabra	caja (registradora)	till	TIL	/tˈɪl/					motor
+en-autoservicio-clientes-007	en	autoservicio-clientes	1	A2	palabra	patatas fritas	chips	CHIPS	/tʃˈɪps/					motor
+en-autoservicio-clientes-008	en	autoservicio-clientes	1	A2	palabra	alérgenos	allergens	Æ-lə-djəns	/ˈælədʒənz/					motor
+en-autoservicio-clientes-009	en	autoservicio-clientes	1	A2	palabra	sin gluten	gluten-free	GLUU-tən-FRII	/ɡlˈuːtən fɹˈiː/					motor
+en-autoservicio-clientes-010	en	autoservicio-clientes	1	A2	palabra	jefe de cocina	head chef	HED SHEF						motor
+en-autoservicio-clientes-011	en	autoservicio-clientes	1	A2	palabra	compañero de trabajo	colleague	KO-liig	/kˈɒliːɡ/					motor
+en-autoservicio-clientes-012	en	autoservicio-clientes	1	A2	palabra	turno	shift	SHIFT	/ʃˈɪft/					motor
+en-autoservicio-clientes-013	en	autoservicio-clientes	1	A2	palabra	cuadrante de turnos	rota	ROU-tə	/ɹˈəʊtɐ/					motor
+en-autoservicio-clientes-014	en	autoservicio-clientes	1	A2	palabra	descanso	break	BREIK	/bɹˈeɪk/					motor
+en-autoservicio-clientes-015	en	autoservicio-clientes	1	A2	palabra	día libre	day off	DEI OF						motor
+en-autoservicio-clientes-016	en	autoservicio-clientes	1	A2	palabra	comida del personal	staff meal	STAAF MIIL						motor
+en-autoservicio-clientes-017	en	autoservicio-clientes	1	A2	frase	¡Hola! ¿Qué te pongo?	Hi! What would you like?	HAI! UOT uəd yu LAIK?						motor
+en-autoservicio-clientes-018	en	autoservicio-clientes	1	A2	frase	¿Algo más?	Anything else?	E-ni-zing ELS?						motor
+en-autoservicio-clientes-019	en	autoservicio-clientes	1	A2	frase	Aquí tienes.	Here you are.	HI-ə yu AA.						motor
+en-autoservicio-clientes-020	en	autoservicio-clientes	1	A2	frase	¡Que aproveche!	Enjoy your meal!	en-DJOI yə MIIL!						motor
+en-autoservicio-clientes-021	en	autoservicio-clientes	1	A2	frase	¿Grande o pequeño?	Large or small?	LAADJ ə SMOOL?						motor
+en-autoservicio-clientes-022	en	autoservicio-clientes	1	A2	frase	¿Con o sin nata?	With or without cream?	uid ə ui-DAUT KRIIM?						motor
+en-autoservicio-clientes-023	en	autoservicio-clientes	1	A2	frase	Lo siento, se nos ha acabado la sopa.	Sorry, we've run out of soup.	SO-ri, UIIV RAN AUT əv SUUP.					Cambia la palabra: run out of chips, of bread…	motor
+en-autoservicio-clientes-024	en	autoservicio-clientes	1	A2	frase	Está listo en cinco minutos.	It'll be ready in five minutes.	I-təl bi RE-di in FAIV MI-nits.						motor
+en-autoservicio-clientes-025	en	autoservicio-clientes	1	A2	frase	Se paga en caja, allí.	You pay at the till, over there.	yu PEI ət də TIL, OU-və deə.						motor
+en-autoservicio-clientes-026	en	autoservicio-clientes	1	A2	frase	Las bandejas están allí.	The trays are over there.	də TREIS ə OU-və deə.						motor
+en-autoservicio-clientes-027	en	autoservicio-clientes	1	A2	frase	Coja una bandeja, por favor.	Please take a tray.	PLIIS TEIK ə TREI.						motor
+en-autoservicio-clientes-028	en	autoservicio-clientes	1	A2	frase	¿Esto es vegetariano?	Is this vegetarian?	is DIS ve-dji-TEə-ri-ən?					Lo que te preguntará el cliente.	motor
+en-autoservicio-clientes-029	en	autoservicio-clientes	1	A2	frase	¿Qué lleva?	What's in it?	UOTS in it?					Lo que te preguntará el cliente.	motor
+en-autoservicio-clientes-030	en	autoservicio-clientes	1	A2	frase	Es una tortita troceada con azúcar glas y compota de ciruela.	It's a shredded pancake with icing sugar and plum compote.	ITS ə SHRE-did PÆN-keik uid AI-sing SHU-gə ənd PLAM kəm-POUT.					Así explicas el Kaiserschmarrn.	motor
+en-autoservicio-clientes-031	en	autoservicio-clientes	1	B1	frase	Son patatas salteadas con carne y un huevo frito.	It's fried potatoes with meat and a fried egg.	ITS FRAID pə-TEI-tous uid MIIT ənd ə FRAID EG.					Así explicas el Tiroler Gröstl.	motor
+en-autoservicio-clientes-032	en	autoservicio-clientes	1	A2	frase	Es un filete empanado.	It's a breaded escalope.	ITS ə BRE-did E-skə-loup.					Así explicas el Wiener Schnitzel.	motor
+en-autoservicio-clientes-033	en	autoservicio-clientes	1	A2	frase	Un momento, ahora mismo lo traigo.	Just a moment, I'll bring it now.	DJAST ə MOU-mənt, AIL BRING it NAU.						motor
+en-autoservicio-clientes-034	en	autoservicio-clientes	1	A2	frase	Perdone la espera.	Sorry for the wait.	SO-ri fə də UEIT.						motor
+en-autoservicio-clientes-035	en	autoservicio-clientes	1	A2	frase	¿Me deja pasar, por favor?	Excuse me, can I get past, please?	ik-SKYUUS mii, kən ai GUET PAAST, PLIIS?					Con la bandeja en la mano y gente en medio.	motor
+en-autoservicio-clientes-036	en	autoservicio-clientes	1	A2	palabra	la bandeja sucia	dirty tray	DËË-ti TREI						motor
+en-autoservicio-clientes-037	en	autoservicio-clientes	1	A2	frase	Deje la bandeja aquí, por favor.	Please leave your tray here.	PLIIS LIIV yə TREI HI-ə.						motor
+en-autoservicio-clientes-038	en	autoservicio-clientes	1	A2	palabra	los aseos	toilets	TOI-ləts	/tˈɔɪləts/					motor
+en-autoservicio-clientes-039	en	autoservicio-clientes	1	A2	frase	Los aseos están abajo.	The toilets are downstairs.	də TOI-ləts ə DAUN-STEəS.						motor
+en-turno-horarios-001	en	turno-horarios	1	A2	frase	Te mando el contrato por email.	I'll send you the contract by email.	AIL SEND yu də KON-trækt bai II-meil.						motor
+en-turno-horarios-002	en	turno-horarios	1	A2	frase	Fírmalo y devuélvemelo.	Please sign it and send it back to me.	PLIIS SAIN it ənd SEND it BÆK tə mii.						motor
+en-turno-horarios-003	en	turno-horarios	1	A2	frase	Necesitamos una copia de tu DNI.	We need a copy of your ID card.	uii NIID ə KO-pi əv yə ai-DII KAAD.						motor
+en-turno-horarios-004	en	turno-horarios	1	A2	frase	Te damos de alta en la seguridad social.	We'll register you with social security.	UIIL RE-dji-stə yu uid SOU-shəl si-KYOO-ri-ti.						motor
+en-turno-horarios-005	en	turno-horarios	1	A2	frase	Puedo recogerte en la estación.	I can pick you up at the station.	ai kən PIK yu AP ət də STEI-shən.						motor
+en-turno-horarios-006	en	turno-horarios	1	A2	frase	Llámame cuando llegues.	Call me when you arrive.	KOOL mii UEN yu ə-RAIV.						motor
+en-turno-horarios-007	en	turno-horarios	1	A2	frase	Empiezas a las ocho.	You start at eight o'clock.	yu STAAT ət EIT ə-KLOK.						motor
+en-turno-horarios-008	en	turno-horarios	1	A2	frase	El último telecabina del personal baja a las cuatro y media.	The last staff gondola goes down at half past four.	də LAAST STAAF GON-də-lə GOUS DAUN ət HAAF PAAST FOO.						motor
+en-turno-horarios-009	en	turno-horarios	1	A2	frase	Tienes un día libre a la semana.	You have one day off a week.	yu HÆV UON DEI OF ə UIIK.						motor
+en-turno-horarios-010	en	turno-horarios	1	A2	frase	La comida va incluida durante el turno.	Meals are included during your shift.	MIILS ə in-KLUU-did DYOO-ring yə SHIFT.						motor
+en-turno-horarios-011	en	turno-horarios	1	A2	frase	Trae pantalón negro y zapatos antideslizantes.	Bring black trousers and non-slip shoes.	BRING BLÆK TRAU-səs ənd NON-SLIP SHUUS.						motor
+en-turno-horarios-012	en	turno-horarios	1	A2	frase	El primer mes es de prueba.	The first month is a trial period.	də FËËST MANZ is ə TRAI-əl PI-ə-riəd.						motor
+en-turno-horarios-013	en	turno-horarios	1	A2	frase	¿A qué hora empiezo mañana?	What time do I start tomorrow?	UOT TAIM də ai STAAT tə-MO-rou?						motor
+en-turno-horarios-014	en	turno-horarios	1	A2	frase	¿Dónde está el cuadrante?	Where is the rota?	UEə is də ROU-tə?						motor
+en-turno-horarios-015	en	turno-horarios	1	A2	frase	¿Dónde me cambio?	Where can I get changed?	UEə kən ai GUET CHEINDJD?						motor
+en-turno-horarios-016	en	turno-horarios	1	A2	frase	¿Dónde dejo mis cosas?	Where can I leave my things?	UEə kən ai LIIV mai ZINGS?						motor
+en-turno-horarios-017	en	turno-horarios	1	A2	palabra	la taquilla	locker	LO-kə	/lˈɒkɐ/					motor
+en-companeros-001	en	companeros	1	A2	frase	¿Cómo te llamas?	What's your name?	UOTS yə NEIM?						motor
+en-companeros-002	en	companeros	1	A2	frase	Soy nuevo aquí. Hoy es mi primer día.	I'm new here. It's my first day.	AIM NYUU HI-ə. ITS mai FËËST DEI.						motor
+en-companeros-003	en	companeros	1	A2	frase	¿En qué trabajas tú?	What do you do here?	UOT də yu DUU HI-ə?						motor
+en-companeros-004	en	companeros	1	A2	frase	¿A qué hora acabas hoy?	What time do you finish today?	UOT TAIM də yu FI-nish tə-DEI?						motor
+en-companeros-005	en	companeros	1	A2	frase	¿Cuándo es tu día libre?	When is your day off?	UEN is yə DEI OF?						motor
+en-companeros-006	en	companeros	1	A2	frase	¿Me ayudas con esto?	Can you give me a hand with this?	kən yu GUIV mii ə HÆND uid DIS?						motor
+en-companeros-007	en	companeros	1	A2	frase	Gracias por tu ayuda.	Thanks for your help.	ZÆNGKS fə yə HELP.						motor
+en-companeros-008	en	companeros	1	A2	frase	¡Buen trabajo hoy!	Good job today!	GUD DJOB tə-DEI!						motor
+en-companeros-009	en	companeros	1	A2	frase	Estoy reventado.	I'm exhausted.	AIM ig-SOO-stid.						motor
+en-companeros-010	en	companeros	1	A2	frase	¿Esquías?	Do you ski?	də yu SKII?						motor
+en-companeros-011	en	companeros	1	B1	frase	¿Me enseñas a esquiar?	Can you teach me to ski?	kən yu TIICH mii tə SKII?						motor
+en-companeros-012	en	companeros	1	A2	frase	¡Hasta mañana!	See you tomorrow!	SII yu tə-MO-rou!						motor
+en-alojamiento-001	en	alojamiento	1	A2	palabra	compañero de habitación	roommate	RUU-meit	/ɹˈuːmeɪt/					motor
+en-alojamiento-002	en	alojamiento	1	A2	frase	Encantado, soy Edwin.	Nice to meet you, I'm Edwin.	NAIS tə MIIT yu, AIM E-duən.						motor
+en-alojamiento-003	en	alojamiento	1	A2	frase	¿De dónde eres?	Where are you from?	UEə ə yu FROM?						motor
+en-alojamiento-004	en	alojamiento	1	A2	frase	¿Cuánto tiempo llevas aquí?	How long have you been here?	HAU LONG həv yu bin HI-ə?						motor
+en-alojamiento-005	en	alojamiento	1	A2	frase	¿Cocinamos juntos?	Do you want to cook together?	də yu UONT tə KUK tə-GUE-də?						motor
+en-alojamiento-006	en	alojamiento	1	A2	frase	Voy al súper. ¿Necesitas algo?	I'm going to the supermarket. Do you need anything?	AIM GOU-ing tə də SUU-pə-maa-kit. də yu NIID E-ni-zing?						motor
+en-alojamiento-007	en	alojamiento	1	A2	frase	¿Vamos a tomar algo después del trabajo?	Shall we go for a drink after work?	shəl uii GOU fə ə DRINGK AAF-tə UËËK?						motor
+en-alojamiento-008	en	alojamiento	1	A2	frase	¿Me ayudas con mi inglés?	Can you help me with my English?	kən yu HELP mii uid mai ING-glish?						motor
+en-alojamiento-009	en	alojamiento	1	A2	frase	¿Cómo se dice esto en alemán?	How do you say this in German?	HAU də yu SEI DIS in DJËË-mən?						motor
+en-alojamiento-010	en	alojamiento	1	A2	palabra	lavadora	washing machine	UO-shing mə-SHIIN						motor
+en-alojamiento-011	en	alojamiento	1	A2	frase	¿Cuál es la contraseña del wifi?	What's the Wi-Fi password?	UOTS də UAI-fai PAA-suëëd?						motor
+en-alojamiento-012	en	alojamiento	1	A2	palabra	cargador	charger	CHAA-djə	/tʃˈɑːdʒɐ/					motor
+en-alojamiento-013	en	alojamiento	1	A2	frase	¿Puedo cargar el móvil aquí?	Can I charge my phone here?	kən ai CHAADJ mai FOUN HI-ə?						motor
+en-alojamiento-014	en	alojamiento	1	A2	palabra	cajero automático	cash machine	KÆSH mə-SHIIN						motor
+en-alojamiento-015	en	alojamiento	1	A2	palabra	recargar (saldo)	top up	TOP AP						motor
+en-alojamiento-016	en	alojamiento	1	A2	palabra	alojamiento del personal	staff accommodation	STAAF ə-ko-mə-DEI-shən						motor
+en-alojamiento-017	en	alojamiento	1	A2	frase	¿Dónde está la lavadora?	Where is the washing machine?	UEə is də UO-shing mə-SHIIN?						motor
+en-alojamiento-018	en	alojamiento	1	A2	frase	¿Te importa si apago la luz?	Do you mind if I turn off the light?	də yu MAIND if ai TËËN OF də LAIT?						motor
+en-alojamiento-019	en	alojamiento	1	A2	frase	Mañana me levanto temprano.	I get up early tomorrow.	ai GUET AP ËË-li tə-MO-rou.						motor
+en-alojamiento-020	en	alojamiento	1	A2	palabra	la calefacción	heating	HII-ting	/hˈiːtɪŋ/					motor
+en-alojamiento-021	en	alojamiento	1	A2	frase	La calefacción no funciona.	The heating doesn't work.	də HII-ting DA-sən UËËK.						motor
+en-alojamiento-022	en	alojamiento	1	A2	frase	He perdido la llave.	I've lost my key.	AIV LOST mai KII.						motor
+en-alojamiento-023	en	alojamiento	1	A2	palabra	la ducha	shower	SHAU-ə	/ˈʃaʊɜː/					motor
+en-montana-001	en	montana	1	A2	palabra	telecabina	gondola	GON-də-lə	/ɡəndˈəʊlɐ/					motor
+en-montana-002	en	montana	1	A2	palabra	teleférico	cable car	KEI-bəl KAA						motor
+en-montana-003	en	montana	1	A2	palabra	telesilla	chairlift	CHEə-lift	/tʃˈeəlɪft/					motor
+en-montana-004	en	montana	1	A2	palabra	remonte	ski lift	SKII LIFT						motor
+en-montana-005	en	montana	1	A2	palabra	pista	slope	SLOUP	/slˈəʊp/					motor
+en-montana-006	en	montana	1	A2	palabra	estación de esquí	ski resort	SKII ri-SOOT						motor
+en-montana-007	en	montana	1	A2	palabra	el valle	the valley	də VÆ-li						motor
+en-montana-008	en	montana	1	A2	frase	la estación de arriba	the top station	də TOP STEI-shən						motor
+en-montana-009	en	montana	1	A2	palabra	telecabina del personal	staff gondola	STAAF GON-də-lə						motor
+en-montana-010	en	montana	1	A2	frase	el último telecabina	the last gondola	də LAAST GON-də-lə						motor
+en-montana-011	en	montana	1	A2	frase	Está nevando.	It's snowing.	ITS SNOU-ing.						motor
+en-montana-012	en	montana	1	A2	frase	¡Hace un frío que pela!	It's freezing!	ITS FRII-sing!						motor
+en-montana-013	en	montana	1	A2	palabra	terraza al sol	sunny terrace	SA-ni TE-ris						motor
+en-montana-014	en	montana	1	A2	palabra	esquiadores	skiers	SKII-əs	/ˈskiːɜːz/					motor
+en-montana-015	en	montana	1	A2	palabra	temporada de invierno	winter season	UIN-tə SII-sən						motor
+en-montana-016	en	montana	1	A2	palabra	temporada de verano	summer season	SA-mə SII-sən						motor
+en-numeros-horas-001	en	numeros-horas	1	A2	frase	el 1 de diciembre	the first of December	də FËËST əv di-SEM-bə						motor
+en-numeros-horas-002	en	numeros-horas	1	A2	palabra	el día 5	the fifth	də FIFZ						motor
+en-numeros-horas-003	en	numeros-horas	1	A2	palabra	el día 10	the tenth	də TENZ						motor
+en-numeros-horas-004	en	numeros-horas	1	A2	palabra	el día 15	the fifteenth	də FIF-tiinz						motor
+en-numeros-horas-005	en	numeros-horas	1	A2	palabra	el día 20	the twentieth	də TUEN-ti-əz						motor
+en-numeros-horas-006	en	numeros-horas	1	A2	palabra	mañana	tomorrow	tə-MO-rou	/təmˈɒɹəʊ/					motor
+en-numeros-horas-007	en	numeros-horas	1	A2	frase	pasado mañana	the day after tomorrow	də DEI AAF-tə tə-MO-rou						motor
+en-numeros-horas-008	en	numeros-horas	1	A2	palabra	la semana que viene	next week	NEKST UIIK						motor
+en-numeros-horas-009	en	numeros-horas	1	A2	palabra	este fin de semana	this weekend	DIS uii-KEND						motor
+en-numeros-horas-010	en	numeros-horas	1	A2	palabra	8:00	eight o'clock	EIT ə-KLOK						motor
+en-numeros-horas-011	en	numeros-horas	1	A2	frase	9:15	quarter past nine	KUOO-tə PAAST NAIN						motor
+en-numeros-horas-012	en	numeros-horas	1	A2	frase	4:30	half past four	HAAF PAAST FOO						motor
+en-numeros-horas-013	en	numeros-horas	1	A2	frase	4:45	quarter to five	KUOO-tə tə FAIV						motor
+en-numeros-horas-014	en	numeros-horas	1	A2	frase	2.000 €	two thousand euros	TUU ZAU-sənd YOO-rous						motor
+en-numeros-horas-015	en	numeros-horas	1	A2	palabra	al mes	per month	pə MANZ						motor
+en-numeros-horas-016	en	numeros-horas	1	A2	palabra	por hora	per hour	pə AU-ə						motor
+en-numeros-horas-017	en	numeros-horas	1	A1	palabra	lunes	Monday	MAN-dei	/ˈmʌnˌdeɪ/					motor
+en-numeros-horas-018	en	numeros-horas	1	A1	palabra	martes	Tuesday	TYUUS-dei	/ˈtjuːzˌdeɪ/					motor
+en-numeros-horas-019	en	numeros-horas	1	A1	palabra	miércoles	Wednesday	UENS-dei	/ˈwenzdeɪ/					motor
+en-numeros-horas-020	en	numeros-horas	1	A1	palabra	jueves	Thursday	ZËËS-dei	/ˈθɜːzˌdeɪ/					motor
+en-numeros-horas-021	en	numeros-horas	1	A1	palabra	viernes	Friday	FRAI-dei	/ˈfɹaɪˌdeɪ/					motor
+en-numeros-horas-022	en	numeros-horas	1	A1	palabra	sábado	Saturday	SÆ-tə-dei	/ˈsæˌtɪˌdeɪ/					motor
+en-numeros-horas-023	en	numeros-horas	1	A1	palabra	domingo	Sunday	SAN-dei	/ˈsʌnˌdeɪ/					motor
+en-numeros-horas-024	en	numeros-horas	1	A1	palabra	diciembre	December	di-SEM-bə	/dɪˈsɛmbɜː/					motor
+en-numeros-horas-025	en	numeros-horas	1	A1	palabra	enero	January	DJÆ-nyu-ə-ri	/ˈdʒænjʊˌɛɹi/					motor
+en-numeros-horas-026	en	numeros-horas	1	A1	palabra	febrero	February	FE-bru-ə-ri	/ˈfɛbjəˌwɛɹi/					motor
+en-numeros-horas-027	en	numeros-horas	1	A1	palabra	marzo	March	MAACH	/mˈɑːtʃ/					motor
+en-numeros-horas-028	en	numeros-horas	1	A1	palabra	mayo	May	MEI	/mˈeɪ/					motor
+en-numeros-horas-029	en	numeros-horas	1	A1	palabra	octubre	October	ok-TOU-bə	/ɒkˈtəʊbɜː/					motor
+en-numeros-horas-030	en	numeros-horas	1	A1	palabra	13	thirteen	zëë-TIIN	/θɜːtˈiːn/				13-19 llevan el golpe al final; 30-90, al principio.	motor
+en-numeros-horas-031	en	numeros-horas	1	A1	palabra	30	thirty	ZËË-ti	/θˈɜːti/				13-19 llevan el golpe al final; 30-90, al principio.	motor
+en-numeros-horas-032	en	numeros-horas	1	A1	palabra	14	fourteen	foo-TIIN	/fɔːtˈiːn/					motor
+en-numeros-horas-033	en	numeros-horas	1	A1	palabra	40	forty	FOO-ti	/fˈɔːti/					motor
+en-numeros-horas-034	en	numeros-horas	1	A1	palabra	15	fifteen	fif-TIIN	/fɪftˈiːn/					motor
+en-numeros-horas-035	en	numeros-horas	1	A1	palabra	50	fifty	FIF-ti	/fˈɪfti/					motor
+en-numeros-horas-036	en	numeros-horas	1	A1	palabra	16	sixteen	sik-STIIN	/sɪkstˈiːn/					motor
+en-numeros-horas-037	en	numeros-horas	1	A1	palabra	60	sixty	SIK-sti	/sˈɪksti/					motor
+en-numeros-horas-038	en	numeros-horas	1	A1	palabra	17	seventeen	se-vən-TIIN	/sˌɛvəntˈiːn/					motor
+en-numeros-horas-039	en	numeros-horas	1	A1	palabra	70	seventy	SE-vən-ti	/sˈɛvənti/					motor
+en-numeros-horas-040	en	numeros-horas	1	A1	palabra	18	eighteen	ei-TIIN	/eɪtˈiːn/					motor
+en-numeros-horas-041	en	numeros-horas	1	A1	palabra	80	eighty	EI-ti	/ˈeɪti/					motor
+en-numeros-horas-042	en	numeros-horas	1	A1	palabra	19	nineteen	nain-TIIN	/naɪntˈiːn/					motor
+en-numeros-horas-043	en	numeros-horas	1	A1	palabra	90	ninety	NAIN-ti	/nˈaɪnti/					motor
+en-numeros-horas-044	en	numeros-horas	1	A2	frase	¿Quieres decir las 4:30 o las 5:30?	Do you mean four thirty or five thirty?	də yu MIIN FOO ZËË-ti ə FAIV ZËË-ti?					En inglés «half five» son las 5:30; en alemán «halb fünf» son las 4:30. Confírmalo siempre.	motor
+en-errores-tipicos-001	en	errores-tipicos	1	A2	frase	Tengo 23 años.	I'm 23.	AIM TUEN-ti-zrii.					✗ I have 23 years..	motor
+en-errores-tipicos-002	en	errores-tipicos	1	A2	frase	Estoy de acuerdo.	I agree.	ai ə-GRII.					✗ I am agree..	motor
+en-errores-tipicos-003	en	errores-tipicos	1	A2	frase	Trabajo allí desde 2021.	I have worked there since 2021.	ai həv UËËKT deə SINS TUEN-ti TUEN-ti-uoon.					✗ I work there since 2021..	motor
+en-errores-tipicos-004	en	errores-tipicos	1	A2	frase	¿Me lo repites?	Can you repeat that?	kən yu ri-PIIT dæt?					✗ Can you repeat me?.	motor
+en-errores-tipicos-005	en	errores-tipicos	1	A2	frase	¿Me lo explicas, por favor?	Can you explain it to me, please?	kən yu ek-SPLEIN it tə mii, PLIIS?					✗ Explain me, please..	motor
+en-errores-tipicos-006	en	errores-tipicos	1	A2	frase	Actualmente vivo en Sevilla.	At the moment I live in Seville.	ət də MOU-mənt ai LIV in sə-VIL.					✗ Actually I live in Seville.. «Actually» es «en realidad», no «actualmente».	motor
+en-errores-tipicos-007	en	errores-tipicos	1	A2	frase	Estoy constipado.	I have a cold.	ai HÆV ə KOULD.					✗ I'm constipated.. «Constipated» es estreñido.	motor
+en-contrato-papeles-001	en	contrato-papeles	2	A2	palabra	contrato	contract	KON-trækt	/ˈkɒnˌtɹækt/					motor
+en-contrato-papeles-002	en	contrato-papeles	2	A2	palabra	firmar	to sign	tə SAIN						motor
+en-contrato-papeles-003	en	contrato-papeles	2	A2	palabra	fecha de inicio	start date	STAAT DEIT						motor
+en-contrato-papeles-004	en	contrato-papeles	2	A2	palabra	periodo de prueba	trial period	TRAI-əl PI-ə-riəd						motor
+en-contrato-papeles-005	en	contrato-papeles	2	A2	palabra	horario de trabajo	working hours	UËË-king AU-əs						motor
+en-contrato-papeles-006	en	contrato-papeles	2	A2	palabra	horas extra	overtime	OU-və-taim	/ˈəʊvətˌaɪm/					motor
+en-contrato-papeles-007	en	contrato-papeles	2	A2	palabra	neto (después de impuestos)	after tax	AAF-tə TÆKS						motor
+en-contrato-papeles-008	en	contrato-papeles	2	A2	palabra	bruto	gross	GROUS	/ɡɹˈəʊs/					motor
+en-contrato-papeles-009	en	contrato-papeles	2	A2	palabra	nómina	payslip	PEI-slip	/pˈeɪslɪp/					motor
+en-contrato-papeles-010	en	contrato-papeles	2	A2	palabra	cuenta bancaria	bank account	BÆNGK ə-KAUNT						motor
+en-contrato-papeles-011	en	contrato-papeles	2	A2	palabra	DNI	ID card	ai-DII KAAD						motor
+en-contrato-papeles-012	en	contrato-papeles	2	A2	palabra	pasaporte	passport	PAA-spoot	/pˈɑːspɔːt/					motor
+en-contrato-papeles-013	en	contrato-papeles	2	A2	frase	número de la seguridad social	social security number	SOU-shəl si-KYOO-ri-ti NAM-bə						motor
+en-contrato-papeles-014	en	contrato-papeles	2	A2	palabra	seguro médico	health insurance	HELZ in-SHOO-rəns						motor
+en-contrato-papeles-015	en	contrato-papeles	2	A2	palabra	empadronamiento (el Meldezettel)	registration	re-dji-STREI-shən	/ɹˌɛdʒɪstɹˈeɪʃən/					motor
+en-contrato-papeles-016	en	contrato-papeles	2	A2	palabra	alojamiento	accommodation	ə-ko-mə-DEI-shən	/ɐkˌɒmədˈeɪʃən/					motor
+en-contrato-papeles-017	en	contrato-papeles	2	A2	palabra	habitación individual	single room	SING-gəl RUUM						motor
+en-contrato-papeles-018	en	contrato-papeles	2	A2	palabra	habitación compartida	shared room	SHEəD RUUM						motor
+en-contrato-papeles-019	en	contrato-papeles	2	A2	palabra	llave	key	KII	/kˈiː/					motor
+en-contrato-papeles-020	en	contrato-papeles	2	A2	palabra	uniforme	uniform	YUU-ni-foom	/jˈuːnɪfˌɔːm/					motor
+en-compras-001	en	compras	2	A2	palabra	supermercado	supermarket	SUU-pə-maa-kit	/sˈuːpəmˌɑːkɪt/					motor
+en-compras-002	en	compras	2	A2	frase	¿Cuánto cuesta?	How much is it?	HAU MACH is it?						motor
+en-compras-003	en	compras	2	A2	frase	¿Puedo pagar con tarjeta?	Can I pay by card?	kən ai PEI bai KAAD?						motor
+en-compras-004	en	compras	2	A2	palabra	efectivo	cash	KÆSH	/kˈæʃ/					motor
+en-compras-005	en	compras	2	A2	palabra	tique	receipt	ri-SIIT	/rɪˈsiːt/					motor
+en-compras-006	en	compras	2	A2	palabra	bolsa	bag	BÆG	/bˈæɡ/					motor
+en-compras-007	en	compras	2	A2	frase	¿Necesitas bolsa?	Do you need a bag?	də yu NIID ə BÆG?						motor
+en-compras-008	en	compras	2	A2	palabra	en oferta	on offer	on O-fə						motor
+en-compras-009	en	compras	2	A2	palabra	horario de apertura	opening hours	OU-pə-ning AU-əs						motor
+en-compras-010	en	compras	2	A2	frase	cerrado los domingos	closed on Sundays	KLOUSD on SAN-deis						motor
+en-transporte-001	en	transporte	2	A2	palabra	parada de autobús	bus stop	BAS STOP						motor
+en-transporte-002	en	transporte	2	A2	palabra	horario	timetable	TAIM-tei-bəl	/tˈaɪmteɪbəl/					motor
+en-transporte-003	en	transporte	2	A2	palabra	billete	ticket	TI-kit	/tˈɪkɪt/					motor
+en-transporte-004	en	transporte	2	A2	palabra	billete de ida	single ticket	SING-gəl TI-kit						motor
+en-transporte-005	en	transporte	2	A2	palabra	billete de ida y vuelta	return ticket	ri-TËËN TI-kit						motor
+en-transporte-006	en	transporte	2	A2	palabra	estación de tren	train station	TREIN STEI-shən						motor
+en-transporte-007	en	transporte	2	A2	palabra	andén	platform	PLÆT-foom	/plˈætfɔːm/					motor
+en-transporte-008	en	transporte	2	A2	palabra	retraso	delay	di-LEI	/dɪlˈeɪ/					motor
+en-transporte-009	en	transporte	2	A2	frase	¿Cuándo pasa el próximo bus?	When is the next bus?	UEN is də NEKST BAS?						motor
+en-transporte-010	en	transporte	2	A2	frase	¿Este bus va a Scheffau?	Does this bus go to Scheffau?	dəs DIS BAS GOU tə SHE-fau?						motor
+en-transporte-011	en	transporte	2	A2	frase	Un billete a Kufstein, por favor.	A ticket to Kufstein, please.	ə TI-kit tə KUF-shtain, PLIIS.						motor
+en-transporte-012	en	transporte	2	A2	frase	¿Dónde hago transbordo?	Where do I change?	UEə də ai CHEINDJ?						motor
+en-salud-001	en	salud	2	A2	palabra	farmacia	pharmacy	FAA-mə-si	/fˈɑːməsi/					motor
+en-salud-002	en	salud	2	A2	palabra	médico	doctor	DOK-tə	/dˈɒktɐ/					motor
+en-salud-003	en	salud	2	A2	palabra	cita	appointment	ə-POINT-mənt	/ɐpˈɔɪntmənt/					motor
+en-salud-004	en	salud	2	A2	palabra	receta	prescription	pri-SKRIP-shən	/pɹɪskɹˈɪpʃən/					motor
+en-salud-005	en	salud	2	A2	frase	Me encuentro mal.	I feel sick.	ai FIIL SIK.						motor
+en-salud-006	en	salud	2	A2	palabra	dolor de cabeza	headache	HE-deik	/hˈɛdeɪk/					motor
+en-salud-007	en	salud	2	A2	palabra	dolor de garganta	sore throat	SOO ZROUT						motor
+en-salud-008	en	salud	2	A2	palabra	fiebre	fever	FII-və	/fˈiːvɐ/					motor
+en-salud-009	en	salud	2	A2	palabra	analgésicos	painkillers	PEING-ki-ləs	/pˈeɪŋkɪləz/					motor
+en-salud-010	en	salud	2	A2	frase	Necesito ir al médico.	I need to see a doctor.	ai NIID tə SII ə DOK-tə.						motor
