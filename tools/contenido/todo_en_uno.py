@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """TutorIngles — tools/contenido/todo_en_uno.py
 
-Junta todo lo imprimible en un solo PDF A4, en el orden en que se usa: índice, chuleta (para
-recortar), capítulo 1, agenda de diciembre, capítulo 2 y agenda de enero a marzo. Las páginas
-A5 de la agenda se amplían a A4 (más sitio para escribir). Cada parte empieza en página impar,
-para que al imprimir a doble cara ninguna comparta hoja con la anterior.
+Lo imprimible en dos PDF A4, cada uno con su portada e índice:
+  · tirol-vocabulario-A4.pdf: chuleta (para recortar), capítulo 1 y capítulo 2.
+  · tirol-agenda-A4.pdf: la agenda de diciembre a marzo (las páginas A5 se amplían a A4).
+Cada parte empieza en página impar, para que a doble cara ninguna comparta hoja con la anterior.
 
-    python3 tools/contenido/todo_en_uno.py [salidas] → salidas/tirol-todo-en-uno-A4.pdf
+    python3 tools/contenido/todo_en_uno.py [salidas]
 Antes: libro.py capitulo 1 y 2, libro.py chuleta y agenda.py 2026-12 2027-03.
 """
 import io, os, sys
@@ -42,56 +42,69 @@ def chuleta_4():
         hojas.append(hoja)
     return hojas
 
-partes = [
+from reportlab.lib import colors
+AZUL, ROJO, GRIS = colors.HexColor('#2563A8'), colors.HexColor('#B23A3A'), colors.HexColor('#6B7785')
+
+def portada(titulo, sub, partes, inicio, total, consejos):
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=A4)
+    c.setFillColor(AZUL); c.rect(0, H - 14, W / 2, 14, stroke=0, fill=1)
+    c.setFillColor(ROJO); c.rect(W / 2, H - 14, W / 2, 14, stroke=0, fill=1)
+    c.setFillColor(colors.HexColor('#1F2933'))
+    y = H - 150
+    c.setFont('SB', 30); c.drawString(60, y, titulo); y -= 30
+    c.setFont('S', 13); c.setFillColor(GRIS); c.drawString(60, y, sub); y -= 60
+    c.setFillColor(colors.HexColor('#1F2933'))
+    c.setFont('SB', 12); c.drawString(60, y, 'Qué hay y en qué página'); y -= 8
+    for (t, ps), ini in zip(partes, inicio):
+        y -= 24
+        c.setStrokeColor(colors.HexColor('#D5DAE0')); c.line(60, y - 7, W - 60, y - 7)
+        c.setFont('S', 11.5); c.drawString(60, y, t)
+        c.setFont('SB', 11.5); c.drawRightString(W - 60, y, f'{ini}–{ini + len(ps) - 1}')
+    y -= 50
+    c.setFillColor(colors.HexColor('#E3EEF9')); c.rect(50, y - 16 * len(consejos) + 4, W - 100, 16 * len(consejos) + 18, stroke=0, fill=1)
+    c.setFillColor(AZUL); c.rect(50, y - 16 * len(consejos) + 4, 4, 16 * len(consejos) + 18, stroke=0, fill=1)
+    c.setFillColor(colors.HexColor('#1F2933')); c.setFont('S', 10)
+    for l in consejos:
+        c.drawString(66, y, l); y -= 16
+    c.setFont('SI', 8); c.setFillColor(GRIS)
+    c.drawString(60, 50, f'{total} páginas.' + (' Lo alemán con * aún no lo ha revisado un nativo.' if 'Vocabulario' in titulo else ''))
+    c.showPage(); c.save()
+    return PdfReader(io.BytesIO(buf.getvalue())).pages[0]
+
+def libro_pdf(fich, titulo, sub, partes, consejos):
+    inicio, pag = [], 3
+    for _, ps in partes:
+        inicio.append(pag)
+        pag += len(ps) + (len(ps) % 2)
+    total = pag - 1
+    out = PdfWriter()
+    out.add_page(portada(titulo, sub, partes, inicio, total, [l % {'fin1': inicio[1] - 1, 'fin2': inicio[2] - 1 if len(inicio) > 2 else total} if '%(' in l else l for l in consejos]))
+    out.add_blank_page(width=W, height=H)
+    for _, ps in partes:
+        for p in ps:
+            out.add_page(p)
+        if len(ps) % 2:
+            out.add_blank_page(width=W, height=H)
+    with open(fich, 'wb') as fh:
+        out.write(fh)
+    print(fich, len(out.pages), 'páginas', inicio)
+
+libro_pdf(f'{sal}/tirol-vocabulario-A4.pdf', 'Vocabulario del Tirol', 'Inglés y alemán para el trabajo y la vida diaria', [
     ('Chuleta de bolsillo (recorta las tarjetas)', chuleta_4()),
     ('Capítulo 1: la cocina', [a4(p) for p in PdfReader(f'{L}/cap1-A4.pdf').pages]),
-    ('Agenda de diciembre 2026', [a4(p) for p in PdfReader(f'{AG}/agenda-2026-12-A5.pdf').pages]),
     ('Capítulo 2: vida diaria en Austria', [a4(p) for p in PdfReader(f'{L}/cap2-A4.pdf').pages]),
-    ('Agenda de enero 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-01-A5.pdf').pages]),
-    ('Agenda de febrero 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-02-A5.pdf').pages]),
-    ('Agenda de marzo 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-03-A5.pdf').pages]),
-]
-
-# Páginas: índice (1) + hueco hasta impar, y cada parte empieza en impar.
-inicio, pag = [], 3
-for _, ps in partes:
-    inicio.append(pag)
-    pag += len(ps) + (len(ps) % 2)
-total = pag - 1
-
-buf = io.BytesIO()
-c = canvas.Canvas(buf, pagesize=A4)
-y = H - 70
-c.setFont('SB', 22); c.drawString(60, y, 'Tirol: todo para imprimir'); y -= 26
-c.setFont('S', 11); c.drawString(60, y, 'Inglés y alemán · diciembre 2026 a marzo 2027'); y -= 40
-c.setFont('SB', 12); c.drawString(60, y, 'Qué hay y en qué página'); y -= 22
-for (t, ps), ini in zip(partes, inicio):
-    c.setFont('S', 11); c.drawString(70, y, t)
-    c.drawRightString(W - 60, y, f'págs. {ini}–{ini + len(ps) - 1}'); y -= 20
-y -= 20
-consejos = [
-    'Imprime en A4, a doble cara y en blanco y negro.',
-    'No hace falta imprimirlo todo de golpe: en la impresora elige «Páginas» y pon el',
-    'rango de la tabla. Para empezar basta con las páginas 1 a %d (hasta diciembre).' % (inicio[3] - 1),
+], ['Imprime en A4, a doble cara y en blanco y negro.',
     'La chuleta: recorta las tarjetas y llévalas en el bolsillo del delantal.',
-    'La agenda: una página por día, una revisión cada domingo y el cierre de cada mes.',
-    'Las páginas en blanco están puestas a propósito, para que cada parte empiece en hoja nueva.',
-]
-c.setFont('S', 10)
-for l in consejos:
-    c.drawString(60, y, l); y -= 16
-c.setFont('SI', 8); c.drawString(60, 50, f'{total} páginas en total. Lo alemán con * aún no lo ha revisado un nativo.')
-c.showPage(); c.save()
+    'Cada capítulo: vocabulario con su pronunciación, diálogos, ejercicios y soluciones al final.',
+    'Para irte, basta con las páginas 1 a %(fin2)d (chuleta y capítulo 1).'])
 
-out = PdfWriter()
-out.add_page(PdfReader(io.BytesIO(buf.getvalue())).pages[0])
-out.add_blank_page(width=W, height=H)
-for _, ps in partes:
-    for p in ps:
-        out.add_page(p)
-    if len(ps) % 2:
-        out.add_blank_page(width=W, height=H)
-fich = f'{sal}/tirol-todo-en-uno-A4.pdf'
-with open(fich, 'wb') as fh:
-    out.write(fh)
-print(fich, len(out.pages), 'páginas', list(zip([t for t, _ in partes], inicio)))
+libro_pdf(f'{sal}/tirol-agenda-A4.pdf', 'Agenda de estudio', 'Diciembre 2026 a marzo 2027 · para rellenar a boli', [
+    ('Diciembre 2026', [a4(p) for p in PdfReader(f'{AG}/agenda-2026-12-A5.pdf').pages]),
+    ('Enero 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-01-A5.pdf').pages]),
+    ('Febrero 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-02-A5.pdf').pages]),
+    ('Marzo 2027', [a4(p) for p in PdfReader(f'{AG}/agenda-2027-03-A5.pdf').pages]),
+], ['Imprime en A4, a doble cara. Puedes imprimir mes a mes: elige «Páginas» en la impresora.',
+    'Cada día, una página, en 5 minutos antes de dormir.',
+    'Cada domingo, la revisión de la semana; al final de cada mes, el cierre.',
+    'Para irte, basta con diciembre: páginas 1 a %(fin1)d.'])
