@@ -225,8 +225,8 @@ def pagina_dia(c, d, semana, hitos_dia):
     y = titulo(c, y, 'Hoy he hecho', color=VERDE)
     tareas = [('Anki por la mañana', 'nuevas ___'), ('Audio o pódcast', '___ min'),
               ('Inglés en papel', '___ min'), ('Alemán', '___ min'),
-              ('Hablar (CONVERSAR, compañeros)', '___ min'), ('Libreta pasada a Anki', ''),
-              ('Pronunciación / shadowing', '___ min'), ('10 frases en voz alta', '')]
+              ('Hablar (CONVERSAR, compañeros)', '___ min'), ('Libreta a Anki y al palacio', ''),
+              ('Pronunciación / shadowing', '___ min'), ('Palacio recorrido en voz alta', '')]
     col = (W - 2 * M) / 2
     for i, (t, extra) in enumerate(tareas):
         cx = M + (i % 2) * col
@@ -322,13 +322,20 @@ def pagina_semana(c, semana, ini, fin):
     c.setFillColor(AZUL); c.drawString(M, y - 2.6 * mm, 'Inglés')
     c.setFillColor(ROJO); c.drawString(mitad + 2 * mm, y - 2.6 * mm, 'Alemán'); c.setFillColor(colors.black)
     y -= 2.6 * mm
-    lineas(c, y, 3, x1=mitad - 2 * mm); y = lineas(c, y, 3, x0=mitad + 2 * mm) - 4.2 * mm
+    lineas(c, y, 2, x1=mitad - 2 * mm); y = lineas(c, y, 2, x0=mitad + 2 * mm) - 4.2 * mm
     y = titulo(c, y, 'Escribir el día libre', color=VERDE)
     y -= 4.5 * mm
     for i, t in enumerate(('10 frases en inglés', '10 frases en alemán', 'Corregidas por Claude')):
         cx = M + i * 40 * mm
         caja(c, cx, y - 0.4 * mm); c.setFont('S', 7.2); c.drawString(cx + 4.3 * mm, y, t)
-    y -= 8 * mm
+    # el palacio de la memoria: un recorrido por noche y las palabras que entran
+    y -= 6 * mm
+    c.setFont('SB', 7.2); c.setFillColor(AMBAR); c.drawString(M, y, 'Palacio'); c.setFillColor(colors.black)
+    c.setFont('S', 7.2); c.drawString(M + 12 * mm, y, 'recorridos')
+    for i in range(7):
+        caja(c, M + 27 * mm + i * 4.6 * mm, y - 0.4 * mm)
+    c.drawString(M + 62 * mm, y, 'palabras nuevas en el palacio ______')
+    y -= 7.5 * mm
     for et, n, col in (('Un solo cambio para la semana que viene', 2, AMBAR),
                        ('Para Claude o TutorInglés: qué quiero repasar, qué me ha ido bien', 3, TINTA)):
         y = titulo(c, y, et, color=col); y = lineas(c, y, n) - 4.2 * mm
