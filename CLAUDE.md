@@ -28,7 +28,7 @@ gratis** (ver "Despliegue").
 |---|---|
 | `npm start` | `node server.js` |
 | `npm run migrate` | `tools/migrar.js`: aplica las migraciones que falten y carga el diccionario |
-| `npm test` | `node --test` — tests nativos de Node (160, de los que 16 se saltan sin servidor) |
+| `npm test` | `node --test` — tests nativos de Node (180, de los que 16 se saltan sin servidor) |
 | `npm run test:fsrs` | tests del algoritmo de repetición espaciada |
 | `node tools/generar-lexico.js` | regenera el diccionario de pronunciación |
 
@@ -62,6 +62,43 @@ o los usuarios se quedan con la versión cacheada.
 - **Despierta**: el cron de GitHub corría cada varias horas, así que la app se llama a sí misma de
   día (`lib/despierto.js`, usa `RENDER_EXTERNAL_URL`) y la ejecución de medianoche de GitHub espera
   hasta las 05:00 UTC para despertarla. Ver "Despliegue".
+
+## Base única de vocabulario: Anki, libro y chuleta (6-dic-2026)
+
+Desde el 11-dic Edwin trabaja en la cocina de un restaurante de montaña en el Tirol (jefe en
+inglés, compañeros en alemán tirolés). El material de estudio sale de **`contenido/`**, no de las
+migraciones: `vocabulario/<idioma>.tsv` (una entrada por línea, con figurada, nivel, tema, fase y
+`revisado_nativo`), `temas.tsv`, `fases.tsv` y `dialogos/`. Ver `contenido/README.md`.
+
+- **Generadores en `tools/contenido/`**: `completar.js` (figurada inglesa con el motor, sin pisar
+  la escrita), `validar.js` (va en `npm test`), `anki.py` (un .apkg por idioma; cada nota da dos
+  tarjetas, ES→idioma e idioma→ES; el GUID sale del `id`, así que reimportar actualiza y no
+  duplica) y `libro.py` (capítulo A4/A5/cuadernillo y chuleta A6). Python: genanki, reportlab, pypdf.
+- **La figurada de la base manda sobre el motor.** El validador avisa de las diferencias: el
+  motor pone `that` siempre débil (`dət`) aunque sea demostrativo, `what's` sale `HUATS` y
+  `gondola` con el golpe americano. Son fallos del motor, no de la base.
+- **AnkiWeb no importa ficheros**: el .apkg se abre con Anki de escritorio (o AnkiMobile) y se
+  sincroniza.
+- **El repo es público**: en `contenido/` no entran datos personales.
+- **A la app llega con `tools/contenido/migracion.js`**, que GENERA una migración (la 39 es la
+  fase 1: 621 entradas en `words`, frases como `chunk`, la figurada alemana en `audio_hint`, y en
+  la cola del SRS con fecha 2025-12-01, por delante de todo lo anterior). Una migración ya aplicada
+  no se reaplica: para más contenido, generar otra con el número siguiente. Probada contra un
+  Postgres 16 local con las 39 migraciones y dos veces seguidas (idempotente).
+- **CONVERSAR tiene el grupo `tirol`** en inglés y alemán (cocina, mostrador, pausa / jefe,
+  esquiador, turnos), añadido al FINAL de cada array para no mover los índices de las demás.
+
+## Agenda y diario de estudio (6-dic-2026)
+
+- **Agenda imprimible**: `tools/contenido/agenda.py` hace un PDF por mes (A5 y cuadernillo) con una
+  página por día, una revisión por semana y metas y cierre de mes. Lee `contenido/agenda/hitos.tsv`
+  y `meses.tsv`; lo personal (contrato, nombres) va con `--hitos` desde un fichero fuera del repo.
+- **DIARIO en la app** (`src/js/diario.js`, sección `diario`, cuelga de HOY; migración 40,
+  rutas `/diario/*`, `lib/diario.js`): lo mismo que la agenda. Se guarda solo (sin botón). **Apuntar
+  una palabra la mete en el SRS** con fecha 2025-11-30, por delante de la cocina; si ya existe en ese
+  idioma se reutiliza, y quitarla del diario no borra la tarjeta. El plan (metas del mes y fechas)
+  sale de los mismos TSV que la agenda impresa. «COPIAR LA SEMANA PARA CLAUDE» deja en el
+  portapapeles los números y la revisión para pedir ajustes del plan.
 
 ## Dos idiomas y modo Tetris (27-sep-2026)
 
@@ -666,7 +703,8 @@ Tetris → `_25` vocabulario de francés (217, **el orden de las filas es el ord
 `_29` idioma y nivel en escribir, el oral y las notas → `_30` tareas de escribir y del oral en francés →
 `_31` comprensión por idioma y Cambridge sin fecha → `_32` comprensión oral y escrita en francés → `_33` francés de restauración y estación →
 `_34` IA → `_35` el crédito de la IA es mensual (tope a 90 $) → `_36` atención al público y venta en
-francés (6 situaciones y 54 fórmulas, las primeras de la cola). **Si se reaplica la 26, reaplicar
+francés (6 situaciones y 54 fórmulas, las primeras de la cola) → `_37` alemán e inglés para trabajar →
+`_38` la h en la figurada → `_39` cocina del Tirol (GENERADA desde `contenido/`) → `_40` diario de estudio. **Si se reaplica la 26, reaplicar
 después la 36**: la 26 regenera las líneas de todo el sector.
 
 **Una migración nueva se llama `migration_NN_algo.sql`** (NN = siguiente número) y trae su

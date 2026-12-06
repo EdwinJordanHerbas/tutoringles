@@ -3,7 +3,7 @@
 //  · Estáticos (css/js/fuentes):     cache-first con actualización en segundo plano
 //  · Navegación (index.html):        network-first con fallback a caché (offline)
 //  · API (/words, /stats, etc.):     siempre red — nunca cachear datos dinámicos
-const VERSION     = 'tutoringles-v39';
+const VERSION     = 'tutoringles-v41';
 const STATIC_CACHE = `${VERSION}-static`;
 
 const PRECACHE = [
@@ -18,6 +18,7 @@ const PRECACHE = [
   '/src/css/tetris.css',
   '/src/css/ia.css',
   '/src/css/charla.css',
+  '/src/css/diario.css',
   '/src/css/animations.css',
   '/src/js/app.js',
   '/src/js/voz.js',
@@ -39,12 +40,13 @@ const PRECACHE = [
   '/src/js/sons.js',
   '/src/js/tetris.js',
   '/src/js/ia.js',
-  '/src/js/charla.js'
+  '/src/js/charla.js',
+  '/src/js/diario.js'
 ];
 
 // Rutas de API — nunca pasan por caché
 const API_PREFIXES = [
-  '/words', '/user-words', '/grammar-topics', '/grammar-progress',
+  '/words', '/user-words', '/diario', '/grammar-topics', '/grammar-progress',
   '/study-sessions', '/daily-goals', '/speaking-practice',
   '/exam-attempts', '/exam-questions', '/exam-quiz', '/curriculum', '/diagnostico',
   '/plan', '/stats', '/config', '/auth', '/health', '/pronunciation',

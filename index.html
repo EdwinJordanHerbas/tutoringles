@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="src/css/tetris.css">
 <link rel="stylesheet" href="src/css/ia.css">
 <link rel="stylesheet" href="src/css/charla.css">
+<link rel="stylesheet" href="src/css/diario.css">
 <link rel="stylesheet" href="src/css/animations.css">
 </head>
 <body>
@@ -201,6 +202,11 @@
           <span class="quick-icon"><img src="src/img/icons/writing.png" alt="" class="ico"></span>
           <span>Escribir</span>
         </button>
+        <!-- El diario: lo que has hecho, las palabras del turno y cómo te sientes. -->
+        <button class="quick-btn" onclick="goTo('diario')">
+          <span class="quick-icon"><img src="src/img/icons/calendar.png" alt="" class="ico"></span>
+          <span>Diario</span>
+        </button>
         <button class="quick-btn" onclick="goTo('exam')">
           <span class="quick-icon"><img src="src/img/icons/exam.png" alt="" class="ico"></span>
           <span>Examen</span>
@@ -305,6 +311,16 @@
       </div>
     </div>
 
+    <!-- ── DIARIO ───────────────────────────────────────── -->
+    <!-- La agenda impresa en el móvil (6-dic-2026): día, semana y mes. Cuelga
+         de HOY, como Reglas o Escribir: no tiene pestaña propia. -->
+    <div class="sec" id="sec-diario">
+      <div class="sec-title">DIARIO</div>
+      <div id="diario-content">
+        <div class="empty-state">Cargando...</div>
+      </div>
+    </div>
+
     <!-- ── PROGRESO ──────────────────────────────────────── -->
     <div class="sec" id="sec-progreso">
       <div class="sec-title">PROGRESO</div>
@@ -360,5 +376,6 @@
 <!-- La IA va al final: usa escaparHtml (pron.js) y lo de las demás pantallas. -->
 <script src="src/js/ia.js"></script>
 <script src="src/js/charla.js"></script>
+<script src="src/js/diario.js"></script>
 </body>
 </html>

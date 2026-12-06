@@ -3169,6 +3169,168 @@ async function avisoTetris(tipo) {
   console.log(`[avisos] ${tipo} enviado a ${ok} dispositivo(s): ${payload.cuerpo}`);
 }
 
+// ════════════════════════════════════════════════════════
+// DIARIO DE ESTUDIO (6-dic-2026)
+// La agenda impresa, en la app: el día, la semana y el mes, y las palabras
+// del turno, que entran solas en la cola del SRS. Ver lib/diario.js.
+// ════════════════════════════════════════════════════════
+const diario = require('./lib/diario');
+
+const fechaParam = (req, res) => {
+  const f = req.params.fecha === 'hoy' ? todayStr() : req.params.fecha;
+  if (!diario.esFecha(f)) { res.status(400).json({ error: 'Fecha no válida' }); return null; }
+  return f;
+};
+
+app.get('/diario/plan', (req, res) => {
+  try {
+    const f = diario.esFecha(req.query.fecha) ? req.query.fecha : todayStr();
+    res.json(diario.planPara(f));
+  } catch (e) { fallo(res, e); }
+});
+
+app.get('/diario/dia/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const { rows } = await db('SELECT * FROM diario_dias WHERE profile_id=$1 AND fecha=$2', [PROFILE_ID, f]);
+    const { rows: palabras } = await db(
+      `SELECT id, lang, texto, figurada, significado, word_id FROM diario_palabras
+        WHERE profile_id=$1 AND fecha=$2 ORDER BY id`, [PROFILE_ID, f]);
+    res.json({ fecha: f, hoy: todayStr(), dia: rows[0] || null, palabras, plan: diario.planPara(f) });
+  } catch (e) { fallo(res, e); }
+});
+
+app.put('/diario/dia/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const d = diario.limpiarDia(req.body);
+    const cols = diario.CAMPOS_DIA;
+    const { rows } = await db(
+      `INSERT INTO diario_dias (profile_id, fecha, ${cols.join(', ')})
+       VALUES ($1, $2, ${cols.map((_, i) => `$${i + 3}`).join(', ')})
+       ON CONFLICT (profile_id, fecha) DO UPDATE SET
+         ${cols.map((c) => `${c} = EXCLUDED.${c}`).join(', ')}, actualizado = NOW()
+       RETURNING *`,
+      [PROFILE_ID, f, ...cols.map((c) => d[c])]);
+    res.json(rows[0]);
+  } catch (e) { fallo(res, e); }
+});
+
+// Apuntar una palabra la mete también en el SRS: si ya existe en ese idioma se
+// reutiliza; si no, se crea. Va a la cola con fecha 2025-11-30, por delante
+// incluso de la cocina (migración 39): lo que oíste hoy en el turno es lo
+// primero que hay que saber.
+app.post('/diario/dia/:fecha/palabras', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  const p = diario.limpiarPalabra(req.body);
+  if (!p) return res.status(400).json({ error: 'Faltan el idioma, la palabra o lo que significa' });
+  const cliente = await pool.connect();
+  try {
+    await cliente.query('BEGIN');
+    let { rows: w } = await cliente.query(
+      'SELECT id FROM words WHERE lang=$1 AND lower(word)=lower($2) ORDER BY id LIMIT 1', [p.lang, p.texto]);
+    if (!w.length) {
+      ({ rows: w } = await cliente.query(
+        `INSERT INTO words (word, translation, level, category, audio_hint, lang)
+         VALUES ($1, $2, 'A2', $3, $4, $5) RETURNING id`,
+        [p.texto, p.significado, diario.categoriaDe(p.texto), p.figurada, p.lang]));
+    }
+    const wordId = w[0].id;
+    await cliente.query(
+      `INSERT INTO user_words (profile_id, word_id, next_review_date) VALUES ($1, $2, DATE '2025-11-30')
+       ON CONFLICT DO NOTHING`, [PROFILE_ID, wordId]);
+    const { rows } = await cliente.query(
+      `INSERT INTO diario_palabras (profile_id, fecha, lang, texto, figurada, significado, word_id)
+       VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING id, lang, texto, figurada, significado, word_id`,
+      [PROFILE_ID, f, p.lang, p.texto, p.figurada, p.significado, wordId]);
+    await cliente.query('COMMIT');
+    res.json(rows[0]);
+  } catch (e) {
+    await cliente.query('ROLLBACK').catch(() => {});
+    fallo(res, e);
+  } finally { cliente.release(); }
+});
+
+// Borrar del diario no borra la tarjeta: puede que ya la estés repasando.
+app.delete('/diario/palabras/:id', async (req, res) => {
+  try {
+    const { rowCount } = await db('DELETE FROM diario_palabras WHERE id=$1 AND profile_id=$2',
+      [parseInt(req.params.id, 10) || 0, PROFILE_ID]);
+    res.json({ ok: rowCount > 0 });
+  } catch (e) { fallo(res, e); }
+});
+
+app.get('/diario/semana/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const lunes = diario.lunesDe(f);
+    const domingo = diario.sumarDias(lunes, 6);
+    const { rows: dias } = await db(
+      `SELECT to_char(fecha, 'YYYY-MM-DD') AS fecha, animo, anki, min_en, min_de, min_hablar, conversaciones
+         FROM diario_dias WHERE profile_id=$1 AND fecha BETWEEN $2 AND $3 ORDER BY fecha`, [PROFILE_ID, lunes, domingo]);
+    const { rows: np } = await db(
+      'SELECT count(*)::int AS n FROM diario_palabras WHERE profile_id=$1 AND fecha BETWEEN $2 AND $3',
+      [PROFILE_ID, lunes, domingo]);
+    const { rows: rev } = await db('SELECT * FROM diario_semanas WHERE profile_id=$1 AND lunes=$2', [PROFILE_ID, lunes]);
+    // Las palabras del diario que más fallas en el repaso.
+    const { rows: fallos } = await db(
+      `SELECT DISTINCT ON (w.id) w.word, w.lang, uw.times_wrong
+         FROM diario_palabras dp JOIN words w ON w.id = dp.word_id
+         JOIN user_words uw ON uw.word_id = w.id AND uw.profile_id = dp.profile_id
+        WHERE dp.profile_id=$1 AND uw.times_wrong > 0
+        ORDER BY w.id, uw.times_wrong DESC`, [PROFILE_ID]);
+    fallos.sort((a, b) => b.times_wrong - a.times_wrong);
+    res.json({ ...diario.resumenSemana(lunes, dias, np[0].n), revision: rev[0] || null, fallos: fallos.slice(0, 6) });
+  } catch (e) { fallo(res, e); }
+});
+
+app.put('/diario/semana/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const s = diario.limpiarSemana(req.body);
+    const cols = diario.CAMPOS_SEMANA;
+    const { rows } = await db(
+      `INSERT INTO diario_semanas (profile_id, lunes, ${cols.join(', ')})
+       VALUES ($1, $2, ${cols.map((_, i) => `$${i + 3}`).join(', ')})
+       ON CONFLICT (profile_id, lunes) DO UPDATE SET
+         ${cols.map((c) => `${c} = EXCLUDED.${c}`).join(', ')}, actualizado = NOW()
+       RETURNING *`,
+      [PROFILE_ID, diario.lunesDe(f), ...cols.map((c) => s[c])]);
+    res.json(rows[0]);
+  } catch (e) { fallo(res, e); }
+});
+
+app.get('/diario/mes/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const mes = f.slice(0, 7) + '-01';
+    const { rows } = await db('SELECT * FROM diario_meses WHERE profile_id=$1 AND mes=$2', [PROFILE_ID, mes]);
+    const { rows: tot } = await db(
+      `SELECT count(*)::int AS dias, count(*) FILTER (WHERE anki)::int AS dias_anki,
+              COALESCE(sum(min_en + min_de + min_hablar), 0)::int AS minutos,
+              COALESCE(sum(conversaciones), 0)::int AS conversaciones
+         FROM diario_dias WHERE profile_id=$1 AND date_trunc('month', fecha) = $2::date`, [PROFILE_ID, mes]);
+    res.json({ mes, cierre: rows[0] || null, totales: tot[0], plan: diario.planPara(f),
+               niveles_en: diario.NIVELES_EN, niveles_de: diario.NIVELES_DE });
+  } catch (e) { fallo(res, e); }
+});
+
+app.put('/diario/mes/:fecha', async (req, res) => {
+  const f = fechaParam(req, res); if (!f) return;
+  try {
+    const m = diario.limpiarMes(req.body);
+    const cols = diario.CAMPOS_MES;
+    const { rows } = await db(
+      `INSERT INTO diario_meses (profile_id, mes, ${cols.join(', ')})
+       VALUES ($1, $2, ${cols.map((_, i) => `$${i + 3}`).join(', ')})
+       ON CONFLICT (profile_id, mes) DO UPDATE SET
+         ${cols.map((c) => `${c} = EXCLUDED.${c}`).join(', ')}, actualizado = NOW()
+       RETURNING *`,
+      [PROFILE_ID, f.slice(0, 7) + '-01', ...cols.map((c) => m[c])]);
+    res.json(rows[0]);
+  } catch (e) { fallo(res, e); }
+});
+
 // ── Arranque ─────────────────────────────────────────────
 app.listen(PORT, () => {
   console.log(`TutorIngles Backend v1.0 · :${PORT}`);

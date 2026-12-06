@@ -1,0 +1,25 @@
+id	fase	orden	titulo
+no-entiendo	1	1	Cuando no entiendes
+saludos	1	2	Saludar y presentarte
+cocina-sitios	1	3	Cocina: sitios y máquinas
+cocina-utensilios	1	4	Cocina: utensilios
+cocina-acciones	1	5	Cocina: lo que vas a hacer
+ordenes-turno	1	6	Órdenes y avisos del turno
+preguntas-turno	1	7	Lo que preguntas tú en el turno
+seguridad-higiene	1	8	Seguridad e higiene (HACCP)
+alergenos	1	9	Los 14 alérgenos (A-R)
+alimentos	1	10	Alimentos
+platos	1	11	Platos tiroleses
+autoservicio-clientes	1	12	Autoservicio y clientes
+turno-horarios	1	13	Turno, horarios y normas
+companeros	1	14	Compañeros
+alojamiento	1	15	Alojamiento
+montana	1	16	Montaña y estación de esquí
+numeros-horas	1	17	Números, fechas y horas
+errores-tipicos	1	18	Errores que suenan mal
+contrato-papeles	2	1	Contrato y papeles
+compras	2	2	Supermercado y tiendas
+transporte	2	3	Bus, tren y góndola
+salud	2	4	Médico y farmacia
+banco-dinero	2	5	Banco y dinero
+ocio	2	6	Tiempo libre: bar y biblioteca

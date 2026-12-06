@@ -1,0 +1,29 @@
+dialogo	titulo	idioma	orden	quien	texto	figurada	es	revisado_nativo
+en-baja	Avisar al jefe de que estás enfermo	en	1	Tú	Hi, it's Edwin. Sorry, I'm sick today.	HAI, ITS E-duən. SO-ri, AIM SIK tə-DEI.	Hola, soy Edwin. Lo siento, hoy estoy enfermo.	motor
+en-baja	Avisar al jefe de que estás enfermo	en	2	Jefe	What's wrong?	UOTS RONG?	¿Qué te pasa?	motor
+en-baja	Avisar al jefe de que estás enfermo	en	3	Tú	I've got a fever and a sore throat.	AIV GOT ə FII-və ənd ə SOO ZROUT.	Tengo fiebre y dolor de garganta.	motor
+en-baja	Avisar al jefe de que estás enfermo	en	4	Jefe	OK. Go to the doctor and bring me a sick note.	OU-KEI. GOU tə də DOK-tə ənd BRING mii ə SIK NOUT.	Vale. Ve al médico y tráeme el justificante.	motor
+en-baja	Avisar al jefe de que estás enfermo	en	5	Tú	Yes, of course. I'll call you tomorrow.	YES, əv KOOS. AIL KOOL yu tə-MO-rou.	Sí, claro. Te llamo mañana.	motor
+en-baja	Avisar al jefe de que estás enfermo	en	6	Jefe	Get well soon!	GUET UEL SUUN!	¡Que te mejores!	motor
+en-biblioteca	En la biblioteca	en	1	Tú	Is this seat free?	is DIS SIIT FRII?	¿Está libre este sitio?	motor
+en-biblioteca	En la biblioteca	en	2	Estudiante	Yes, sure. Are you studying?	YES, SHOO. ə yu STA-di-ing?	Sí, claro. ¿Estás estudiando?	motor
+en-biblioteca	En la biblioteca	en	3	Tú	Yes, I'm learning English and German.	YES, AIM LËË-ning ING-glish ənd DJËË-mən.	Sí, estoy aprendiendo inglés y alemán.	motor
+en-biblioteca	En la biblioteca	en	4	Estudiante	Shall we practise together? I can help you with English.	shəl uii PRÆK-tis tə-GUE-də? ai kən HELP yu uid ING-glish.	¿Practicamos juntos? Te puedo ayudar con el inglés.	motor
+en-biblioteca	En la biblioteca	en	5	Tú	That would be great. Thanks!	DÆT uəd bi GREIT. ZÆNGKS!	Sería genial. ¡Gracias!	motor
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	1	Tú	Grüß Gott! Ich muss mich anmelden.	grüs got! ij mus mij AN-mel-den	¡Buenos días! Tengo que empadronarme.	no
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	2	Funcionaria	Haben Sie den Meldezettel und Ihren Pass?	HA-ben si den MEL-de-tse-tel unt I-ren pas	¿Tiene la hoja de registro y el pasaporte?	no
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	3	Tú	Ja, hier, bitte.	ya, hir, BI-te	Sí, aquí tiene.	no
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	4	Funcionaria	Ihr Chef muss hier unterschreiben.	ir shef mus hir un-ta-SHRAI-ben	Su jefe tiene que firmar aquí.	no
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	5	Tú	Das hat er schon gemacht.	das hat er shon gue-MAJT	Ya lo ha hecho.	no
+de-gemeindeamt	Empadronarte en el ayuntamiento	de	6	Funcionaria	Passt. Fertig!	past. FER-tij	Vale. ¡Listo!	no
+de-supermarkt	En la caja del supermercado	de	1	Cajera	Grüß Gott! Brauchen Sie ein Sackerl?	grüs got! BRAU-jen si ain SA-kal	¡Buenos días! ¿Quiere bolsa?	no
+de-supermarkt	En la caja del supermercado	de	2	Tú	Nein, danke. Kann ich mit Karte zahlen?	nain, DAN-ke. kan ij mit KAR-te TSA-len	No, gracias. ¿Puedo pagar con tarjeta?	no
+de-supermarkt	En la caja del supermercado	de	3	Cajera	Ja, natürlich. Zwölf Euro fünfzig.	ya, na-TÜR-lij. tsvölf OI-ro FÜNF-tsij	Sí, claro. Doce euros con cincuenta.	no
+de-supermarkt	En la caja del supermercado	de	4	Cajera	Wollen Sie den Kassenbon?	VO-len si den KA-sen-bon	¿Quiere el tique?	no
+de-supermarkt	En la caja del supermercado	de	5	Tú	Nein, danke. Schönen Tag noch!	nain, DAN-ke. SHÖ-nen tak noj	No, gracias. ¡Que tenga buen día!	no
+de-bahnhof	Comprar un billete de tren	de	1	Tú	Eine Fahrkarte nach Kufstein, bitte.	AI-ne FAR-kar-te naj KUF-shtain, BI-te	Un billete a Kufstein, por favor.	no
+de-bahnhof	Comprar un billete de tren	de	2	Empleado	Einfach oder hin und zurück?	AIN-faj O-da hin unt tsu-RÜK	¿De ida o de ida y vuelta?	no
+de-bahnhof	Comprar un billete de tren	de	3	Tú	Hin und zurück, bitte. Wann fährt der nächste Zug?	hin unt tsu-RÜK, BI-te. van fert der NEJS-te tsuk	Ida y vuelta, por favor. ¿Cuándo sale el próximo tren?	no
+de-bahnhof	Comprar un billete de tren	de	4	Empleado	Um zehn nach drei, Bahnsteig zwei.	um tsen naj drai, BAN-shtaik tsvai	A las tres y diez, andén dos.	no
+de-bahnhof	Comprar un billete de tren	de	5	Tú	Muss ich umsteigen?	mus ij UM-shtai-guen	¿Tengo que hacer transbordo?	no
+de-bahnhof	Comprar un billete de tren	de	6	Empleado	Nein, der Zug fährt direkt.	nain, der tsuk fert di-REKT	No, el tren va directo.	no
