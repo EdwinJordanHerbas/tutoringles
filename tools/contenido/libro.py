@@ -35,6 +35,15 @@ addMapping('M', 0, 0, 'M'); addMapping('M', 1, 0, 'MB'); addMapping('M', 0, 1, '
 
 NOMBRE = {'en': 'Inglés', 'de': 'Alemán'}
 
+# Paleta (la misma que la rutina): oscuros para texto y cabeceras, claros para fondos.
+# En blanco y negro se ven como grises distintos y el texto sigue negro sobre claro.
+TINTA = colors.HexColor('#1F2933')
+GRIS = colors.HexColor('#6B7785')
+LINEA = colors.HexColor('#D5DAE0')
+COLOR = {'en': colors.HexColor('#2563A8'), 'de': colors.HexColor('#B23A3A'), None: colors.HexColor('#2F3B48')}
+FONDO = {'en': colors.HexColor('#EEF4FB'), 'de': colors.HexColor('#FBEFEE'), None: colors.HexColor('#F1F3F5')}
+hexc = lambda c: '#' + c.hexval()[2:]
+
 def leer(f):
     with open(f, encoding='utf8') as fh:
         return list(csv.DictReader(fh, delimiter='\t', quoting=csv.QUOTE_NONE))
@@ -55,31 +64,49 @@ def estilos(t):
         pc=s('pc', alignment=TA_CENTER),
         h1=ParagraphStyle('h1', fontName='SB', fontSize=t * 2.0, leading=t * 2.4, spaceAfter=t * 0.8),
         h2=ParagraphStyle('h2', fontName='SB', fontSize=t * 1.45, leading=t * 1.8, spaceBefore=t * 0.6, spaceAfter=t * 0.4),
-        h3=ParagraphStyle('h3', fontName='SB', fontSize=t * 1.1, leading=t * 1.4, spaceBefore=t * 0.7, spaceAfter=t * 0.3),
+        h3=ParagraphStyle('h3', fontName='SB', fontSize=t * 1.1, leading=t * 1.4, spaceBefore=t * 0.7, spaceAfter=t * 0.3, keepWithNext=1),
         cel=s('cel'), celb=ParagraphStyle('celb', fontName='SB', fontSize=t, leading=t * 1.25),
-        fig=ParagraphStyle('fig', fontName='M', fontSize=t * 0.95, leading=t * 1.25),
+        fig=ParagraphStyle('fig', fontName='M', fontSize=t * 0.95, leading=t * 1.25, textColor=colors.HexColor('#3E4A57')),
         peq=ParagraphStyle('peq', fontName='SI', fontSize=t * 0.82, leading=t * 1.1),
         caja=ParagraphStyle('caja', fontName='S', fontSize=t * 0.9, leading=t * 1.2),
     )
 
-def tabla(filas, anchos, t, cabecera=True, zebra=True):
+def tabla(filas, anchos, t, cabecera=True, zebra=True, lang=None):
     tb = Table(filas, colWidths=anchos, repeatRows=1 if cabecera else 0)
     st = [('VALIGN', (0, 0), (-1, -1), 'TOP'),
-          ('LINEBELOW', (0, 0), (-1, -1), 0.3, colors.black),
-          ('TOPPADDING', (0, 0), (-1, -1), t * 0.25), ('BOTTOMPADDING', (0, 0), (-1, -1), t * 0.3),
-          ('LEFTPADDING', (0, 0), (-1, -1), t * 0.3), ('RIGHTPADDING', (0, 0), (-1, -1), t * 0.3)]
+          ('LINEBELOW', (0, 0), (-1, -1), 0.4, LINEA),
+          ('TOPPADDING', (0, 0), (-1, -1), t * 0.3), ('BOTTOMPADDING', (0, 0), (-1, -1), t * 0.35),
+          ('LEFTPADDING', (0, 0), (-1, -1), t * 0.4), ('RIGHTPADDING', (0, 0), (-1, -1), t * 0.4)]
     if cabecera:
-        st += [('LINEBELOW', (0, 0), (-1, 0), 1, colors.black)]
+        st += [('BACKGROUND', (0, 0), (-1, 0), COLOR[lang]), ('TEXTCOLOR', (0, 0), (-1, 0), colors.white),
+               ('LINEBELOW', (0, 0), (-1, 0), 0, COLOR[lang])]
     if zebra:
         for i in range(1 if cabecera else 0, len(filas), 2):
-            st.append(('BACKGROUND', (0, i), (-1, i), colors.Color(0.93, 0.93, 0.93)))
+            st.append(('BACKGROUND', (0, i), (-1, i), FONDO[lang]))
     tb.setStyle(TableStyle(st))
+    if cabecera:
+        # el texto de la cabecera va en blanco: se pinta encima del fondo de color
+        # (se rehace el Paragraph: cambiar sólo .style no basta si el estilo traía su propio color)
+        for j, c in enumerate(filas[0]):
+            if isinstance(c, Paragraph):
+                filas[0][j] = Paragraph(c.text, ParagraphStyle(c.style.name + 'w', parent=c.style, textColor=colors.white))
+        tb = Table(filas, colWidths=anchos, repeatRows=1)
+        tb.setStyle(TableStyle(st))
+    return tb
+
+def titulo_tema(texto, E, ancho, lang=None):
+    """Título de sección con una barra de color a la izquierda y fondo claro."""
+    tb = Table([[Paragraph(texto, E['h2'])]], colWidths=[ancho])
+    tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), FONDO[lang]), ('LINEBEFORE', (0, 0), (0, -1), 4, COLOR[lang]),
+                            ('LEFTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5),
+                            ('BOTTOMPADDING', (0, 0), (-1, -1), 1)]))
     return tb
 
 def casillas_repaso(E, ancho):
     celdas = [Paragraph('Repaso:', E['celb'])] + [Paragraph(f'☐ día {d}', E['caja']) for d in (1, 3, 7, 14, 30)]
     tb = Table([celdas], colWidths=[ancho * 0.2] + [ancho * 0.16] * 5)
-    tb.setStyle(TableStyle([('BOX', (0, 0), (-1, -1), 0.6, colors.black), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
+    tb.setStyle(TableStyle([('BOX', (0, 0), (-1, -1), 0.6, LINEA), ('BACKGROUND', (0, 0), (-1, -1), FONDO[None]),
+                            ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
                             ('TOPPADDING', (0, 0), (-1, -1), 3), ('BOTTOMPADDING', (0, 0), (-1, -1), 3)]))
     return tb
 
@@ -130,6 +157,11 @@ class Doc(BaseDocTemplate):
 
     def _pie(self, canv, doc):
         canv.saveState()
+        w, h = self.pagesize
+        franja = 2.2 * mm if w > 400 else 1.4 * mm
+        canv.setFillColor(COLOR['en']); canv.rect(0, h - franja, w / 2, franja, stroke=0, fill=1)
+        canv.setFillColor(COLOR['de']); canv.rect(w / 2, h - franja, w / 2, franja, stroke=0, fill=1)
+        canv.setFillColor(GRIS)
         canv.setFont('S', 7)
         canv.drawCentredString(self.pagesize[0] / 2, self.bottomMargin * 0.45, f'{self.pie} · {doc.page}')
         canv.restoreState()
@@ -148,11 +180,11 @@ def bloque_idioma(lang, filas, E, ancho):
            Paragraph('<b>Pronunciación</b>', E['cel'])]
     anchos = [ancho * 0.31, ancho * 0.36, ancho * 0.33]
     if pal:
-        out.append(Paragraph(f'{NOMBRE[lang]} · palabras', E['h3']))
-        out.append(tabla([cab] + [fila_vocab(f, E) for f in pal], anchos, E['cel'].fontSize))
+        out.append(Paragraph(f'<font color="{hexc(COLOR[lang])}">{NOMBRE[lang]}</font> · palabras', E['h3']))
+        out.append(tabla([cab] + [fila_vocab(f, E) for f in pal], anchos, E['cel'].fontSize, lang=lang))
     if fra:
-        out.append(Paragraph(f'{NOMBRE[lang]} · frases útiles', E['h3']))
-        out.append(tabla([cab] + [fila_vocab(f, E) for f in fra], anchos, E['cel'].fontSize))
+        out.append(Paragraph(f'<font color="{hexc(COLOR[lang])}">{NOMBRE[lang]}</font> · frases útiles', E['h3']))
+        out.append(tabla([cab] + [fila_vocab(f, E) for f in fra], anchos, E['cel'].fontSize, lang=lang))
     return out
 
 # ── ejercicios (deterministas: la misma base da el mismo libro) ──
@@ -229,7 +261,8 @@ def dialogos(cap, E, ancho):
         out.append(KeepTogether(cabeza + [tabla([[Paragraph(f'<b>{x(f["quien"])}:</b>', E['cel']),
                                          Paragraph(f'<b>{x(f["texto"])}</b>{marca}<br/><font name="M">{x(f["figurada"])}</font>'
                                                    f'<br/><font name="SI">{x(f["es"])}</font>', E['cel'])]],
-                                       [ancho * 0.17, ancho * 0.83], E['cel'].fontSize, cabecera=False, zebra=False)]))
+                                       [ancho * 0.17, ancho * 0.83], E['cel'].fontSize, cabecera=False, zebra=True,
+                                       lang=f['idioma'])]))
     return out
 
 CAPITULOS = {
@@ -246,11 +279,17 @@ def capitulo(cap, fichero, size, t, margen):
               author='TutorIngles')
     W = doc.width
     h = []
-    h.append(Spacer(1, t * 3))
-    h.append(Paragraph('Inglés y alemán para el Tirol', E['h1']))
-    h.append(Paragraph(f'Capítulo {cap}: {titulo}', E['h2']))
+    h.append(Spacer(1, t * 5))
+    h.append(Paragraph(f'<font color="{hexc(GRIS)}">Inglés y alemán para el Tirol</font>', E['h3']))
+    h.append(Paragraph(f'Capítulo {cap}', ParagraphStyle('cn', parent=E['h1'], fontSize=t * 1.4, leading=t * 1.8,
+                                                         textColor=COLOR['en'])))
+    h.append(Paragraph(titulo, ParagraphStyle('ct', parent=E['h1'], fontSize=t * 2.8, leading=t * 3.2)))
+    temas_tit = ' · '.join(x(temas[tid]['titulo']) for tid in temas_cap)
+    h.append(Paragraph(f'<font color="{hexc(GRIS)}">{temas_tit}</font>', E['p']))
     h.append(Spacer(1, t))
-    h.append(Paragraph('<b>Cómo usar este capítulo</b>', E['h3']))
+    h.append(Spacer(1, t * 2))
+    h.append(titulo_tema('Cómo usar este capítulo', E, W))
+    h.append(Spacer(1, t * 0.5))
     for l in [
         'Cada tema tiene sus palabras y sus frases en inglés y en alemán, con la pronunciación al lado. Léelas <b>en voz alta</b>: '
         'la pronunciación se aprende con la boca, no con los ojos.',
@@ -264,22 +303,23 @@ def capitulo(cap, fichero, size, t, margen):
         h.append(Paragraph('• ' + l, E['p']))
     h.append(PageBreak())
     # guía
-    h.append(Paragraph('Guía de pronunciación', E['h2']))
-    h.append(Paragraph('Inglés (británico)', E['h3']))
+    h.append(titulo_tema('Guía de pronunciación', E, W))
+    h.append(Paragraph(f'<font color="{hexc(COLOR["en"])}">Inglés (británico)</font>', E['h3']))
     h.append(tabla([[Paragraph('<b>Se escribe</b>', E['cel']), Paragraph('<b>Cómo suena</b>', E['cel']), Paragraph('<b>Ejemplo</b>', E['cel'])]] +
                    [[Paragraph(x(a), E['fig']), Paragraph(x(b), E['cel']), Paragraph(x(c), E['fig'])] for a, b, c in GUIA_EN],
-                   [W * 0.24, W * 0.44, W * 0.32], t))
-    h.append(Paragraph('Alemán (estándar, como en Austria)', E['h3']))
+                   [W * 0.24, W * 0.44, W * 0.32], t, lang='en'))
+    h.append(Paragraph(f'<font color="{hexc(COLOR["de"])}">Alemán (estándar, como en Austria)</font>', E['h3']))
     h.append(tabla([[Paragraph('<b>Se escribe</b>', E['cel']), Paragraph('<b>Nota</b>', E['cel']), Paragraph('<b>Ejemplo</b>', E['cel'])]] +
                    [[Paragraph(x(a), E['fig']), Paragraph(x(b), E['cel']), Paragraph(x(c), E['fig'])] for a, b, c in GUIA_DE],
-                   [W * 0.34, W * 0.34, W * 0.32], t))
+                   [W * 0.34, W * 0.34, W * 0.32], t, lang='de'))
     h.append(Spacer(1, t * 0.6))
     h.append(Paragraph('<i>Las mayúsculas marcan la sílaba fuerte. Si no sabes cómo leer algo, pulsa ESCUCHAR en TutorInglés: '
                        'la figurada es una ayuda para leer, el oído manda.</i>', E['p']))
     # temas
     for tid in temas_cap:
         h.append(PageBreak())
-        h.append(Paragraph(x(temas[tid]['titulo']), E['h2']))
+        h.append(titulo_tema(x(temas[tid]['titulo']), E, W))
+        h.append(Spacer(1, t * 0.6))
         h.append(casillas_repaso(E, W))
         for lang in ('en', 'de'):
             filas = [f for f in vocab[lang] if f['tema'] == tid]
@@ -287,16 +327,16 @@ def capitulo(cap, fichero, size, t, margen):
                 h.extend(bloque_idioma(lang, filas, E, W))
     # diálogos
     h.append(PageBreak())
-    h.append(Paragraph('Diálogos cortos', E['h2']))
+    h.append(titulo_tema('Diálogos cortos', E, W))
     h.append(Paragraph('Léelos en voz alta haciendo los dos papeles. Después, tapa la columna de tu papel y dilo de memoria.', E['p']))
     h.extend(dialogos(cap, E, W))
     # ejercicios y soluciones
     ej, sol = ejercicios(temas_cap, temas, vocab, E, W)
     h.append(PageBreak())
-    h.append(Paragraph('Ejercicios', E['h2']))
+    h.append(titulo_tema('Ejercicios', E, W))
     h.extend(ej)
     h.append(PageBreak())
-    h.append(Paragraph('Soluciones', E['h2']))
+    h.append(titulo_tema('Soluciones', E, W))
     for titulo_t, lineas in sol:
         h.append(Paragraph(x(titulo_t), E['h3']))
         for l in lineas:
@@ -372,7 +412,7 @@ def chuleta(fichero, hoja=None):
          Paragraph('<font name="M">MAYÚS</font> = golpe de voz · * = alemán sin revisar por nativo', E['peq']), Spacer(1, 2)]
     for titulo, items in CHULETA:
         h.append(CondPageBreak(30 * mm))
-        h.append(Paragraph(titulo, E['h2']))
+        h.append(titulo_tema(titulo, E, W))
         filas = []
         for par in items:
             celdas, es = [], None
@@ -390,7 +430,7 @@ def chuleta(fichero, hoja=None):
         h.append(tabla(filas, [W * 0.27, W * 0.73], t, cabecera=False, zebra=True))
     # alérgenos
     h.append(PageBreak())
-    h.append(Paragraph('Los 14 alérgenos (letras de la carta)', E['h2']))
+    h.append(titulo_tema('Los 14 alérgenos (letras de la carta)', E, W))
     de = {f['es'][:1]: f for f in vocab['de'] if f['tema'] == 'alergenos' and re.match(r'^[A-R]:', f['texto'])}
     en = {f['es'][:1]: f for f in vocab['en'] if f['tema'] == 'alergenos' and re.match(r'^[A-R] · ', f['es'])}
     filas = [[Paragraph('<b></b>', E['cel']), Paragraph('<b>Español</b>', E['peq']), Paragraph('<b>Alemán</b>', E['peq']),
@@ -402,8 +442,10 @@ def chuleta(fichero, hoja=None):
                       Paragraph(f'{x(fe["texto"])}<br/><font name="M">{x(fe["figurada"])}</font>', E['peq'])])
     h.append(tabla(filas, [W * 0.07, W * 0.25, W * 0.34, W * 0.34], t * 0.8))
     h.append(Spacer(1, 3))
-    h.append(Paragraph('Si no sabes si un plato lleva un alérgeno, <b>no adivines</b>: «I\'ll ask the chef» · '
-                       '«Ich frage in der Küche»*.', E['peq']))
+    fe, fd = idx[('en', "I don't know. I'll ask the chef.")], idx[('de', 'Ich frage in der Küche.')]
+    h.append(Paragraph('Si no sabes si un plato lleva un alérgeno, <b>no adivines</b>: '
+                       f'«{x(fe["texto"])}» <font name="M">{x(fe["figurada"])}</font> · '
+                       f'«{x(fd["texto"])}»* <font name="M">{x(fd["figurada"])}</font>', E['peq']))
     doc.build(h)
     if hoja:
         # 4 chuletas A6 en una hoja A4 (para imprimir y recortar): cada cara de la chuleta en una hoja
