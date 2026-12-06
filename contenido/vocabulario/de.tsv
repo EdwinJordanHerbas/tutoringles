@@ -182,7 +182,7 @@ de-alimentos-016	de	alimentos	1	A1	palabra	el aceite	das Öl	das öl						no
 de-alimentos-017	de	alimentos	1	A1	palabra	la mantequilla	die Butter	di BU-ta						no
 de-alimentos-018	de	alimentos	1	A1	palabra	los huevos	die Eier	di AI-a						no
 de-alimentos-019	de	alimentos	1	A1	palabra	la leche	die Milch	di milj						no
-de-alimentos-020	de	alimentos	1	A1	palabra	la nata	das Obers	das O-bers					Austriaco. La nata montada es «das Schlagobers». En Alemania, «die Sahne».	no
+de-alimentos-020	de	alimentos	1	A1	palabra	la nata	das Obers	das O-bas					Austriaco. La nata montada es «das Schlagobers». En Alemania, «die Sahne».	no
 de-alimentos-021	de	alimentos	1	A1	palabra	el requesón (queso fresco)	der Topfen	der TOP-fen					Austriaco. En Alemania, «der Quark».	no
 de-alimentos-022	de	alimentos	1	A1	palabra	el queso	der Käse	der KE-se						no
 de-alimentos-023	de	alimentos	1	A1	palabra	el panecillo	die Semmel	di SE-mel					Austriaco. En Alemania, «das Brötchen».	no
@@ -214,7 +214,7 @@ de-autoservicio-clientes-002	de	autoservicio-clientes	1	A1	frase	¿Algo más?	So
 de-autoservicio-clientes-003	de	autoservicio-clientes	1	A1	frase	Aquí tiene.	Bitte schön.	BI-te shön						no
 de-autoservicio-clientes-004	de	autoservicio-clientes	1	A1	frase	¡Que aproveche!	Guten Appetit!	GU-ten a-pe-TIT						no
 de-autoservicio-clientes-005	de	autoservicio-clientes	1	A1	frase	¿Grande o pequeño?	Groß oder klein?	gros O-da klain						no
-de-autoservicio-clientes-006	de	autoservicio-clientes	1	A1	frase	¿Con o sin nata?	Mit oder ohne Schlagobers?	mit O-da O-ne SHLAK-o-bers					«Schlagobers» es austriaco.	no
+de-autoservicio-clientes-006	de	autoservicio-clientes	1	A1	frase	¿Con o sin nata?	Mit oder ohne Schlagobers?	mit O-da O-ne SHLAK-o-bas					«Schlagobers» es austriaco.	no
 de-autoservicio-clientes-007	de	autoservicio-clientes	1	A1	frase	Lo siento, ya no queda.	Tut mir leid, das ist aus.	tut mir lait, das ist aus						no
 de-autoservicio-clientes-008	de	autoservicio-clientes	1	A1	frase	Un momento, por favor.	Einen Moment, bitte.	AI-nen mo-MENT, BI-te						no
 de-autoservicio-clientes-009	de	autoservicio-clientes	1	A1	frase	La caja está allí.	Die Kassa ist dort.	di KA-sa ist dort					Austriaco «die Kassa». En Alemania, «die Kasse».	no

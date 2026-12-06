@@ -58,7 +58,7 @@ en-cocina-acciones-002	en	cocina-acciones	1	A2	palabra	picar, trocear	to chop	t�
 en-cocina-acciones-003	en	cocina-acciones	1	A2	palabra	cortar en rodajas	to slice	tə SLAIS						motor
 en-cocina-acciones-004	en	cocina-acciones	1	A2	palabra	freír	to fry	tə FRAI						motor
 en-cocina-acciones-005	en	cocina-acciones	1	A2	frase	calentar	to heat up	tə HIIT AP						motor
-en-cocina-acciones-006	en	cocina-acciones	1	A2	palabra	reponer, rellenar	to refill	tə RII-fil						motor
+en-cocina-acciones-006	en	cocina-acciones	1	A2	palabra	reponer, rellenar	to refill	tə ri-FIL						motor
 en-cocina-acciones-007	en	cocina-acciones	1	A2	palabra	pasar la bayeta	to wipe	tə UAIP						motor
 en-cocina-acciones-008	en	cocina-acciones	1	A2	palabra	barrer	to sweep	tə SUIIP						motor
 en-cocina-acciones-009	en	cocina-acciones	1	A2	palabra	fregar el suelo	to mop	tə MOP						motor
@@ -141,7 +141,7 @@ en-seguridad-higiene-025	en	seguridad-higiene	1	B1	palabra	la contaminación cru
 en-seguridad-higiene-026	en	seguridad-higiene	1	A2	palabra	el desinfectante	sanitiser	SÆ-ni-tai-sə	/sˈænɪtˌaɪzɐ/					motor
 en-seguridad-higiene-027	en	seguridad-higiene	1	A2	palabra	la temperatura	temperature	TEM-pri-chə	/tˈɛmpɹɪtʃɐ/					motor
 en-seguridad-higiene-028	en	seguridad-higiene	1	B1	palabra	el registro de temperaturas	temperature log	TEM-pri-chə LOG					La hoja donde apuntas la temperatura de neveras y cámaras.	motor
-en-seguridad-higiene-029	en	seguridad-higiene	1	A2	palabra	el termómetro	thermometer	zëë-MO-mi-tə	/θɜːmˈɒmɪtɐ/					motor
+en-seguridad-higiene-029	en	seguridad-higiene	1	A2	palabra	el termómetro	thermometer	zə-MO-mi-tə	/θəˈmɒmɪtə/					motor
 en-seguridad-higiene-030	en	seguridad-higiene	1	A2	palabra	la etiqueta	label	LEI-bəl	/lˈeɪbəl/					motor
 en-seguridad-higiene-031	en	seguridad-higiene	1	A2	frase	Pon la fecha en la etiqueta.	Write the date on the label.	RAIT də DEIT on də LEI-bəl.						motor
 en-seguridad-higiene-032	en	seguridad-higiene	1	A2	frase	Mantenlo en frío.	Keep it cold.	KIIP it KOULD.						motor
@@ -366,13 +366,13 @@ en-numeros-horas-041	en	numeros-horas	1	A1	palabra	80	eighty	EI-ti	/ˈeɪti/				
 en-numeros-horas-042	en	numeros-horas	1	A1	palabra	19	nineteen	nain-TIIN	/naɪntˈiːn/					motor
 en-numeros-horas-043	en	numeros-horas	1	A1	palabra	90	ninety	NAIN-ti	/nˈaɪnti/					motor
 en-numeros-horas-044	en	numeros-horas	1	A2	frase	¿Quieres decir las 4:30 o las 5:30?	Do you mean four thirty or five thirty?	də yu MIIN FOO ZËË-ti ə FAIV ZËË-ti?					En inglés «half five» son las 5:30; en alemán «halb fünf» son las 4:30. Confírmalo siempre.	motor
-en-errores-tipicos-001	en	errores-tipicos	1	A2	frase	Tengo 23 años.	I'm 23.	AIM TUEN-ti-zrii.					✗ I have 23 years..	motor
-en-errores-tipicos-002	en	errores-tipicos	1	A2	frase	Estoy de acuerdo.	I agree.	ai ə-GRII.					✗ I am agree..	motor
-en-errores-tipicos-003	en	errores-tipicos	1	A2	frase	Trabajo allí desde 2021.	I have worked there since 2021.	ai həv UËËKT deə SINS TUEN-ti TUEN-ti-uoon.					✗ I work there since 2021..	motor
-en-errores-tipicos-004	en	errores-tipicos	1	A2	frase	¿Me lo repites?	Can you repeat that?	kən yu ri-PIIT dæt?					✗ Can you repeat me?.	motor
-en-errores-tipicos-005	en	errores-tipicos	1	A2	frase	¿Me lo explicas, por favor?	Can you explain it to me, please?	kən yu ek-SPLEIN it tə mii, PLIIS?					✗ Explain me, please..	motor
-en-errores-tipicos-006	en	errores-tipicos	1	A2	frase	Actualmente vivo en Sevilla.	At the moment I live in Seville.	ət də MOU-mənt ai LIV in sə-VIL.					✗ Actually I live in Seville.. «Actually» es «en realidad», no «actualmente».	motor
-en-errores-tipicos-007	en	errores-tipicos	1	A2	frase	Estoy constipado.	I have a cold.	ai HÆV ə KOULD.					✗ I'm constipated.. «Constipated» es estreñido.	motor
+en-errores-tipicos-001	en	errores-tipicos	1	A2	frase	Tengo 23 años.	I'm 23.	AIM TUEN-ti-ZRII.					✗ I have 23 years.	motor
+en-errores-tipicos-002	en	errores-tipicos	1	A2	frase	Estoy de acuerdo.	I agree.	ai ə-GRII.					✗ I am agree.	motor
+en-errores-tipicos-003	en	errores-tipicos	1	A2	frase	Trabajo allí desde 2021.	I have worked there since 2021.	ai həv UËËKT deə SINS TUEN-ti TUEN-ti-UON.					✗ I work there since 2021.	motor
+en-errores-tipicos-004	en	errores-tipicos	1	A2	frase	¿Me lo repites?	Can you repeat that?	kən yu ri-PIIT dæt?					✗ Can you repeat me?	motor
+en-errores-tipicos-005	en	errores-tipicos	1	A2	frase	¿Me lo explicas, por favor?	Can you explain it to me, please?	kən yu ek-SPLEIN it tə mii, PLIIS?					✗ Explain me, please.	motor
+en-errores-tipicos-006	en	errores-tipicos	1	A2	frase	Actualmente vivo en Sevilla.	At the moment I live in Seville.	ət də MOU-mənt ai LIV in sə-VIL.					✗ Actually I live in Seville. «Actually» es «en realidad», no «actualmente».	motor
+en-errores-tipicos-007	en	errores-tipicos	1	A2	frase	Estoy constipado.	I have a cold.	ai HÆV ə KOULD.					✗ I'm constipated. «Constipated» es estreñido.	motor
 en-contrato-papeles-001	en	contrato-papeles	2	A2	palabra	contrato	contract	KON-trækt	/ˈkɒnˌtɹækt/					motor
 en-contrato-papeles-002	en	contrato-papeles	2	A2	palabra	firmar	to sign	tə SAIN						motor
 en-contrato-papeles-003	en	contrato-papeles	2	A2	palabra	fecha de inicio	start date	STAAT DEIT						motor
