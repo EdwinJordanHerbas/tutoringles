@@ -10,7 +10,7 @@ cara, se dobla y se grapa), un fichero por mes para imprimir mes a mes.
 Los hitos y las metas salen de contenido/agenda/. --hitos añade otro fichero con el mismo
 formato que NO va al repo (lo personal: el repo es público).
 """
-import csv, os, sys, datetime as dt
+import math, csv, os, sys, datetime as dt
 from reportlab.lib.pagesizes import A5
 from reportlab.lib.units import mm
 from reportlab.lib import colors
@@ -53,8 +53,10 @@ def titulo(c, y, txt, t=8.5, color=None):
 
 def banda(c):
     """Franja azul y roja arriba, la marca de todos los impresos del Tirol."""
-    c.setFillColor(AZUL); c.rect(0, H - 2 * mm, W / 2, 2 * mm, fill=1, stroke=0)
-    c.setFillColor(ROJO); c.rect(W / 2, H - 2 * mm, W / 2, 2 * mm, fill=1, stroke=0)
+    # dentro de los márgenes y no a sangre: una impresora de casa no llega al borde y la cortaría
+    y = H - M / 2 - 1.5 * mm
+    c.setFillColor(AZUL); c.rect(M, y, W / 2 - M, 1.5 * mm, fill=1, stroke=0)
+    c.setFillColor(ROJO); c.rect(W / 2, y, W / 2 - M, 1.5 * mm, fill=1, stroke=0)
     c.setFillColor(colors.black)
 
 def cabecera(c, y, txt, t=14, color=None):
@@ -91,18 +93,19 @@ def parrafo(c, txt, x, y, ancho, t=7.5, fuente='S'):
 def pie(c, txt):
     banda(c)
     c.setFont('SI', 6); c.setFillColor(GRIS)
-    c.drawCentredString(W / 2, 6 * mm, txt); c.setFillColor(colors.black)
+    c.drawCentredString(W / 2, M * 0.6, txt); c.setFillColor(colors.black)
 
 # ── páginas ──
 def portada(c, mes):
     a, m = mes
     # bloque de color arriba (mitad azul, mitad roja) con el mes en blanco
+    # dentro de los márgenes (sin sangre), con los cuatro lados iguales
     alto = H * 0.36
-    c.setFillColor(AZUL); c.rect(0, H - alto, W / 2, alto, fill=1, stroke=0)
-    c.setFillColor(ROJO); c.rect(W / 2, H - alto, W / 2, alto, fill=1, stroke=0)
+    c.setFillColor(AZUL); c.rect(M, H - M - alto, W / 2 - M, alto, fill=1, stroke=0)
+    c.setFillColor(ROJO); c.rect(W / 2, H - M - alto, W / 2 - M, alto, fill=1, stroke=0)
     c.setFillColor(colors.white)
-    c.setFont('SB', 26); c.drawCentredString(W / 2, H - alto * 0.55, MESES[m - 1].capitalize() + f' {a}')
-    c.setFont('S', 11); c.drawCentredString(W / 2, H - alto * 0.55 - 10 * mm, 'Agenda de estudio · Tirol')
+    c.setFont('SB', 26); c.drawCentredString(W / 2, H - M - alto * 0.55, MESES[m - 1].capitalize() + f' {a}')
+    c.setFont('S', 11); c.drawCentredString(W / 2, H - M - alto * 0.55 - 10 * mm, 'Agenda de estudio · Tirol')
     c.setFillColor(TINTA)
     c.setFont('SB', 11); c.drawCentredString(W / 2, H * 0.46, 'Trabajo e idiomas')
     c.setFont('S', 9)
@@ -201,7 +204,7 @@ def pagina_mes(c, mes, meta, hitos, dias):
     c.showPage()
 
 def pagina_dia(c, d, semana, hitos_dia):
-    y = H - M - 5 * mm
+    y = H - M - 4 * mm
     cabecera(c, y, f'{DIAS[d.weekday()].capitalize()} {d.day}', 15)
     c.setFont('S', 9); c.setFillColor(TINTA); c.drawString(M + c.stringWidth(f'{DIAS[d.weekday()].capitalize()} {d.day}', 'SB', 15) + 2 * mm, y,
                                     f'{MESES[d.month - 1]} {d.year}')
@@ -209,8 +212,10 @@ def pagina_dia(c, d, semana, hitos_dia):
     c.drawRightString(W - M, y, f'semana {semana} · día {(d - LLEGADA).days + 1} en el Tirol')
     c.setFillColor(colors.black)
     y -= 2 * mm
+    y_hitos = y
     for t in hitos_dia:
         y = parrafo(c, f'<font color="{libro.hexc(ROJO)}">★</font> {libro.x(t)}', M, y, W - 2 * M, t=7.2, fuente='SB')
+    y_tras_hitos = y
     y -= 5 * mm
     # turno, sueño, día libre
     c.setFont('S', 7.5)
@@ -254,7 +259,8 @@ def pagina_dia(c, d, semana, hitos_dia):
     c.setFillColor(colors.black)
     y -= 3.6 * mm
     top = y
-    filas = 6
+    # los avisos del día ocupan sitio: se quitan filas de palabras para que nada baje hasta el pie
+    filas = 6 - math.ceil((y_hitos - y_tras_hitos) / (6.4 * mm) - 0.01) if hitos_dia else 6
     y = lineas(c, y, filas, paso=6.4 * mm)
     c.setStrokeColor(GRIS); c.setLineWidth(0.35)
     for x0 in xs[1:]:
@@ -275,7 +281,7 @@ def pagina_dia(c, d, semana, hitos_dia):
     for et, n, col in (('Lo que he aprendido', 2, VERDE), ('Lo que me ha costado · preguntas para Claude', 2, ROJO),
                        ('Cómo me he sentido', 3, AMBAR), ('Mañana quiero', 1, TINTA)):
         y = titulo(c, y, et, color=col)
-        y = lineas(c, y, n) - 4.2 * mm
+        y = lineas(c, y, n, paso=6.1 * mm) - 4.2 * mm
     pie(c, f'Agenda de estudio · {corta(d)} {d.year}')
     c.showPage()
 

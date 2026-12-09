@@ -33,14 +33,7 @@ def a4(p):
 def chuleta_4():
     """Las páginas de la chuleta A6, cuatro distintas por hoja, para recortar."""
     r = PdfReader(f'{L}/chuleta-cocina-A6.pdf')
-    w6, h6 = A6
-    hojas = []
-    for i in range(0, len(r.pages), 4):
-        hoja = PageObject.create_blank_page(width=W, height=H)
-        for j, p in enumerate(r.pages[i:i + 4]):
-            hoja.merge_transformed_page(p, Transformation().translate((j % 2) * w6, (1 - j // 2) * h6))
-        hojas.append(hoja)
-    return hojas
+    return [libro.cuatro_por_hoja(r.pages[i:i + 4]) for i in range(0, len(r.pages), 4)]
 
 from reportlab.lib import colors
 AZUL, ROJO, GRIS = colors.HexColor('#2563A8'), colors.HexColor('#B23A3A'), colors.HexColor('#6B7785')
@@ -48,8 +41,9 @@ AZUL, ROJO, GRIS = colors.HexColor('#2563A8'), colors.HexColor('#B23A3A'), color
 def portada(titulo, sub, partes, inicio, total, consejos):
     buf = io.BytesIO()
     c = canvas.Canvas(buf, pagesize=A4)
-    c.setFillColor(AZUL); c.rect(0, H - 14, W / 2, 14, stroke=0, fill=1)
-    c.setFillColor(ROJO); c.rect(W / 2, H - 14, W / 2, 14, stroke=0, fill=1)
+    # franja dentro de los márgenes (la impresora no llega al borde), alineada con el texto
+    c.setFillColor(AZUL); c.rect(60, H - 60, W / 2 - 60, 8, stroke=0, fill=1)
+    c.setFillColor(ROJO); c.rect(W / 2, H - 60, W / 2 - 60, 8, stroke=0, fill=1)
     c.setFillColor(colors.HexColor('#1F2933'))
     y = H - 150
     c.setFont('SB', 30); c.drawString(60, y, titulo); y -= 30
@@ -62,13 +56,13 @@ def portada(titulo, sub, partes, inicio, total, consejos):
         c.setFont('S', 11.5); c.drawString(60, y, t)
         c.setFont('SB', 11.5); c.drawRightString(W - 60, y, f'{ini}–{ini + len(ps) - 1}')
     y -= 50
-    c.setFillColor(colors.HexColor('#E3EEF9')); c.rect(50, y - 16 * len(consejos) + 4, W - 100, 16 * len(consejos) + 18, stroke=0, fill=1)
-    c.setFillColor(AZUL); c.rect(50, y - 16 * len(consejos) + 4, 4, 16 * len(consejos) + 18, stroke=0, fill=1)
+    c.setFillColor(colors.HexColor('#E3EEF9')); c.rect(60, y - 16 * len(consejos) + 4, W - 120, 16 * len(consejos) + 18, stroke=0, fill=1)
+    c.setFillColor(AZUL); c.rect(60, y - 16 * len(consejos) + 4, 4, 16 * len(consejos) + 18, stroke=0, fill=1)
     c.setFillColor(colors.HexColor('#1F2933')); c.setFont('S', 10)
     for l in consejos:
-        c.drawString(66, y, l); y -= 16
+        c.drawString(74, y, l); y -= 16
     c.setFont('SI', 8); c.setFillColor(GRIS)
-    c.drawString(60, 50, f'{total} páginas.' + (' Lo alemán con * aún no lo ha revisado un nativo.' if 'Vocabulario' in titulo else ''))
+    c.drawString(60, 60, f'{total} páginas.' + (' Lo alemán con * aún no lo ha revisado un nativo.' if 'Vocabulario' in titulo else ''))
     c.showPage(); c.save()
     return PdfReader(io.BytesIO(buf.getvalue())).pages[0]
 
