@@ -159,8 +159,10 @@ class Doc(BaseDocTemplate):
         canv.saveState()
         w, h = self.pagesize
         franja = 2.2 * mm if w > 400 else 1.4 * mm
-        canv.setFillColor(COLOR['en']); canv.rect(0, h - franja, w / 2, franja, stroke=0, fill=1)
-        canv.setFillColor(COLOR['de']); canv.rect(w / 2, h - franja, w / 2, franja, stroke=0, fill=1)
+        # la franja va dentro de los márgenes, no a sangre: la impresora de casa no llega al borde
+        l, r, y = self.leftMargin, w - self.rightMargin, h - self.topMargin / 2 - franja / 2
+        canv.setFillColor(COLOR['en']); canv.rect(l, y, w / 2 - l, franja, stroke=0, fill=1)
+        canv.setFillColor(COLOR['de']); canv.rect(w / 2, y, r - w / 2, franja, stroke=0, fill=1)
         canv.setFillColor(GRIS)
         canv.setFont('S', 7)
         canv.drawCentredString(self.pagesize[0] / 2, self.bottomMargin * 0.45, f'{self.pie} · {doc.page}')
@@ -398,6 +400,33 @@ CHULETA = [
                          ("I don't know. I'll ask the chef.", 'Ich frage in der Küche.')]),
 ]
 
+def cuatro_por_hoja(paginas):
+    """Hasta 4 páginas A6 en una hoja A4, para recortar. Van algo reducidas (94 %) para dejar
+    un margen que cualquier impresora respeta y un pasillo con líneas de corte entre ellas;
+    el conjunto queda centrado en la hoja."""
+    import io
+    from pypdf import PdfReader, Transformation, PageObject
+    from reportlab.pdfgen import canvas as cv
+    W4, H4 = A4
+    w6, h6 = A6
+    k, pasillo = 0.94, 4 * mm
+    bw, bh = w6 * k, h6 * k
+    x0 = (W4 - 2 * bw - pasillo) / 2
+    y0 = (H4 - 2 * bh - pasillo) / 2
+    # líneas de corte, a trazos y en gris claro, por el centro del pasillo
+    buf = io.BytesIO()
+    c = cv.Canvas(buf, pagesize=A4)
+    c.setStrokeColor(colors.HexColor('#B8BFC7')); c.setLineWidth(0.4); c.setDash(3, 3)
+    c.line(W4 / 2, y0, W4 / 2, H4 - y0)
+    c.line(x0, H4 / 2, W4 - x0, H4 / 2)
+    c.showPage(); c.save()
+    hoja = PdfReader(io.BytesIO(buf.getvalue())).pages[0]
+    for j, p in enumerate(paginas):
+        tx = x0 + (j % 2) * (bw + pasillo)
+        ty = y0 + (1 - j // 2) * (bh + pasillo)
+        hoja.merge_transformed_page(p, Transformation().scale(k, k).translate(tx, ty))
+    return hoja
+
 def chuleta(fichero, hoja=None):
     temas, vocab = base()
     idx = {(l, f['texto']): f for l in vocab for f in vocab[l]}
@@ -449,16 +478,11 @@ def chuleta(fichero, hoja=None):
     doc.build(h)
     if hoja:
         # 4 chuletas A6 en una hoja A4 (para imprimir y recortar): cada cara de la chuleta en una hoja
-        from pypdf import PdfReader, PdfWriter, Transformation, PageObject
+        from pypdf import PdfReader, PdfWriter
         r = PdfReader(fichero)
-        w6, h6 = A6
         out = PdfWriter()
         for p in r.pages:
-            hoja_pag = PageObject.create_blank_page(width=A4[0], height=A4[1])
-            for i in range(4):
-                tx, ty = (i % 2) * w6, (1 - i // 2) * h6
-                hoja_pag.merge_transformed_page(p, Transformation().translate(tx=tx, ty=ty))
-            out.add_page(hoja_pag)
+            out.add_page(cuatro_por_hoja([p] * 4))
         with open(hoja, 'wb') as fh:
             out.write(fh)
     return

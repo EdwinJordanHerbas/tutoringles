@@ -35,8 +35,9 @@ def datos():
 
 
 def banda(c):
-    c.setFillColor(AZUL); c.rect(0, H - 3 * mm, W / 2, 3 * mm, fill=1, stroke=0)
-    c.setFillColor(ROJO); c.rect(W / 2, H - 3 * mm, W / 2, 3 * mm, fill=1, stroke=0)
+    # dentro de los márgenes, no a sangre: la impresora de casa no llega al borde
+    c.setFillColor(AZUL); c.rect(M, H - 9 * mm, W / 2 - M, 2 * mm, fill=1, stroke=0)
+    c.setFillColor(ROJO); c.rect(W / 2, H - 9 * mm, W / 2 - M, 2 * mm, fill=1, stroke=0)
     c.setFillColor(colors.black)
 
 
